@@ -60,9 +60,10 @@ jobs:
           path: |
             docs/de/img/downloaded
             docs/en/img/downloaded
-          key: downloaded-images-${{ runner.os }}-${{ hashFiles('docs/de/**/*.md', 'docs/en/**/*.md') }}
+          key: downloaded-images-${{ runner.os }}-${{ hashFiles('merge_docs.py', 'docs/de/**/*.md', 'docs/en/**/*.md') }}
           restore-keys: |
             downloaded-images-${{ runner.os }}-
+
       - name: "Compile PDF (OSCAT Basic Dokumentation - de)"
         run: |
           python merge_docs.py docs/de/mkdocs.yml
@@ -83,10 +84,10 @@ jobs:
           typst compile docs/en/main.typ site/en/pdf/oscat-basic-docs-en.pdf
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
