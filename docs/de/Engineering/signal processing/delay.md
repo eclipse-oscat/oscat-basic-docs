@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangswert) |
 | **N** | INT (Anzahl der Verzögerungs Zyklen) |
 | **RST** | BOOL (asynchroner Reset) |

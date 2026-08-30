@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	KT** | REAL (critical gain) |
 | **TT** | REAL ( Period of the critical Vibration ) |
 | **PI** | BOOL (TRUE if parameters for PI controller are determined) |
@@ -34,12 +34,12 @@
 
 | Controller Type | PI | PID | KP | TN | TV |
 | --- | --- | --- | --- | --- | --- |
-| P  Controller | 0 | 0 | P_K * KT |  |  |
-| PI  Control | 1 | 0 | PI_K * KT | PI_TN * TT |  |
+| P  Controller | 0 | 0 | P_K * KT | | |
+| PI  Control | 1 | 0 | PI_K * KT | PI_TN * TT | |
 | PID  Controller | 0 | 1 | PID_K * KT | PID_TN * TT | PID_TV * TT |
 
 | Controller Type | PI | PID | KP | TN | TV |
 | --- | --- | --- | --- | --- | --- |
-| P  Controller | 0 | 0 | P_K = 0.5 |  |  |
-| PI  Control | 1 | 0 | PI_K = 0.45 | PI_TN = 0.83 |  |
+| P  Controller | 0 | 0 | P_K = 0.5 | | |
+| PI  Control | 1 | 0 | PI_K = 0.45 | PI_TN = 0.83 | |
 | PID  Controller | 0 | 1 | PID_K = 0.6 | PID_TN = 0.5 | PID_TV = 0.125 |

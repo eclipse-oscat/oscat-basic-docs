@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ENABLE** | BOOL (Freigabeeingang) |
 | **MIN_TIME_MS** | TIME (Minimale Periodendauer) |
 | **MAX_TIME_MS** | TIME (Maximale Periodendauer) |

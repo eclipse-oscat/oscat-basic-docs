@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	E0..3** | BOOL (Freigabesignale für Q0..3) |
 | **Output	Q0..3** | BOOL (Ausgangssignale) |
 | | SCHEDULER_2 aktiviert abhängig von den Setup Variablen C? Und O? Die Ausgänge Q?. SCHEDULER_2 kann einen Ausgang Q? Alle C? Zyklen aktivieren um damit Programmteile mit verschiedenen Zykluszeiten zu starten. Ein optionaler Setup Parameter O? Dient dazu einen Zeitversatz von O? Zyklen für den entsprechenden Ausgang zu definieren um ein gleichzeitiges aktivieren der Ausgänge im ersten Zyklus zu verhindern. |

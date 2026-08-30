@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	XDT** | DATETIME (Eingangswert) |
 | **Output** | INT (aktuelle Stunde) |
 | | HOUR_OF_DT extrahiert die momentane Stunde aus einem DT Wert. |

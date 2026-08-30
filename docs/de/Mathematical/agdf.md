@@ -11,12 +11,12 @@
 ## AGDF
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Inverse Gundermannfunktion) |
 | | AGDF berechnet die Inverse Gundermannfunktion. |
-| **Die Berechnung erfolgt nach der Formel** |  |
+| **Die Berechnung erfolgt nach der Formel** | |
 
 ![agdf](agdf.gif)
 

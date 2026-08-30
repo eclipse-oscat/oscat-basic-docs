@@ -11,12 +11,12 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	T** | REAL (Temperatur in °C) |
 | **R0** | REAL (Widerstand bei 0 °C) |
 | **Output** | REAL (Widerstandswert) |
 | | RES_PT berechnet den Widerstand eines PT-Widerstandsfühlers aus den Eingangswerten T (Temperatur in °C) und R0 (Widerstand bei 0°C). |
-| **Die Berechnung erfolgt nach der Formel** |  |
+| **Die Berechnung erfolgt nach der Formel** | |
 | | für Temperaturen > 0 °C |
 | | RES_PT = R0 * (1 + A*T + B*T²) |
 | | und für Temperaturen < 0°C |

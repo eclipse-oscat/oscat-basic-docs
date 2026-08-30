@@ -11,7 +11,7 @@
 ## _ARRAY_SHUFFLE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	PT** | Pointer (pointer to the array) |
 | **SIZE** | UINT (size of the array) |

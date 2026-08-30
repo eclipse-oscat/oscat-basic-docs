@@ -11,7 +11,7 @@
 ## HYPOT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (X - Wert) |
 | **Y** | REAL (Y - Wert) |

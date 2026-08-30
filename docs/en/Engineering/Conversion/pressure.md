@@ -11,7 +11,7 @@
 ## PRESSURE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	MWS** | REAL (water column in meters) |
 | **TORR** | REAL (Torr respectively mercury column in mm) |

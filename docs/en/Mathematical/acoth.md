@@ -11,11 +11,11 @@
 ## ACOTH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **Output** | REAL (output value) |
-| **Acoth calculates the arc cotangent hyperbolic with following formula** |  |
+| **Acoth calculates the arc cotangent hyperbolic with following formula** | |
 
 ![acoth](acoth.gif)
 

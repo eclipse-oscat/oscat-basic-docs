@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ENQ** | BOOL (Enable Eingang) |
 | **PTH** | TIME (Impulsdauer HIGH) |
 | **PTL** | TIME (Impulsdauer LOW) |

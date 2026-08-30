@@ -11,7 +11,7 @@
 ## REPLACE_UML
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | STRING |
 | **Input	STR** | STRING (String input) |
 | **Output** | STRING (String output) |

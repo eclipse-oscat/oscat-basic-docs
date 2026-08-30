@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | Pointer (Zeiger auf das Array) |
 | **SIZE** | UINT (Größe des Arrays) |
 | **Output** | REAL (Medianwert des Arrays) |
@@ -26,5 +26,6 @@
 ```iecst
 _ARRAY_MEDIAN(ADR(bigarray), SIZEOF(bigarray)) Medianwert:
 ```
+
 Der Medianwert ist der Mittlere Wert einer sortierten Wertemenge.
 Median von (12, 0, 4, 7, 1) ist 4. Nach dem Ausführen der Funktion bleibt das Array sortiert im Speicher zurück (0, 1, 4, 7, 12). Wenn das Array eine gerade Anzahl von Elementen enthält ist der Medianwert der Mittelwert aus den beiden mittleren Werten des Arrays.

@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | STRING (Eingangswert) |
 | **CX** | STRING (Alle Zeichen die gelöscht werden sollen) |
 | **Output** | STRING (Ergebnis STRING) |

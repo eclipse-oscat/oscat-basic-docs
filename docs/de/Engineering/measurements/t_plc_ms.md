@@ -11,10 +11,10 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Output** | DWORD (SPS Timer in Millisekunden) |
 | | T_PLC_MS liefert die aktuelle interne SPS Zeit in Millisekunden. Dies hat nichts mit einer eventuell vorhandenen Uhr (Real Time Baustein) zu tun, sondern ist der interne Timer einer SPS, der als Zeitreferenz benutzt wird. |
-| **Der Quelltext des Bausteins hat folgende Eigenschaften** |  |
+| **Der Quelltext des Bausteins hat folgende Eigenschaften** | |
 | **FUNCTION T_PLC_MS** | DWORD |
 | | VAR CONSTANT |
 | **DEBUG** | BOOL := FALSE; |

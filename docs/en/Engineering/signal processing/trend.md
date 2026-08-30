@@ -11,7 +11,7 @@
 ## TREND
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	X** | REAL (input) |
 | **Output	Q** | BOOL (X ascending = TRUE) |

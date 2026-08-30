@@ -11,7 +11,7 @@
 ## Type	Function: [COMPLEX](../../Data Types/complex.md)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md)  (Input) |
 | **Y** | [COMPLEX](../../Data Types/complex.md) (input value of 2) |
 | **Output** | [COMPLEX](../../Data Types/complex.md) (result) |

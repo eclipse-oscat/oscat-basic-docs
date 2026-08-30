@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	B0 .. B7** | BOOL (Eingangs Bits) |
 | **Output** | BYTE (Ausgangsbyte) |
 | | BYTE_OF_BIT setzt ein Byte aus 8 einzelnen Bits (B0 .. B7) zusammen. |

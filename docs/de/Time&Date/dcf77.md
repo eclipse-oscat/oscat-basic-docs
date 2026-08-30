@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	REC** | BOOL (Eingang für den DCF77 Empfänger) |
 | **SET** | BOOL (Asynchroner SET Eingang) |
 | **[SDT](../Data Types/sdt.md)** | DT (Anfangswert für RTC) |

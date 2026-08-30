@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Zeichenkette) |
 | **POS** | INT (Position an der das Zeichen gelesen wird) |
 | **Output** | BYTE (Code des Zeichens an der Position POS) |

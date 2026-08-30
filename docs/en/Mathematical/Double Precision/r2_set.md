@@ -11,7 +11,7 @@
 ## R2_SET
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | [REAL2](../../Data Types/real2.md) |
 | **Input	X** | REAL  (Input) |
 | **Output** | [REAL2](../../Data Types/real2.md) (result double-precision) |

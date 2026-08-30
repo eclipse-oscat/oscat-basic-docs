@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## This structure defines location-dependent constants. The variable SETUP the global variables list places it in the library.
+## This structure defines location-dependent constants. The variable SETUP the global variables list places it in the library
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.EXTENDED_ASCII** | BOOL:= TRUE extends the ASCII character set to | special characters eg ÄÖÜ |
 | ***.CHARNAME[1..4]** | STRING(253) stores Unicode character names | |
 | ***.MTH_OFS** | ARRAY[1..12] OF INT:= 0, 31, 59, 90, 120, 151, 181, 212, | 243, 273, 304, 334; |

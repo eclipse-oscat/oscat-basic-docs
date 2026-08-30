@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md)  (Input) |
 | **Output** | REAL (result) |
 | | CSQRT calculates the square root of a complex number |

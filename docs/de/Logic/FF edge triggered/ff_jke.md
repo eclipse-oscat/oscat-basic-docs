@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	SET** | BOOL (asynchroner Set) |
 | **J** | BOOL (Takt-synchroner Set) |
 | **CLK** | BOOL (Takteingang) |

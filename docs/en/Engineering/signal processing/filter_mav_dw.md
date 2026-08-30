@@ -11,7 +11,7 @@
 ## FILTER_MAV_DW
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | DWORD |
 | **Input	X** | DWORD (input) |
 | **N** | UINT (number of assigned values) |

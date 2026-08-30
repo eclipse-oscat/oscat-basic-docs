@@ -11,7 +11,7 @@
 ## FRACTION
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.NUMERATOR** | INT | Zähler des Bruches (Numerator) |
 | ***.DENOMINATOR** | INT | Nenner des Bruches (Denumerator) |
 

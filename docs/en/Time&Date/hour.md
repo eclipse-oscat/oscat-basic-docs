@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ITOD** | TIMEOFDAY (day time) |
 | **Output** | INT (current hour) |
 | | The HOUR function extracts the current hour of the day. |

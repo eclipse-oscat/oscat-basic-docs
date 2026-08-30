@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **RST** | BOOL (reset input for alarm output) |
 | **Output	LOW** | BOOL (TRUE, if X < TRIGGER_LOW) |

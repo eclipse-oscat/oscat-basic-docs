@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (Eingang vom A/D Wandler) |
 | **Output** | REAL (Ausgangswert) |
 | **Setup	BITS** | Byte (Anzahl der Bits, 16 für ein komplettes Wort) |

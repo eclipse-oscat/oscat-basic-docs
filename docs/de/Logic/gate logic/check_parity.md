@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (Eingangsbyte) |
 | **P** | BOOL (Parity-Bit) |
 | **Output** | BYTE (Ausgang ist bei gerader Parität TRUE) |

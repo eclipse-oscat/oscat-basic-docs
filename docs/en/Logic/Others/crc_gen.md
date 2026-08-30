@@ -11,7 +11,7 @@
 ## CRC_GEN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	 Function** | DWORD |
 | **Input	PT** | POINTER TO ARRAY OF BYTE (data package) |
 | **SIZE** | UINT (size of the  Arrays  ) |
@@ -20,7 +20,7 @@
 | | The CRC further down in the following table provides detailed information on common CRC's and the setup data for CRC_GEN. Due to the number of possible and even common CRC's, it is not possible for us to show a complete list. |
 | **For further research, the website  http** | //regregex.bbcmicro.net/crc-catalogue.htm  is recommended. |
 | **Online test calculations are possible for the following Java Tool** | http://zorc.breitbandkatze.de/crc.html |
-| **Common CRC'S AND polynomials** |  |
+| **Common CRC'S AND polynomials** | |
 | **Setup	PL** | UINT (length of the polynomial) |
 | **PN** | DWORD (polynomial) |
 | **INIT** | DWORD (INIT data) |

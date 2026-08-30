@@ -11,12 +11,12 @@
 ## LANGEVIN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |
 | | Die Langevin Funktion ist der Sigmoidfunktion sehr ähnlich, nähert sich aber langsamer den Grenzwerten an. Im Gegensatz zur Sigmoidfunktion  liegen die Grenzwerte bei -1 und +1. Die Langevin Funktion ist vor allem auf CPUs ohne Gleitkommaeinheit deutlich schneller als die Sigmoidfunktion. |
-| **Die folgende Grafik verdeutlicht den Verlauf der Langevin Funktion** |  |
+| **Die folgende Grafik verdeutlicht den Verlauf der Langevin Funktion** | |
 
 ![langevin](langevin.gif)
 

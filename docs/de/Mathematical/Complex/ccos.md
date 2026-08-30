@@ -11,7 +11,7 @@
 ## Type	Funktion : [COMPLEX](../../Data Types/complex.md)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md) (Eingangswert) |
 | **Output** | [COMPLEX](../../Data Types/complex.md) (Ergebnis) |
 | | CCOS berechnet den Kosinus einer Komplexen Zahl. |

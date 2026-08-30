@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input signal) |
 | **T** | REAL (delay time) |
 | **Output	OUT_MAX** | REAL (upper output limit) |

@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## This structure defines different languages as String  Constants. The variable   LANGUAGE of the global variables list provides itself in the library.
+## This structure defines different languages as String  Constants. The variable   LANGUAGE of the global variables list provides itself in the library
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***. DEFAULT** | INT: = 1 defines the  default  Language | |
 | ***.LMAX** | INT:= 3 | specifies how many languages are available |
 | ***.WEEKDAYS** | ARRAY[1..3, 1..7] OF STRING(10):= ' Monday','Tuesday' | |

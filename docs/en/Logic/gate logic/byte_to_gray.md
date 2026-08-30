@@ -11,7 +11,7 @@
 ## BYTE_TO_GRAY
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BYTE |
 | **Input	IN** | BYTE (input byte) |
 | **Output** | Byte (value in Gray code) |

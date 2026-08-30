@@ -11,7 +11,7 @@
 ## CAPITALIZE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | STRING |
 | **Input	STR** | STRING (Eingangsstring) |
 | **Output** | STRING (Ergebnis STRING) |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Eingangssignal) |
 | **PT** | TIME (Ausschaltverzögerung) |
 | **RST** | BOOL (asynchroner Reset) |

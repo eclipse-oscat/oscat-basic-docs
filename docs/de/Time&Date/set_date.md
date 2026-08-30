@@ -11,7 +11,7 @@
 ## SET_DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | DATE |
 | **Input	YEAR** | INT (Jahreszahl) |
 | **MONTH** | INT (Monat) |
@@ -28,6 +28,7 @@ SET_DATE(2007,1,365) = 31.12.2007
 ```
 
 Beispiel:
+
 ```iecst
 SET_DATE(2007, 1, 22) = 22.1.2007
 ```

@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | [VECTOR_3](../../Data Types/vector_3.md) (Vektor mit den Koordinaten X, Y, Z) |
 | **Output** | BOOL (TRUE wenn Vektor ein Nullvektor ist) |
 | | V3_NUL prüft ob der Vektor A ein Nullvektor ist. Ein Vektor ist dann ein Nullvektor wenn alle Komponenten (X, Y, Z) gleich Null sind. |

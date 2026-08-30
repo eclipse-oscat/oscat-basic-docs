@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (input from the A / D converter) |
 | **Output	OUT** | REAL (output value) |
 | **SIGN** | BOOL (sign) |

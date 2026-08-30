@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | [VECTOR_3](../../Data Types/vector_3.md) (vector with the coordinates X, Y, Z) |
 | **Output** | REAL (angle to the y-axis) |
 | | V3_YANG calculates the angle between the Y-axis of the coordinate system and a three-dimensional vector A in radians |

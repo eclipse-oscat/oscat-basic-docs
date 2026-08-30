@@ -11,11 +11,11 @@
 ## ACOSH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |
-| **ACOSHBerechnet den Arcus Cosinus Hyperbolicus nach folgender Formel** |  |
+| **ACOSHBerechnet den Arcus Cosinus Hyperbolicus nach folgender Formel** | |
 
 ![acosh](acosh.gif)
 

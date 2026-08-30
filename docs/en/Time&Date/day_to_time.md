@@ -11,7 +11,7 @@
 ## Type	Function:  TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	 IN** | REAL (number of days with decimal places) |
 | **Output** | TIME  (  TIME  ) |
 | | The function DAY_TO_TIME calculates a value (TIME) from the input value in days as REAL. |

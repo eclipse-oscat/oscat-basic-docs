@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (Eingangswert) |
 | **Output** | STRING(8) (Ergebnis STRING) |
 | | BYTE_TO_STRB konvertiert ein Byte in einen STRING fester Länge. Der Ausgangsstring ist exakt 8 Stellen lang und entspricht der bitweisen Schreibweise des Wertes IN. Der Ausgangsstring besteht aus den Zeichen '0' und '1'. Das  niederwertigste Bit ist rechts im STRING. Falls ein STRING mit weniger als 8 Zeichen benötigt wird kann dieser mit der Standardfunktion RIGHT() entsprechend abgeschnitten werden. Der Aufruf RIGHT(BYTE_TO_STRB(X),4) ergibt einen STRING mit 4 Zeichen, die dem Inhalt der untersten 4 Bit von X entspricht. |

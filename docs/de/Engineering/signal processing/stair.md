@@ -11,12 +11,12 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangssignal) |
 | **D** | REAL (Schrittweite des Ausgangssignals) |
 | **Output** | REAL (Ausgangssignal) |
 | | Das Ausgangssignal von STAIR folgt dem Eingangssignal X mit einer Treppenfunktion. Die Höhe der Stufen ist vorgegeben durch D. Wird X = 0, so folgt das Ausgangssignal direkt dem Eingangssignal. STAIR ist jedoch nicht zum filtern von Eingangssignalen geeignet, denn wenn der Eingang um eine Treppenschwelle schwankt, schaltet der Ausgang zwischen zwei benachbarten Werten hin und her. Für diesen Zweck empfehlen wir den Einsatz von Stair2, der mit einer Hysterese arbeitet und instabile Zustände vermeidet. |
-| **Das folgende Beispiel verdeutlicht die Arbeitsweise von STAIR** |  |
+| **Das folgende Beispiel verdeutlicht die Arbeitsweise von STAIR** | |
 
 ![stair](stair.gif)
 

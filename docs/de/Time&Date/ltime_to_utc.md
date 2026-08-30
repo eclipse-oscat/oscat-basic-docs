@@ -11,7 +11,7 @@
 ## LTIME_TO_UTC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | DATE_TIME |
 | **Input	LTIME** | DATE_TIME (Lokalzeit) |
 | **DST** | BOOL (TRUE, wenn Sommerzeit herrscht) |

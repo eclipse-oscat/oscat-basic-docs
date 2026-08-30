@@ -11,7 +11,7 @@
 ## MUL_ADD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **K** | REAL (Multiplikator) |

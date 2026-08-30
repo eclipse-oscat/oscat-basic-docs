@@ -11,7 +11,7 @@
 ## RMP_SOFT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	IN** | BOOL (enable input) |
 | **VAL** | Byte (maximum output value) |

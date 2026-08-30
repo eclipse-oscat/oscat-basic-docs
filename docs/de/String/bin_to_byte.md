@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	BIN** | STRING(12) (Oktale Zeichenkette) |
 | **Output** | BYTE (Ausgangswert) |
 | | Die Funktion BIN_TO_BYTE konvertiert eine binär kodierte Zeichenkette in einen BYTE Wert. Es werden dabei nur die binären Zeichen sind '0' und '1' interpretiert, alle anderen in BIN vorkommenden Zeichen werden ignoriert. |

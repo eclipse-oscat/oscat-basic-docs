@@ -11,7 +11,7 @@
 ## Type	Funktion : DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	YEAR** | INT (Jahr) |
 | **Output** | DATE (Datum des Ostersonntag für das angegebene Jahr) |
 | | Die Funktion EASTER berechnet für ein gegebenes Jahr das Datum des Ostersonntags. Die meisten kirchlichen Feiertage haben einen festen Abstand von Ostern, sodass für den Fall, dass Ostern für ein Jahr bekannt ist, diese Feiertage auch einfach ermittelt werden können. EASTER wird auch im Modul HOLIDAY verwendet um Feiertage zu berechnen. |

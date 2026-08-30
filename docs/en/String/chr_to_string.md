@@ -11,7 +11,7 @@
 ## Type	 Function  : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	C** | Byte (input value) |
 | **Output** | STRING (result STRING) |
 | | CHR_TO_STRING forms a ASCII characters from a byte and returns it as a one-character string. |

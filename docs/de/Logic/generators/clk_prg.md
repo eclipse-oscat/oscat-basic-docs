@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | TIME (Zykluszeit) |
 | **Output	Q** | BOOL (Taktausgang) |
 | | CLK_PRG erzeugt Taktimpulse mit einer programmierbaren Periodendauer PT. Die Ausgangsimpulse sind jeweils nur einen SPS Zyklus. |

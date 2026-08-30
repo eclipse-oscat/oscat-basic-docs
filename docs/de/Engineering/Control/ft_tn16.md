@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangssignal) |
 | **T** | REAL (Verzögerungszeit) |
 | **Output	OUT** | REAL (Ausgangssignal) |

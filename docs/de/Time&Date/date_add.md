@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (Eingangsdatum) |
 | **D** | INT (zu addierende Tage) |
 | **W** | INT (zu addierende Wochen) |

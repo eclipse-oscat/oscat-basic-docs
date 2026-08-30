@@ -11,7 +11,7 @@
 ## LIST_NEXT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | STRING |
 | **Input	SEP** | BYTE (separation sign the list) |
 | **RST** | BOOL (Asynchronous Reset) |

@@ -11,7 +11,7 @@
 ## _ARRAY_ADD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	PT** | Pointer (Zeiger auf das Array) |
 | **SIZE** | UINT (Größe des Arrays) |

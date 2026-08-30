@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input** | START DT (start DATETIME) |
 | **SPEED** | REAL (speed for the output DTS) |
 | **Output	DTS** | DT (Simulated DATE TIME) |

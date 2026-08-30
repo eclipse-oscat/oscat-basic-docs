@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	S1** | REAL (Seitenlänge 1) |
 | **A** | REAL (Winkel zwischen Seite 1 und Seite 2) |
 | **S2** | REAL (Seitenlänge 2) |

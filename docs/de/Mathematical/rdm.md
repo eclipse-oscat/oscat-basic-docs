@@ -11,7 +11,7 @@
 ## RDM
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	LAST** | REAL (Letzter berechneter Wert) |
 | **Output** | REAL (Zufallszahl zwischen 0 und 1) |

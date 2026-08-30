@@ -11,7 +11,7 @@
 ## ATAN2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |

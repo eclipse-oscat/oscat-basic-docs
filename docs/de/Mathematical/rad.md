@@ -11,7 +11,7 @@
 ## RAD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	DEG** | REAL (Winkel in Grad) |
 | **Output** | REAL (Winkel in Bogenmaß) |

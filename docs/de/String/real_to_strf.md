@@ -11,7 +11,7 @@
 ## REAL_TO_STRF
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | STRING(20) |
 | **Input	IN** | REAL (Eingangswert) |
 | **N** | INT (Anzahl der Nachkommastellen) |

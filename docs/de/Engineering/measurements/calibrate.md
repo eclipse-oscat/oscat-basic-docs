@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **CO** | BOOL (Puls zum Speichern des Offsets) |
 | **CS** | BOOL (Puls zum Speichern des Verstärkungsfaktors) |

@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | Pointer  (Pointer to the array) |
 | **SIZE** | UINT (size of the array) |
 | **Output** | REAL (maximum value of the array) |

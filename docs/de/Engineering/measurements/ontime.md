@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Eingangssignal) |
 | **RST** | BOOL (Reset Eingang) |
 | **Output	SECONDS** | UDINT (Betriebszeit in Sekunden) |
@@ -23,7 +23,7 @@
 | **Betriebszeit_in_Sekunden** | UDINT; |
 | **Zyklen** | UDINT; |
 | | END_VAR |
-| **Die folgende Tabelle erläutert RETAIN und PERSISTENT** |  |
+| **Die folgende Tabelle erläutert RETAIN und PERSISTENT** | |
 | | Variablen vom Typ Retain und Persistent behalten ihren Wert bei Download, Online Change und Reset. Bei einem Reset-Kalt oder Reset-Ursprung jedoch verlieren auch diese Variablen Ihre Werte. Der Anwender kann jedoch die Werte im File-System oder in Netzwerk abspeichern und sie selbst z.B. nach einem Wechsel der CPU wiederherstellen . |
 
 ![ontime](ontime.gif)

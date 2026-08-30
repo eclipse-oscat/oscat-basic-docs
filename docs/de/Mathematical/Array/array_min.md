@@ -11,7 +11,7 @@
 ## ARRAY_MIN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	PT** | Pointer (Zeiger auf das Array) |
 | **SIZE** | UINT (Größe des Arrays) |

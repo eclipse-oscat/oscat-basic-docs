@@ -11,7 +11,7 @@
 ## Type	Funktion : DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (Eingangsdatum) |
 | **Output** | DINT (Tag im Monat des Eingangsdatums) |
 | | Die Funktion DAY_OF_DATE berechnet den Tag seit dem 1.1.1970. Das Ergebnis der Funktion ist vom Typ DINT weil der gesamte DATE Range 49710 Tage umfasst. |

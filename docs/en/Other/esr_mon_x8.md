@@ -11,7 +11,7 @@
 ## ESR_MON_X8
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	S0..7** | Byte  (  status Inputs  ) |
 | **DT_IN** | DATE_TIME (time-date-time stamp for input) |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **L** | REAL (Lockout Wert) |
 | **Output	Y** | REAL (Ausgangswert) |

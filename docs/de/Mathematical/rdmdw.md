@@ -11,7 +11,7 @@
 ## RDMDW
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | DWORD |
 | **Input	LAST** | DWORD (Letzter berechneter Wert) |
 | **Output** | DWORD (Zufälliges Bitmuster) |

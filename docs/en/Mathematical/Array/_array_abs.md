@@ -11,7 +11,7 @@
 ## _ARRAY_ABS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	PT** | Pointer  (Pointer to the array) |
 | **SIZE** | UINT (size of the array) |

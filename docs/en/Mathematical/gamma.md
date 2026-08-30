@@ -11,7 +11,7 @@
 ## GAMMA
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **Output** | REAL (Gamma function) |

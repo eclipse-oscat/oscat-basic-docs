@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | [VECTOR_3](../../Data Types/vector_3.md) (vector with the coordinates X, Y, Z) |
 | **B** | [VECTOR_3](../../Data Types/vector_3.md) (vector with the coordinates X, Y, Z) |
 | **Output** | BOOL (TRUE if the two vectors are parallel) |

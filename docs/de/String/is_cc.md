@@ -11,14 +11,14 @@
 ## IS_CC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	STR** | STRING (Eingabestring) |
 | **CMP** | STRING (Vergleichszeichen) |
 | **Output** | BOOL (TRUE wenn STR nur die im STRING CMP aufgelisteten |
 | | Zeichen enthält) |
 | | IS_CC testet ob in der Zeichenkette STR nur die in STR aufgelisteten Zeichen enthalten sind. Wird ein anderes Zeichen gefunden gibt die Funktion FALSE zurück. |
-| **Beipiele** |  |
+| **Beipiele** | |
 | | IS_CC('3.14', '0123456789.') = TRUE |
 | | IS_CC('-3.14', '0123456789.') = FALSE |
 

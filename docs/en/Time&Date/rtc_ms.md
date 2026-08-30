@@ -11,7 +11,7 @@
 ## RTC_MS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	SET** | BOOL (set input) |
 | **[SDT](../Data Types/sdt.md)** | DT (set date and time) |

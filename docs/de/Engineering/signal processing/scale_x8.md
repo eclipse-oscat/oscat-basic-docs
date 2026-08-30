@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN1 .. 8** | BOOL (Eingangswerte) |
 | **K** | REAL (Multiplikator) |
 | **O** | REAL (Offset) |

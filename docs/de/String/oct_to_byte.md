@@ -11,7 +11,7 @@
 ## OCT_TO_BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BYTE |
 | **Input	OCT** | STRING(10) (Oktale Zeichenkette) |
 | **Output** | BYTE (Ausgangswert) |

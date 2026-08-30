@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL(Eingangswert) |
 | **Output** | BOOL (TRUE, wenn der Eingang negativ ist) |
 | | Die Funktion SIGN_R liefert TRUE zurück, wenn der Eingangswert negativ ist. Die Eingangswerte sind vom Typ REAL. |

@@ -11,7 +11,7 @@
 ## SCALE_R
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **I_LO** | REAL (Eingangswert min) |

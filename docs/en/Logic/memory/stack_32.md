@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DIN** | DWORD (data input) |
 | **E** | BOOL (enable input) |
 | **RD** | BOOL (read command) |

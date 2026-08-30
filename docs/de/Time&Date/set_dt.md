@@ -11,7 +11,7 @@
 ## Type	Funktion : DATE_TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	YEAR** | INT (Jahreszahl) |
 | **MONTH** | INT (Monat) |
 | **DAY** | INT (Tag) |

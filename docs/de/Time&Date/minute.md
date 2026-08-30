@@ -11,7 +11,7 @@
 ## MINUTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | INT |
 | **Input	ITOD** | TIMEOFDAY (Tageszeit) |
 | **Output** | INT (aktuelle Minute) |

@@ -11,7 +11,7 @@
 ## Type	Function: BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (input) |
 | **N** | INT (number of bits 0..31) |
 | **Output** | BOOL (output bit) |

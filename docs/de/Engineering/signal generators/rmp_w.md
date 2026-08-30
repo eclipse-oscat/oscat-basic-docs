@@ -11,7 +11,7 @@
 ## RMP_W
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	SET** | BOOL (Set Eingang) |
 | **PT** | TIME (Dauer einer Rampe 0..65535) |

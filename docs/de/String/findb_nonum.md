@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | INT (Position des letzten Buchstaben, der keine Nummer ist) |
 | | Die Funktion FINDB_NONUM durchsucht STR von rechts nach links und liefert die letzte Stelle die keine Nummer ist zurück. |

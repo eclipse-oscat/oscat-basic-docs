@@ -11,7 +11,7 @@
 ## Type	Function: DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | INT (input) |
 | **Output** | DINT (Faculty of X) |
 | | The function  FACT calculates the factorial of X. |

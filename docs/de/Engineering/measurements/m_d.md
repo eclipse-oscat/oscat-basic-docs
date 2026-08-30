@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	START** | BOOL (Eingangssignal) |
 | **STOP** | BOOL (Eingangssignal) |
 | **TMAX** | TIME (Timeout für ET) |

@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | DWORD (input signal) |
 | **Output	Q** | BOOL (X ascending = TRUE) |
 | **TU** | BOOL (TRUE if the input X increases) |

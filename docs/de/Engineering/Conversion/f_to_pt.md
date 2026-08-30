@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	F** | REAL (Frequenz) |
 | **Output** | TIME (Periodendauer) |
 | | F_TO_PT rechnet einen Frequenzwert von Hz in die entsprechende Periodendauer um. |

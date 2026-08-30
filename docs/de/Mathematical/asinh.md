@@ -11,11 +11,11 @@
 ## ASINH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |
-| **ASINHBerechnet den Arcus Sinus Hyperbolicus nach folgender Formel** |  |
+| **ASINHBerechnet den Arcus Sinus Hyperbolicus nach folgender Formel** | |
 
 ![asinh](asinh.gif)
 

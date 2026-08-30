@@ -11,11 +11,11 @@
 ## ACOTH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |
-| **ACOTHBerechnet den Arcus Cotangens Hyperbolicus nach folgender Formel** |  |
+| **ACOTHBerechnet den Arcus Cotangens Hyperbolicus nach folgender Formel** | |
 
 ![acoth](acoth.gif)
 

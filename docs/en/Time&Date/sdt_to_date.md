@@ -11,7 +11,7 @@
 ## Type	Function: DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DTI** | [SDT](../Data Types/sdt.md) (structured input value as date / time value) |
 | **Output** | DATE (Date value) |
 | | SDT_TO_DATE produces a date value of a structured date-time value |

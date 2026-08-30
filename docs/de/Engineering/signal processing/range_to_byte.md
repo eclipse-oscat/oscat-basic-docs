@@ -11,7 +11,7 @@
 ## RANGE_TO_BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktion |
 | **Input	X** | REAL (Eingangswert) |
 | **LOW** | REAL (untere Bereichsgrenze) |

@@ -11,7 +11,7 @@
 ## MANUAL_4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	I0..I3** | BOOL (Eingangssignale) |
 | **MAN** | BOOL (Umschaltung auf Handbetrieb) |

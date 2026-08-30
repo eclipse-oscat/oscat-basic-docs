@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md)  (Input) |
 | **Output** | REAL (result) |
 | | CABS calculates the length of the vector of a complex number The absolute value is also module or Magnitude mentioned. |

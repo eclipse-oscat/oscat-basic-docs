@@ -11,7 +11,7 @@
 ## Type	Funktion : DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | DINT (Ausgangswert) |
 | | Die Funktion FLOOR2 gibt den größten ganzzahligen Wert kleiner gleich X zurück. |

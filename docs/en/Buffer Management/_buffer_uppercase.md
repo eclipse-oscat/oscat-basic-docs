@@ -11,7 +11,7 @@
 ## _BUFFER_UPPERCASE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	PT** | POINTER TO BYTE (address of the  Buffer  ) |
 | **SIZE** | UINT (size of the buffer) |

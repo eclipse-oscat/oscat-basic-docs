@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **Output** | INT (  Signum  the input X) |
 | | The function SGN  calculates the  Signum  of X. |

@@ -11,7 +11,7 @@
 ## LIST_LEN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | INT |
 | **Input	SEP** | BYTE (Separationszeichen der Liste) |
 | **I/O	LIST** | STRING(LIST_LENGTH) (Eingangsliste) |

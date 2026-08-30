@@ -11,12 +11,12 @@
 ## SQRTN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **N** | INT (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |
-| **SQRTN Berechnet die N-fache Wurzel aus X nach folgender Formel** |  |
+| **SQRTN Berechnet die N-fache Wurzel aus X nach folgender Formel** | |
 
 ![sqrtn](sqrtn.gif)
 

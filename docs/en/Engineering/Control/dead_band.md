@@ -11,7 +11,7 @@
 ## DEAD_BAND
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function |
 | **Input	X** | REAL (input) |
 | **L** | REAL (  Lockout  Value) |

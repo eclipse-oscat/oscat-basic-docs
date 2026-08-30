@@ -11,7 +11,7 @@
 ## SH_T
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	IN** | REAL (input signal) |
 | **E** | BOOL ( enable Signal) |

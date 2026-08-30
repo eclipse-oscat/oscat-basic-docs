@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (input STRING) |
 | **POS** | INT (start position) |
 | **Output** | INT (pos of first character that is not a control character) |

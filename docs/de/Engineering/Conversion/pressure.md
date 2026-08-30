@@ -11,7 +11,7 @@
 ## PRESSURE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	MWS** | REAL (Wassersäule in Meter) |
 | **TORR** | REAL (Torr Bzw. Quecksilbersäule in mm) |

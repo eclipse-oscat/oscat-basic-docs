@@ -11,13 +11,13 @@
 ## Type	FUNKTION : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RES** | REAL (gemessener Widerstandswert in Ohm) |
 | **RN** | REAL (Widerstandswert des Sensors bei 25 °C) |
 | **B** | REAL (Spezifikation des Sensors) |
 | **Output** | REAL (gemessene Temperatur) |
 | | TEMP_NTC errechnet aus dem gemessenen Widerstand und den Parametern des Sensors die gemessene Temperatur. RN ist der Widerstandswert des Sensors bei 25 °C und B ist Abhängig vom Sensor und der Spezifikation des Sensors zu entnehmen. |
-| **Der Baustein errechnet die Temperatur nach folgender Formel** |  |
+| **Der Baustein errechnet die Temperatur nach folgender Formel** | |
 
 ![temp_ntc](temp_ntc.gif)
 

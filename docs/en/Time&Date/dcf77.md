@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	REC** | BOOL (input for the DCF77 receiver) |
 | **SET** | BOOL (Asynchronous SET input) |
 | **[SDT](../Data Types/sdt.md)** | DT (initial value for RTC) |

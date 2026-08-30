@@ -11,7 +11,7 @@
 ## ESR_MON_R4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	R0.. 3** | REAL (signal input) |
 | **DT_IN** | DATE_TIME (time-date-input stamp for time-stamp) |

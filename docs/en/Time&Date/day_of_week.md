@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (date) |
 | **Output** | INT (month in the year of the input date) |
 | | The function calculates the DAY_OF_WEEK week from the date of receipt IDATE. |

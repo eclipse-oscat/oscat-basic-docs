@@ -11,7 +11,7 @@
 ## Parset
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	A0** | BOOL (selection input 0) |
 | **A1** | BOOL (selection input 1) |

@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## Die Struktur SDT definiert ein strukturiertes Zeit- Datums- Format.
+## Die Struktur SDT definiert ein strukturiertes Zeit- Datums- Format
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.YEAR** | INT | Jahr |
 | ***.MONTH** | INT | Monat |
 | ***.DAY** | INT | Tag |

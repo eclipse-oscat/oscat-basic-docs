@@ -11,7 +11,7 @@
 ## LIST_ADD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	SEP** | BYTE (Separationszeichen der Liste) |
 | **INS** | STRING (Neues Element) |

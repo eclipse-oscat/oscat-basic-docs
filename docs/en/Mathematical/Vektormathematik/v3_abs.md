@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | [VECTOR_3](../../Data Types/vector_3.md) (vector with the coordinates X, Y, Z) |
 | **Output** | REAL (Absolute length of the vector) |
 | | V3_ABS calculates the absolute value (length) of a vector in a three-dimensional coordinate system. |

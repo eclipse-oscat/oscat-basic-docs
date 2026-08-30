@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md) (Eingangswert) |
 | **Output** | REAL (Ergebnis) |
 | | CABS berechnet die Länge des Vektors einer komplexen Zahl. Der Absolutwert wird auch Modul oder Magnitude genannt. |

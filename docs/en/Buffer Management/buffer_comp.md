@@ -11,7 +11,7 @@
 ## BUFFER_COMP
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | INT |
 | **Input	PT1** | POINTER (address of the first Buffer ) |
 | **Size1** | INT (size of the first buffer) |

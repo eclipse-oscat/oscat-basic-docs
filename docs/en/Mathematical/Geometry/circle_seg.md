@@ -11,7 +11,7 @@
 ## CIRCLE_SEG
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	RX** | REAL	(Circle radius) |
 | **HX** | REAL	(Height of Sektantlinie) |

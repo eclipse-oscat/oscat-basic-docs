@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Eingangssignal) |
 | **TC** | TIME (Zeit in der die Clicks stattfinden müssen) |
 | **Output	Q0** | BOOL (Ausgangssignal für steigende Flanke |

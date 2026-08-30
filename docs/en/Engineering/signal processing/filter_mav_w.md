@@ -11,7 +11,7 @@
 ## Type	Function: WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | WORD (input) |
 | **N** | UINT (number of assigned values) |
 | **RST** | BOOL (asynchronous reset input) |

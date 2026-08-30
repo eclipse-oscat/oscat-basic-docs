@@ -11,7 +11,7 @@
 ## TIMER_EVENT
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.TYP** | BYTE | Ereignistyp |
 | ***.CHANNEL** | BYTE | Kanal |
 | ***.DAY** | BYTE | Tag oder Tage |

@@ -11,7 +11,7 @@
 ## SCALE_B8
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input** | IN1 .. 8 bytes (input values) |
 | **K** | REAL (multiplier) |

@@ -11,7 +11,7 @@
 ## PWM_DC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	F** | REAL (output frequency) |
 | **DC** | REAL (duty cycle 0..1) |

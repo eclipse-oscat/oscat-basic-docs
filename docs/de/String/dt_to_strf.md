@@ -11,7 +11,7 @@
 ## DT_TO_STRF
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | STRING |
 | **Input	DTI** | DT (Datum und Zeit Eingangswert) |
 | **MS** | INT (Millisekunden Eingang) |
@@ -19,7 +19,7 @@
 | **LANG** | INT (Sprachvorgabe) |
 | **Output** | STRING (Ergebnis String) |
 | | DT_TO_STRF konvertiert einen DATETIME Wert in eine formatierte Zeichenkette. Am Eingang DTI liegt der zu konvertierende DATETIME Wert an und mit der Zeichenkette FMT wird das entsprechende Ausgangsformat bestimmt. Der Eingang LANG bestimmt dabei die zu benutzende Sprache (0= LANGUAGE_DEFAULT, 1= Englisch und 2 = Deutsch). Die Spracheinstellungen werden im entsprechenden Absatz der Globalen Konstanten vorgenommen und können dort angepasst oder Erweitert werden. Zusätzlich zu Datum und Zeit können am Eingang MS auch Millisekunden verarbeitet werden. |
-| **Die erzeugte Zeichenkette entspricht der Zeichenkette FMT wobei in der Zeichenkette alle Zeichen '#' gefolgt von einem Großbuchstaben mit dem entsprechenden Wert ersetzt werden. Die folgende Tabelle definiert die Formatierungszeichen** |  |
+| **Die erzeugte Zeichenkette entspricht der Zeichenkette FMT wobei in der Zeichenkette alle Zeichen '#' gefolgt von einem Großbuchstaben mit dem entsprechenden Wert ersetzt werden. Die folgende Tabelle definiert die Formatierungszeichen** | |
 
 ![dt_to_strf](dt_to_strf.gif)
 

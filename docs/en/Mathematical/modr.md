@@ -11,7 +11,7 @@
 ## MODR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	IN** | REAL (Dividend) |
 | **DIVI** | REAL (divisor) |

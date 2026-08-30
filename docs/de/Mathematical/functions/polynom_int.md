@@ -11,14 +11,14 @@
 ## POLYNOM_INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktion |
 | **Input	X** | REAL (Eingangssignal) |
 | **XY** | ARRAY[1..5,0..1] (Aufsteigend sortierte Wertepaare) |
 | **PTS** | INT (Anzahl der Wertepaare) |
 | **Output** | REAL (Ausgangssignal) |
 | | POLYNOM_INT interpoliert eine Anzahl von Wertepaaren mit einem Polynom N-fachen Grades. Die Anzahl der Wertepaare ist PTS und N entspricht der Anzahl der Wertepaare (PTS). Eine beliebige Kennlinie wird mit maximal 5 Koordinatenwerten (X,Y) beschrieben und intern mit einem Polynom beschrieben. Die Definition der Koordinatenwerte wird in einem Array übergeben welches die Kennlinie mit einzelnen X,Y Wertepaaren beschreibt. Die Wertepaare müssen aufsteigend nach dem X_Wert Sortiert sein. Wird ein X-Wert außerhalb des durch die Wertepaare beschriebenen Bereiches abgefragt, so wird dieser gemäß dem ermittelten Polygon berechnet, es ist hierbei aber zu beachten das durch ein Polynom höheren Grades Schwingungen oberhalb und unterhalb des Definitionsbereiches auftreten können und berechnete Werte in diesem Bereich meist nicht sinnvoll sind. Vor der Anwendung einer Polynominterpolation sind unbedingt Grundlagen hierzu, zum Beispiel in Wikipedia, nachzulesen. Um die Anzahl der Definitionspunkte flexibel zu halten wird am Eingang PTS die Anzahl der Punkte vorgegeben. Die mögliche Punktezahl liegt im Bereich 3 bis 5, wobei jeder Einzelpunkt mit X- und Y-Wert dargestellt ist. Ein Polynominterpolation mit mehr als 5 Punkten führt zu erhöhter Schwingneigung und ist aus diesem Grunde abzulehnen. |
-| **Das folgende Beispiel zeigt die Definition für das Array XY und einige Werte** |  |
+| **Das folgende Beispiel zeigt die Definition für das Array XY und einige Werte** | |
 | | VAR |
 
 ![polynom_int](polynom_int.gif)

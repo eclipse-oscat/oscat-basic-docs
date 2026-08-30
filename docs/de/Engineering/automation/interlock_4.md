@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	I0** | BOOL (Eingangssignal 0) |
 | **I1** | BOOL (Eingangssignal 1) |
 | **I2** | BOOL (Eingangssignal 2) |

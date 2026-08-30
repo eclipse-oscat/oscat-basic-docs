@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	CHA** | BOOL (channel A of sender) |
 | **CHB** | BOOL (channel B of sender) |
 | **RST** | BOOL (Reset) |

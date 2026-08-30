@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangssignal) |
 | **K** | REAL (Multiplikator) |
 | **RUN** | BOOL (Freigabe Eingang) |

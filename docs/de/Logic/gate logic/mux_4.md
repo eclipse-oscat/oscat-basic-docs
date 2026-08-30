@@ -11,7 +11,7 @@
 ## MUX_4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	D0** | BOOL (Eingang 0) |
 | **D1** | BOOL (Eingang 1) |

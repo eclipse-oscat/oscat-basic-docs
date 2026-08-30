@@ -11,7 +11,7 @@
 ## OM_TO_F
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	OM** | REAL (Kreisfrequenz Omega) |
 | **Output** | REAL (Frequenz in Hz) |

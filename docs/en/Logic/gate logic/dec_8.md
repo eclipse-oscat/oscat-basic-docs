@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	D** | BOOL (input bit) |
 | **A0** | BOOL (address bit0) |
 | **A1** | BOOL (address bit1) |
@@ -25,8 +25,8 @@
 | **Q6** | BOOL (TRUE with A0 = 0 and A1 = 1 and A2 = 1) |
 | **Q7** | BOOL (TRUE with A0 = 1 and A1 =1 and A2 = 1) |
 | | DEC_8 is an 8-bit decoder module If A0 = 0 and A1 = 0 and A2 = 0, the D input is pased to output Q0, if A0 = 1 and A1 = 1 and A2 = 1 the D is connected to Q3. In other words, Q0 = 1 if D = 1 and A0 = 0 and A1 = 0 A2 = 0. |
-| **The following diagram illustrates the logic of the module** |  |
-| **Logical connection** |  |
+| **The following diagram illustrates the logic of the module** | |
+| **Logical connection** | |
 | **Q0 = D & /A0 & /A1 & /A2** | Q1 = D & A0 & /A1 & /A2 |
 | **Q2 = D & /A0 & A1 & /A2** | Q3 = D & A0 & A1 & /A |
 | **Q4 = D & /A0 & /A1 & A2** | Q5 = D & A0 & /A1 & A2 |

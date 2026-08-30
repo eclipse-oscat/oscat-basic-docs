@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | TIME (Periodendauer) |
 | **Output	Q** | BOOL (Ausgangssignal) |
 | | Gen_SQ ist ein Rechteckgenerator mit programmierbarer Periodendauer und einem festen Tastverhältnis von 50%. Der Eingang PT legt die Periodendauer fest und am Ausgang Q steht das Ausgangssignal zur Verfügung. |

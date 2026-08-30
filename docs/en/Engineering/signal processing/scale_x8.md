@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN1 .. 8** | BOOL (input values) |
 | **K** | REAL (multiplier) |
 | **O** | REAL (offset) |

@@ -11,7 +11,7 @@
 ## DWORD_OF_WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | DWORD |
 | **Input	W1** | WORD (Eingangs WORD 1) |
 | **W0** | WORD (Eingangs WORD 0) |

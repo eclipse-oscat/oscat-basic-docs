@@ -11,7 +11,7 @@
 ## FRMP_B
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BYTE |
 | **Input	START** | BYTE (Startwert) |
 | **DIR** | BOOL (Richtung der Rampe) |

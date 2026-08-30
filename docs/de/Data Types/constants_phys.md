@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## Diese Struktur definiert physikalische Konstanten. Die Struktur PHYS der Globalen Variablenliste stellt diese in der Bibliothek zur Verfügung.
+## Diese Struktur definiert physikalische Konstanten. Die Struktur PHYS der Globalen Variablenliste stellt diese in der Bibliothek zur Verfügung
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.C** | REAL := 299792458 | Lichtgeschwindigkeit in m/s |
 | ***.E** | REAL := 1.60217653E-19 | Elementarladung in Coulomb = A * s |
 | ***.G** | REAL := 9.80665 | Erdbeschleunigung in m / s² |

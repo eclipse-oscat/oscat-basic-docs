@@ -11,7 +11,7 @@
 ## RMP_W
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	SET** | BOOL (set input) |
 | **PT** | TIME (duration of a ramp 0..65535) |

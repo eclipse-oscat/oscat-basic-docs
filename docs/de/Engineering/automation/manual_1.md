@@ -11,7 +11,7 @@
 ## MANUAL_1
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	IN** | BOOL (Eingangssignal) |
 | **MAN** | BOOL (Umschaltung auf Handbetrieb) |

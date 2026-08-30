@@ -11,7 +11,7 @@
 ## Type	Function: TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (number of hours with decimals) |
 | **Output** | TIME (TIME) |
 | | The function HOUR_TO_TIME calculates a time value (TIME) from the input value in hours as REAL. |

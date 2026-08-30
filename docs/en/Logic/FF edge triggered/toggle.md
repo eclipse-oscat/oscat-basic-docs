@@ -11,7 +11,7 @@
 ## TOGGLE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	CLK** | BOOL (clock input) |
 | **RST** | BOOL (asynchronous reset) |

@@ -11,7 +11,7 @@
 ## _RMP_NEXT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	E** | BOOL (  Enable Input) |
 | **IN** | BOOL (input) |
@@ -23,7 +23,7 @@
 | **UP** | BOOL (signals a rising ramp) |
 | **DN** | BOOL (signals a falling ramp) |
 | | RMP_NEXT follows at the output OUT to the input signal IN with the in TR and TF defined rising or falling flanks. Unlike RMP_SOFT the flank of RMP_NEXT runs until it underrun or overrun the endpoint and is therefore suitable for control tasks. Changing the value of IN so a rising ramp with TR or a falling flank with TF starts at the output OUT until the value of OUT has overrun or underrun the IN. The output then remains at this value. The outputs of UP and DN shows just whether a rising or a falling edge are created. The output DIR indicates the direction of change at IN, if IN is not changed, the output remains at the last state. The lock time TL determines the delay time between the direction reversal. |
-| **The following graph shows the waveform at OUT when changing the input signal at IN** |  |
+| **The following graph shows the waveform at OUT when changing the input signal at IN** | |
 
 ![_rmp_next](_rmp_next.gif)
 

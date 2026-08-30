@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RX** | REAL (Kreisradius der Grundfläche) |
 | **HX** | REAL (Höhe des Kegels) |
 | **Output** | REAL (Volumen des Kegels) |

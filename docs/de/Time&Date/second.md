@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ITOD** | TOD (Tageszeit) |
 | **Output** | REAL (Sekunden und Millisekunden der Tageszeit) |
 | | Die Funktion SECOND extrahiert den Sekundenanteil aus der Tageszeit |

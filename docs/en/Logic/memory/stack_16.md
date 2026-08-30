@@ -11,7 +11,7 @@
 ## STACK_16
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	DIN** | DWORD (data input) |
 | **E** | BOOL (enable input) |

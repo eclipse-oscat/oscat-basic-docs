@@ -11,7 +11,7 @@
 ## Type	Function: DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (if TRUE the module provides the   release date) |
 | **Output** | (Version of the library) |
 | | OSCAT_VERSION iprovides if IN = FALSE the current version number as DWORD. If IN is set to TRUE then the  release  date of the current version as a DWORD is returned. |

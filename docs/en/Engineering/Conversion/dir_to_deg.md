@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DIR** | STRING(3) (direction in compass readings) |
 | **L** | INT (language selection) |
 | **Output** | INT (direction in degrees) |

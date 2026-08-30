@@ -11,13 +11,13 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	N** | INT (Clock Teiler) |
 | **Output	Q** | BOOL (Taktausgang) |
 | | CLK_N erzeugt einen Impuls alle X Millisekunden basierend auf der SPS internen 1ms Referenz. Die Impulse sind exakt einen SPS Zyklus lang und werden alle 2^N Millisekunden erzeugt. |
 | | Die Periodendauer beträgt 1ms für N=0, 2ms für N=1, 4ms für N=2 usw. |
 | | CLK_N ersetzt die Bausteine CLK_1ms, CLK_2ms, CLK_4ms und CLK_8ms aus älteren Bibliotheken. |
-| **Das nachfolgende Bild zeigt das Ausgangssignal für N=0** |  |
+| **Das nachfolgende Bild zeigt das Ausgangssignal für N=0** | |
 
 ![clk_n](clk_n.gif)
 

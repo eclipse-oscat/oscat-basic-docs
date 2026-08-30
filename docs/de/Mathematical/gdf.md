@@ -11,12 +11,12 @@
 ## GDF
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Gundermannfunktion) |
 | | GDF berechnet die Gundermannfunktion. |
-| **Die Berechnung erfolgt nach der Formel** |  |
+| **Die Berechnung erfolgt nach der Formel** | |
 | | Das Ergebnis von GDF liegt zwischen -π/2 und +π/2. |
 | | GDF(0) = 0 |
 

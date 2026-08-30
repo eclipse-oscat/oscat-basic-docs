@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN0** | DWORD (Bitsequenz für Q0) |
 | **IN1** | DWORD (Bitsequenz für Q1) |
 | **IN2** | DWORD (Bitsequenz für Q1) |

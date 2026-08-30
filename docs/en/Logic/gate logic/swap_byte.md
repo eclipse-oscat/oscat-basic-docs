@@ -11,7 +11,7 @@
 ## Type	Function: WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | WORD (input data) |
 | **Output** | WORD (result) |
 | | SWAP_BYTE exchanges the  High  and  Low  Bytes in a WORD. |

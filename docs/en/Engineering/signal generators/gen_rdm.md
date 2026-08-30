@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | TIME (period time) |
 | **AM** | REAL (signal amplitude) |
 | **OS** | REAL (signal offset) |

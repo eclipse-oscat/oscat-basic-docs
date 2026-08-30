@@ -11,7 +11,7 @@
 ## Type	Function: BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	in** | DINT (input) |
 | **Output** | BOOL (TRUE, if in straight) |
 | | The function  EVEN = TRUE if the input IN is even and FALSE for odd IN. |

@@ -11,7 +11,7 @@
 ## MIN3
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	IN1** | REAL (input 1) |
 | **IN2** | REAL (input 2) |

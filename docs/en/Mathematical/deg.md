@@ -11,7 +11,7 @@
 ## DEG
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	Rad** | REAL (angle in radians) |
 | **Output** | REAL (angle in degrees) |

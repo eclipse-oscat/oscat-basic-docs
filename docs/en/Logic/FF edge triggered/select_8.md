@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	E** | BOOL (  Enable  for outputs) |
 | **SET** | BOOL (Asynchronous Set) |
 | **IN** | BYTE (default value for set) |
@@ -24,7 +24,7 @@
 
 ![select_8](select_8.gif)
 
-|  | E | SET | IN | UP | DN | RST | Q | STATE |
+| | E | SET | IN | UP | DN | RST | Q | STATE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Reset | X | - | - | - | - | 1 | Q0 if EN=1 | 0 |
 | Set | X | 1 | N | - | - | 0 | QN if EN=1 | N |

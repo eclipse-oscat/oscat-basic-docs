@@ -11,7 +11,7 @@
 ## Capitalize
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	 Function** | STRING |
 | **Input	STR** | STRING (String input) |
 | **Output** | STRING (result STRING) |

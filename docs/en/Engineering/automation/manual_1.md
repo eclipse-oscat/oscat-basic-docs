@@ -11,7 +11,7 @@
 ## MANUAL_1
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	IN** | BOOL (Input) |
 | **MAN** | BOOL (manual override) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabe STRING) |
 | **Output** | STRING (Ergebnis STRING) |
 | | Die Funktion EXEC arbeitet Mathematische Ausdrücke ab und liefert das Ergebnis als STRING zurück. Der Ausdruck darf nur ein einfacher Ausdruck mit einem Operator und ohne Klammern sein. Bei Fehlern, wie zum Beispiel einem Teilen durch Null liefert EXEC den Rückgabestring 'ERROR'. |

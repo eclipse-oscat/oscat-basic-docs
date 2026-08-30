@@ -11,7 +11,7 @@
 ## MONTH_OF_DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | INT |
 | **Input	IDATE** | DATE (date) |
 | **Output** | INT (month in the year of the input date) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | WORD (Eingangswert) |
 | **N** | UINT (Anzahl der ermittelten Werte) |
 | **RST** | BOOL (asynchroner Reset Eingang) |

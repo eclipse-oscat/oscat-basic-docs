@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Zeichenkette) |
 | **CHR** | Byte (Suchzeichen) |
 | **Output** | STRING (Ergebnis STRING) |

@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | [VECTOR_3](../../Data Types/vector_3.md) (vector with the coordinates X, Y, Z) |
 | **Output** | BOOL (TRUE if vector is a zero vector) |
 | | V3_NUL checks if the vector A is a zero vector. A vector is then a zero vector if all the components (X, Y, Z) are zero. |

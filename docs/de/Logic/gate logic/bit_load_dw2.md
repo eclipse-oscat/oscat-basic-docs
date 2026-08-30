@@ -11,7 +11,7 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	I** | DWORD (Eingangs Wert) |
 | **D** | BOOL (Wert der zu ladenden Bits) |
 | **P** | INT (Position des zu ladenden Bits) |

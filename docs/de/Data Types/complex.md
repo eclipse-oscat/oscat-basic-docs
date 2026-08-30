@@ -11,6 +11,6 @@
 ## Mit der Struktur COMPLEX werden komplexe Zahlen dargestellt-
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | ***.RE** | (Realteil einer Komplexen Zahl) |
 | ***.IM** | Imaginärteil einer Komplexen Zahl) |

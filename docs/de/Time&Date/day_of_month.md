@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (Eingangsdatum) |
 | **Output** | INT (Tag im Monat des Eingangsdatums) |
 | | Die Funktion DAY_OF_MONTH berechnet den Tag des Monats aus dem Eingangsdatum IDATE. |

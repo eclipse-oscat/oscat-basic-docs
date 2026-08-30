@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangswert) |
 | **Output** | DWORD (Ausgangswort zum A/D Wandler) |
 | **Setup	BIT_0** | INT (Stelle des niederwertigesten Bits des Datenwortes) |

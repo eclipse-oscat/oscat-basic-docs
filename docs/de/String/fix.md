@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabestring) |
 | **L** | INT (feste Länge des Ausgabestrings) |
 | **C** | BYTE (Füllzeichen beim Auffüllen) |

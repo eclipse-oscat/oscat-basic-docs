@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	LOW** | REAL (unterer Grenzwert) |
 | **IN** | REAL (Eingangswert) |
 | **HIGH** | REAL (oberer Grenzwert) |

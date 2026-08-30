@@ -11,7 +11,7 @@
 ## PT_TO_F
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	PT** | TIME (Periodendauer in Sekunden) |
 | **Output** | REAL (Frequenz in Hz) |

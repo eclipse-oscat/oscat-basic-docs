@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (Eingangs Daten) |
 | **POS** | INT (Position) |
 | **Output** | BYTE (Ausgangsbyte) |

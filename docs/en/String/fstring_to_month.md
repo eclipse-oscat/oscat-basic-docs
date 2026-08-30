@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	MTH** | STRING(20) (String input) |
 | **LANG** | INT (language) |
 | **Output** | INT (month number 1..12) |

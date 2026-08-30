@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Eingangssignal) |
 | **N** | INT (Anzahl der zu dekodierenden Clicks) |
 | **TC** | TIME (Zeit in der die Clicks stattfinden müssen) |

@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **Output** | INT (output value) |
 | | The CEIL function returns the smallest integer value greater or equal than X. |

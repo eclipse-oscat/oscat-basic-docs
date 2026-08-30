@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangswert) |
 | **ON** | REAL (oberer Schwellenwert) |
 | **OFF** | REAL (unterer Schwellenwert) |

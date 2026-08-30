@@ -11,7 +11,7 @@
 ## CARG
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md) (Eingangswert) |
 | **Output** | REAL (Ergebnis) |

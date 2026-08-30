@@ -11,11 +11,11 @@
 ## Type	Function: BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (characters) |
 | **Output** | BOOL (TRUE IN a sign of a..z, A..Z or Umlaut ) is |
 | | ISC_ALPHA tests whether the character IN is an alphabetic character. If IN is a sign A..Z, a..z or any umlaut, the function returns TRUE, if not the function returns FALSE. In examining the Global Setup EXTENDED_ASCII constant is considered. If EXTENDED_ASCII = TRUE the extended ASCII character-set to be considered in accordance with ISO 8859-1. Umlauts like Ä, Ö, Ü are considered only if the global constant   EXTENDED_ASCII = TRUE. |
-| **The following  Table  Explains the code** |  |
+| **The following  Table  Explains the code** | |
 
 ![is_alpha](is_alpha.gif)
 

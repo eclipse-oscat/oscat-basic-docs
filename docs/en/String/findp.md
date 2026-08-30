@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (String input) |
 | **SRC** | STRING (search string) |
 | **POS** | INT (from the position being sought) |

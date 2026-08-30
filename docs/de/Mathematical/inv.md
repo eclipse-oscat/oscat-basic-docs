@@ -11,11 +11,11 @@
 ## INV
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL ( 1 / X ) |
-| **INV berechnet den Kehrwert von X** |  |
+| **INV berechnet den Kehrwert von X** | |
 
 ![inv](inv.gif)
 

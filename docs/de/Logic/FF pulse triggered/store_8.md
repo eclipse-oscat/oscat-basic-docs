@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	SET** | BOOL (asynchroner Set) |
 | **D0..D7** | BOOL (Data Input Bit 0..7) |
 | **CLR** | BOOL (Schrittweise Rücksetzen Eingang) |

@@ -11,7 +11,7 @@
 ## SCALE_X2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktion |
 | **Input	IN1 .. 2** | BOOL (Eingangswerte) |
 | **K** | REAL (Multiplikator) |

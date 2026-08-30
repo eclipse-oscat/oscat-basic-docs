@@ -11,7 +11,7 @@
 ## LENGTH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	M** | REAL (Meter) |
 | **P** | REAL (Typographischer Punkt) |

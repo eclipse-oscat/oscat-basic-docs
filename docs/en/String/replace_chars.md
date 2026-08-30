@@ -11,7 +11,7 @@
 ## REPLACE_CHARS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | STRING |
 | **Input	STR** | STRING (String input) |
 | **SRC** | STRING (search strings) |

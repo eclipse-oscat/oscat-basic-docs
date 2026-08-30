@@ -11,7 +11,7 @@
 ## M_TX
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	IN** | BOOL (Eingangssignal) |
 | **TMAX** | TIME (Timeout für ET) |

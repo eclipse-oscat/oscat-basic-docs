@@ -11,7 +11,7 @@
 ## IS_NCC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	STR** | STRING (String input) |
 | **CMP** | STRING (comparison characters) |

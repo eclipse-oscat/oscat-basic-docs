@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input signal) |
 | **DI** | DATE (date input) |
 | **RST** | BOOL (Reset input) |
@@ -24,7 +24,7 @@
 | **LAST_YEAR** | REAL (consumption value of last year) |
 | **Current_year** | REAL (consumption value of the current year) |
 | | METER_STAT calculates the consumption of the current day, week, month and year and shows the value of the last corresponding period. The accumulated consumption value is at the IN input, while at the DI input is applied the current date. With the RST input, the counter can be reset at any time. For ease of storage in the persistent and retentive memory, the outputs are defined as I / O. |
-| **The following example shows the application of METER_STAT with the module METER** |  |
+| **The following example shows the application of METER_STAT with the module METER** | |
 
 ![meter_stat](meter_stat.gif)
 

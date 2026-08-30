@@ -11,11 +11,11 @@
 ## INV
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **Output** | REAL ( 1 / X ) |
-| **INV calculates the inverse of X** |  |
+| **INV calculates the inverse of X** | |
 
 ![inv](inv.gif)
 

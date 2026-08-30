@@ -11,13 +11,13 @@
 ## RES_NI
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	T** | REAL (Temperatur in °C) |
 | **R0** | REAL (Widerstand bei 0 °C) |
 | **Output** | REAL (Widerstandswert) |
 | | RES_NI berechnet den Widerstand eines NI-Widerstandsfühlers aus den Eingangswerten T (Temperatur in °C) und R0 (Widerstand bei 0°C). |
-| **Die Berechnung erfolgt nach der Formel** |  |
+| **Die Berechnung erfolgt nach der Formel** | |
 | | RES_NI = R0 + A*T + B*T²+C*T4 |
 | | A = 0.5485 |
 | | B = 0.665E-3 |

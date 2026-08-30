@@ -11,7 +11,7 @@
 ## Type	 Function  : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (string) |
 | **CHR** | Byte (search characters) |
 | **Output** | STRING (result STRING) |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	UTC** | DATE_TIME (Weltzeit) |
 | **DST_ENABLE** | BOOL (TRUE erlaubt Sommerzeit) |
 | **TIME_ZONE_OFFSET** | INT (Zeitdifferenz zur Weltzeit in Minuten) |

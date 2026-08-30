@@ -11,13 +11,13 @@
 ## RES_NI
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	T** | REAL (temperature in °C) |
 | **R0** | REAL (resistance at 0° C) |
 | **Output** | REAL (resistance) |
 | | RES_NI calculated the resistance of a NI-resistance sensor from the input values T (temperature in°C) and R0 (resistance at 0°C). |
-| **The calculation is done using the formula** |  |
+| **The calculation is done using the formula** | |
 | | RES_NI = R0 + A*T + B*T²+C*T4 |
 | | A = 0.5485 |
 | | B = 0.665E-3 |

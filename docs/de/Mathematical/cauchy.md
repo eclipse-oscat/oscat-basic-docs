@@ -11,7 +11,7 @@
 ## CAUCHY
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **T** | REAL (Eingangswert) |

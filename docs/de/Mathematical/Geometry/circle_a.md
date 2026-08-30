@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RX** | REAL (Kreisradius) |
 | **AX** | REAL (Winkelsegment, 360 = gesamter Kreis) |
 | **Output** | REAL (Fläche des Kreissegments) |

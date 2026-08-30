@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **N** | INT (Exponentialwert) |
 | **Output** | REAL (Ergebnis X^N) |

@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## Diese Struktur definiert Ortsabhängige Konstanten. Die Variable SETUP der Globalen Variablenliste stellt diese in der Bibliothek zur Verfügung.
+## Diese Struktur definiert Ortsabhängige Konstanten. Die Variable SETUP der Globalen Variablenliste stellt diese in der Bibliothek zur Verfügung
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.EXTENDED_ASCII** | BOOL := TRUE erweitert den ASCII Zeichensatz um | Umlaute z.B. ÄÖÜ |
 | ***.CHARNAMES[1..4]** | STRING(253) speichert Unicode Zeichennamen | |
 | ***.MTH_OFS** | ARRAY[1..12] OF INT := 0, 31, 59, 90, 120, 151, 181, 212, | 243, 273, 304, 334; |

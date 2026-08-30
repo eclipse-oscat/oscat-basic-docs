@@ -8,9 +8,9 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## Die Struktur REAL2 simuliert auf Systemen ohne LREAL eine Gleitpunktzahl doppelter Genauigkeit. jedoch mit Einschränkungen und nur mit speziellen Funktionen.
+## Die Struktur REAL2 simuliert auf Systemen ohne LREAL eine Gleitpunktzahl doppelter Genauigkeit. jedoch mit Einschränkungen und nur mit speziellen Funktionen
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.R1** | REAL | Grobteil der Doppelzahl |
 | ***.RX** | REAL | Feinteil der Doppelzahl |

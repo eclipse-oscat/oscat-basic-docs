@@ -11,7 +11,7 @@
 ## M_TX
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	IN** | BOOL (Input) |
 | **TMAX** | TIME (Timeout für ET) |

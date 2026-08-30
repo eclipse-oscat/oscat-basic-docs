@@ -11,7 +11,7 @@
 ## MUX_R4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function |
 | **Input	IN0** | REAL (input 0) |
 | **IN1** | REAL (input value of 1) |

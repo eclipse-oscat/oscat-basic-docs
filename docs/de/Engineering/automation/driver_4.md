@@ -11,7 +11,7 @@
 ## DRIVER_4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	SET** | BOOL (asynchroner Set Eingang) |
 | **IN0..IN3** | BOOL (Schalteingänge) |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **T** | TIME (Verzögerungszeit des Tiefpasses) |
 | **KL** | REAL (Verstärkung des Filters) |

@@ -8,6 +8,6 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## Komplexe Zahlen werden mit dem definierten Typ [COMPLEX](Data Types/complex.md) abgebildet.
+## Komplexe Zahlen werden mit dem definierten Typ [COMPLEX](Data Types/complex.md) abgebildet
 
 Der Typ [COMPLEX](Data Types/complex.md) setzt sich aus einem Realteil und einem Imaginärteil zusammen, beide Komponenten sind vom Typ REAL. Die komplexe Zahl Z vom Typ [COMPLEX](Data Types/complex.md) besteht aus: *.RE	Realteil vom Typ REAL. *.IM	Imaginärteil vom Typ REAL.

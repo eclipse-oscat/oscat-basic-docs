@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	I1** | BOOL (input 1) |
 | **I2** | BOOL (input 2) |
 | **TL** | TIME (lock time) |

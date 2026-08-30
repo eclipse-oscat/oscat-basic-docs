@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **C** | ARRAY[0..7]  of  REAL (polynomial coefficients) |
 | **Output** | REAL (result of the polynomial equation) |

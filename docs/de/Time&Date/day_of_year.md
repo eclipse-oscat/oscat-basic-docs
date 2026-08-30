@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (Eingangsdatum) |
 | **Output** | INT (Tag im Jahr des Eingangsdatums) |
 | | Die Funktion DAY_OF_YEAR berechnet den Tag des Jahres aus dem Eingangsdatum IDATE. Schaltjahre werden entsprechend dem gregorianischen Kalender berücksichtigt. Die Funktion ist definiert für die Jahre 1970 – 2099. |

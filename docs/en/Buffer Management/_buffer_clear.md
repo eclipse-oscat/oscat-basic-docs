@@ -11,7 +11,7 @@
 ## Type	Function : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | POINTER TO BYTE (address of the  Buffer  ) |
 | **SIZE** | UINT (size of the buffer) |
 | **Output** | BOOL (Returns TRUE) |

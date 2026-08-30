@@ -11,13 +11,13 @@
 ## STAIR2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	X** | REAL (Eingangssignal) |
 | **D** | REAL (Schrittweite des Ausgangssignals) |
 | **Output	Y** | REAL (Ausgangssignal) |
 | | Das Ausgangssignal von STAIR2 folgt dem Eingangssignal X mit einer Treppenfunktion. Die Höhe der Stufen ist vorgegeben durch D. Wird D = 0, so folgt das Ausgangssignal direkt dem Eingangssignal. Das Signal folgt der Treppe aber mit einer Hysterese von D so dass ein verrauschtes Eingangssignal keine Sprünge zwischen Treppenwerten auslösen kann. STAIR2 ist auch als Eingangsfilter geeignet. |
-| **Das folgende Beispiel verdeutlicht die Arbeitsweise von STAIR2** |  |
+| **Das folgende Beispiel verdeutlicht die Arbeitsweise von STAIR2** | |
 
 ![stair2](stair2.gif)
 

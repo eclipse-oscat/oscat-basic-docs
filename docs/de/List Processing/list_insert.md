@@ -11,7 +11,7 @@
 ## LIST_INSERT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	SEP** | BYTE (Separationszeichen der Liste) |
 | **POS** | INT (Position des Listenelements) |

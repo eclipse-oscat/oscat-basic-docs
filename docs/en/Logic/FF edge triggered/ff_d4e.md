@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	D0** | BOOL (Data 0 in) |
 | **D1** | BOOL (Data 1 in) |
 | **D2** | BOOL (Data 2 in) |

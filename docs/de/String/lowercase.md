@@ -11,7 +11,7 @@
 ## LOWERCASE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | STRING |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | STRING (STRING in Kleinbuchstaben) |

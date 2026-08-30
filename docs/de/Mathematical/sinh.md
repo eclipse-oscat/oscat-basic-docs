@@ -11,11 +11,11 @@
 ## SINH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |
-| **SINHBerechnet den Sinus Hyperbolicus nach folgender Formel** |  |
+| **SINHBerechnet den Sinus Hyperbolicus nach folgender Formel** | |
 
 ![sinh](sinh.gif)
 

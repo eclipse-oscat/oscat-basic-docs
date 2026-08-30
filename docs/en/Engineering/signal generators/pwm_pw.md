@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	F** | REAL (output frequency) |
 | **PW** | TIME (pulse duration  high  ) |
 | **Output	Q** | BOOL (output) |

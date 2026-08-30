@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | Pointer (Zeiger auf das Array) |
 | **SIZE** | UINT (Größe des Arrays) |
 | **Output** | REAL (Standardabweichung des Arrays) |

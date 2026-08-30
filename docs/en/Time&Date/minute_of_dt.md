@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	XDT** | DATETIME (input) |
 | **Output** | INT (current minute) |
 | | MINUTE_OF_DT extracts the current minute from a DT value. |

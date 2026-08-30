@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DEC** | STRING(10) (dezimale kodierte Zeichenkette) |
 | **Output** | BYTE (Ausgangswert) |
 | | Die Funktion DEC_TO_BYTE konvertiert eine dezimal kodierte Zeichenkette in einen BYTE Wert. Es werden dabei nur die dezimalen Zeichen sind '0'..'9' interpretiert, alle anderen in DEC vorkommenden Zeichen werden ignoriert. |

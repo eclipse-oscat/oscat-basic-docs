@@ -11,7 +11,7 @@
 ## Type	Function: WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	I** | WORD (input value) |
 | **D** | BOOL (value of bits to be loaded) |
 | **P** | INT (position of the bits to be loaded) |

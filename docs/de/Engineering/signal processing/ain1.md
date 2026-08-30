@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (Eingang vom A/D Wandler) |
 | **Output	OUT** | REAL (Ausgangswert) |
 | **SIGN** | BOOL (Vorzeichen) |

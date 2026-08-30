@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (Zeichen) |
 | **Output** | BOOL (TRUE IN ein Zeichen 0..9 ist) |
 | | ISC_NUM testet ob ein Zeichen IN ein Numerisches Zeichen ist, Ist IN ein Zeichen 0..9 gibt die Funktion TRUE zurück, wenn nicht gibt die Funktion FALSE zurück. Die Zeichen von 0..9 haben die Zeichencodes (48..57). |

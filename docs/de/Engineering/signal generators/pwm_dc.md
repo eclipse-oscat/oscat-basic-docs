@@ -11,7 +11,7 @@
 ## PWM_DC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	F** | REAL (Ausgangsfrequenz) |
 | **DC** | REAL (Tastverhältnis 0..1) |

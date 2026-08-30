@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Y** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |

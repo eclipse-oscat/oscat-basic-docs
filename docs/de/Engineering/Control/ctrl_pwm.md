@@ -11,7 +11,7 @@
 ## CTRL_PWM
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	CI** | REAL (Eingang vom Controller) |
 | **MAN_IN** | REAL (Manueller Eingangswert) |
@@ -19,8 +19,8 @@
 | **F** | REAL (Frequenz der Ausgangsimpulse in Hz) |
 | **Output	Q** | BOOL (Steuersignal) |
 | | CTRL_PWM wandelt den Eingangswert CI (0..1) in ein Pulsweitenmoduliertes Ausgangssignal Q. Wenn MANUAL = TRUE wird am Ausgang Q Der Eingangswert von MAN_IN ausgegeben. CTRL_OUT kann benutzt werden um eigene Regelbausteine Aufzubauen. |
-| **Blockschaltbild von CTRL_PWM** |  |
-| **DAS folgende Beispiel zeigt einen PI Regler mit PWM Ausgang** |  |
+| **Blockschaltbild von CTRL_PWM** | |
+| **DAS folgende Beispiel zeigt einen PI Regler mit PWM Ausgang** | |
 
 ![ctrl_pwm](ctrl_pwm.gif)
 

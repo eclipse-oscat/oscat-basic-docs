@@ -11,7 +11,7 @@
 ## RTC_MS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	SET** | BOOL (Set Eingang) |
 | **[SDT](../Data Types/sdt.md)** | DT (Set Datum und Zeit) |

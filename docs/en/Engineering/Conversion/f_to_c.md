@@ -11,7 +11,7 @@
 ## F_TO_C
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	FAHRENHEIT** | REAL (temperature value in Fahrenheit) |
 | **Output** | REAL (temperature in °C) |

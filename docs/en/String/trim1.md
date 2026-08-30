@@ -11,7 +11,7 @@
 ## Type	Function: STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (String input) |
 | **Output** | STRING (STR without double spaces) |
 | | The function TRIM1 replaces multiple spaces with one space. Spaces at the beginning and the end of STR will be deleted completely. |

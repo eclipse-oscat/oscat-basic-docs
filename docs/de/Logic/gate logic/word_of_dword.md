@@ -11,7 +11,7 @@
 ## Type	Funktion : WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (Eingangs DWORD) |
 | **Output** | WORD (Ausgangs WORD) |
 | | WORD_OF_DWORD extrahiert ein Word (W0 .. W1) aus einem DWORD. |

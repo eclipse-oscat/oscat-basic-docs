@@ -11,7 +11,7 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (Eingangs Daten) |
 | **POS** | INT (Position) |
 | **Output** | DWORD (Ausgangsbyte) |

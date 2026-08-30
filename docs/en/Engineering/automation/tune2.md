@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	SET** | BOOL (Asynchronous set input) |
 | **SU, SD** | BOOL (inputs for up and down in small increments) |
 | **FU, FD** | BOOL (inputs for up and down in large increments) |

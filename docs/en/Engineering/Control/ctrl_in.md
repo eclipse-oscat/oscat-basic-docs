@@ -11,14 +11,14 @@
 ## CTRL_IN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	SET_POINT** | REAL (default) |
 | **ACTUAL** | REAL (process value) |
 | **NOISE** | REAL (threshold) |
 | **Output** | REAL (Process deviation) |
 | | CTRL_IN calculates the process deviation (SET_POINT _ ACTUAL) and passes them at the output. If the difference is less than the value at the input NOISE of the output remains at 0. CTRL_IN can be used to build own rule modules. |
-| **Block diagram of CTRL_IN** |  |
+| **Block diagram of CTRL_IN** | |
 
 ![ctrl_in](ctrl_in.gif)
 

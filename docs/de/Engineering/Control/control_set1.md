@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	KT** | REAL (Kritische Verstärkung) |
 | **TT** | REAL (PeriodendauerderkritischenSchwingung) |
 | **PI** | BOOL (TRUE wenn Parameter für PI Regler bestimmt sind) |
@@ -34,12 +34,12 @@
 
 | Reglertyp | PI | PID | KP | TN | TV |
 | --- | --- | --- | --- | --- | --- |
-| P-Regler | 0 | 0 | P_K * KT |  |  |
-| PI-Regler | 1 | 0 | PI_K * KT | PI_TN * TT |  |
+| P-Regler | 0 | 0 | P_K * KT | | |
+| PI-Regler | 1 | 0 | PI_K * KT | PI_TN * TT | |
 | PID-Regler | 0 | 1 | PID_K * KT | PID_TN * TT | PID_TV * TT |
 
 | Reglertyp | PI | PID | KP | TN | TV |
 | --- | --- | --- | --- | --- | --- |
-| P-Regler | 0 | 0 | P_K = 0.5 |  |  |
-| PI-Regler | 1 | 0 | PI_K = 0.45 | PI_TN = 0.83 |  |
+| P-Regler | 0 | 0 | P_K = 0.5 | | |
+| PI-Regler | 1 | 0 | PI_K = 0.45 | PI_TN = 0.83 | |
 | PID-Regler | 0 | 1 | PID_K = 0.6 | PID_TN = 0.5 | PID_TV = 0.125 |

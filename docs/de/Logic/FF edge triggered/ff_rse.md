@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	CS** | BOOL (flankensensitiver Set) |
 | **CR** | BOOL (flankensensitiver Reset) |
 | **RST** | BOOL (asynchroner Reset) |

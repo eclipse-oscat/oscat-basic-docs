@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN1** | REAL (Eingangswert 1) |
 | **IN2** | REAL (Eingangswert 2) |
 | **IN3** | REAL (Eingangswert 3) |

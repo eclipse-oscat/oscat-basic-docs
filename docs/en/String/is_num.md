@@ -11,7 +11,7 @@
 ## IS_NUM
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	STR** | STRING (String input) |
 | **Output** | BOOL (TRUE if STR does not contain capital letters) |

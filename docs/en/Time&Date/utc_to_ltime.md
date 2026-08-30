@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	UTC** | DATE_TIME (Universal Time) |
 | **DST_ENABLE** | BOOL(TRUE allows DST) |
 | **TIME_ZONE_OFFSET** | INT(time difference to UTC in minutes) |

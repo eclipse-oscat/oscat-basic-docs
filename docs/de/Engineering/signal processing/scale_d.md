@@ -11,7 +11,7 @@
 ## SCALE_D
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | DWORD (Eingangswert) |
 | **I_LO** | DWORD (Eingangswert min) |

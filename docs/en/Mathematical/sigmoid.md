@@ -11,13 +11,13 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **Output** | REAL (result of  Sigmoid  ) |
-| **The  Sigmoid  is also  named Gooseneck  - function and described by the following equation** |  |
+| **The  Sigmoid  is also  named Gooseneck  - function and described by the following equation** | |
 | | SIGMOID = 1 / (1 + EXP(-X)) |
 | | The  Sigmoid  is often used as activation function. By its behavior the  Sigmoid  is qualified for soft switching transitions. |
-| **The following chart illustrates the progress of the  Sigmoid** |  |
+| **The following chart illustrates the progress of the  Sigmoid** | |
 
 ![sigmoid](sigmoid.gif)
 

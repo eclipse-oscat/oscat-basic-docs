@@ -11,7 +11,7 @@
 ## STACK_16
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	DIN** | DWORD (Daten Eingang) |
 | **E** | BOOL (Freigabe Eingang) |

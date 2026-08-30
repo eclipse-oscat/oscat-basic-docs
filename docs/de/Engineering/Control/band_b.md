@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | BYTE (Eingangswert) |
 | **B** | BYTE (Begrenzungsbereich) |
 | **Output** | BYTE (Ausgangswert) |

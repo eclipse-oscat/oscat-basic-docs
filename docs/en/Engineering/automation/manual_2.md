@@ -11,7 +11,7 @@
 ## MANUAL_2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	IN** | BOOL (Input) |
 | **ENA** | BOOL (block  Enable  Input) |
@@ -24,7 +24,7 @@
 
 ![manual_2](manual_2.gif)
 
-| IN | ENA | ON | OFF | MAN | Q | STATUS |  |
+| IN | ENA | ON | OFF | MAN | Q | STATUS | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | - | L | - | - | - | L | 104 | Disabled |
 | X | H | L | L | - | X | 100 | Auto Mode |

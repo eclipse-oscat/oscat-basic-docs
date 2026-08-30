@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	CELSIUS** | REAL (Temperaturwert in °C) |
 | **Output** | REAL (Temperaturwert in Fahrenheit) |
 | | C_TO_F rechnet einen Temperaturwert von Celsius in Fahrenheit um. |

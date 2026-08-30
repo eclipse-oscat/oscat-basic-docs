@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	K** | REAL (multiplier) |
 | **O** | REAL (offset) |
 | **M** | REAL (time multiplier) |
@@ -37,7 +37,7 @@
 | | FT_PROFILE generates a time-dependent output signal. The output signal is defined by time - value pairs. FT_PROFILE generate a  output signal Y by the value pairs are connected by ramps. A typical application for FT_PROFILE is to generate a temperature profile for a furnace, but also every application which requires a time-dependent control signal provides an application. The time-dependent output signal is initiated by a rising edge at E and then runs automatically. After the pair of values (TIME_10, VALUE_10)  the output signal remains to VALUE_10, until the input E = FALSE. With an edge to E the signal can be started and additionally, the input E will also used  to extend the signal indefinitely. This makes it possible to create a course to the value VALUE_3, to stretch it with E and after the falling edge of E again to create a course back to baseline. With the inputs K, M and O, the output signal can be stretched and scaled dynamically. |
 | | Y = value generated * K + O |
 | | The input M is used for stretching of the signal over time. The actual time course is consistent with the defined time course through the setup over time multiplied by M. In order to ensure linear ramp, a time extension by M works only after completion of an edge. The output RUN is set with a rising edge of E to TRUE and is only after the time profile FALSE again. At the output of ET, the time elapsed since start time can be read. |
-| **The following graphs show the output for the values** |  |
+| **The following graphs show the output for the values** | |
 | | VALUE_0 = 0 |
 | | TIME_1, VALUE_1 = 1s, 50 |
 | | TIME_2, VALUE_2 = 3s, 50 |

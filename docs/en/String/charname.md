@@ -11,7 +11,7 @@
 ## CHARNAME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	 Function** | STRING(10) |
 | **Input	C** | BYTE (character code) |
 | **Output** | STRING (character name) |

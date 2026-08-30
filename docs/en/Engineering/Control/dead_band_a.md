@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **T** | TIME (time delay of the lowpass) |
 | **KL** | REAL (gain of the filter) |

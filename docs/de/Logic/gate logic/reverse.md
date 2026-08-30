@@ -11,7 +11,7 @@
 ## REVERSE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BYTE |
 | **Input	IN** | BYTE (Eingangs BYTE) |
 | **Output** | BYTE(Ausgangs Byte) |

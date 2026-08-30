@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DEC** | STRING(10) (decimal-encoded string) |
 | **Output** | INT (output value) |
 | | The function DEC_TO_INT converts a decimal encoded string into a byte value. Here only decimal characters '0 '.. '9' and '-' are interpreted, others in DEC occurring characters are ignored . |

@@ -11,7 +11,7 @@
 ## Type	Funktion : TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Anzahl Sekunden mit Nachkommastellen) |
 | **Output** | TIME (TIME) |
 | | Die Funktion SECOND_TO_TIME berechnet einen Zeitwert (TIME) aus dem Eingangswert in Sekunden als REAL. |

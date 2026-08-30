@@ -11,7 +11,7 @@
 ## PIN_CODE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	CB** | BYTE (input) |
 | **E** | BOOL (  Enable Input) |

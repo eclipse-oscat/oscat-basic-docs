@@ -11,7 +11,7 @@
 ## GCD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktion |
 | **Input	A** | DINT (Eingangswert A) |
 | **B** | DINT (Eingangswert B) |

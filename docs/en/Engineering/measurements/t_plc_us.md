@@ -11,10 +11,10 @@
 ## Type	Function: DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Output** | DWORD (SPS  Timer  in microseconds) |
 | | T_PLC_US returns the current internal PLC time in microseconds. This has nothing to do with a possibly existing clock (Real  Time  Module), but is the internal  Timer  of a PLC that is used as a time reference. |
-| **The source code of the module has the following characteristics** |  |
+| **The source code of the module has the following characteristics** | |
 | **FUNCTION T_PLC_US** | DWORD |
 | | VAR CONSTANT |
 | **DEBUG** | BOOL := FALSE; |

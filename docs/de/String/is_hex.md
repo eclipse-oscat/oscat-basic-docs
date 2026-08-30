@@ -11,7 +11,7 @@
 ## IS_HEX
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | BOOL (TRUE wenn STR nur Hexadezimalzeichen enthält) |

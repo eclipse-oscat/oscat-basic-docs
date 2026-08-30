@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	F** | REAL (Frequenz in Hz) |
 | **Output** | REAL (Frequenz in Hz) |
 | | F_TO_OM berechnet die Kreisfrequenz Omega aus der Frequenz in Hz. |

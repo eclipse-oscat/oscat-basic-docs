@@ -11,12 +11,12 @@
 ## ISC_UPPER
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	IN** | BYTE (characters) |
 | **Output** | Type |
 | | ISC_UPPER tests whether a sign IN is a captial letter, if IN is a capital letter, the function returns TRUE, if not the function returns FALSE. In examining the Global Setup EXTENDED_ASCII constant is considered. If EXTENDED_ASCII = TRUE the extended ASCII character-set to be considered in accordance with ISO 8859-1. |
-| **The  The following table describes the character codes** |  |
+| **The  The following table describes the character codes** | |
 
 ![isc_upper](isc_upper.gif)
 

@@ -11,7 +11,7 @@
 ## SRAMP
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	X** | REAL (input) |
 | **A_UP** | REAL (Maximum acceleration Up) |

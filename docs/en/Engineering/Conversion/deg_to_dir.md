@@ -11,7 +11,7 @@
 ## Type	Function: STRING(3)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DEG** | INT (direction in degrees) |
 | **N** | INT (Maximum length of string) |
 | **L** | INT (language: see language definition) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	Y** | INT (Jahreszahl) |
 | **Output** | DATE (Datum des 1. Januars für die Jahreszahl) |
 | | YEAR_BEGIN berechnet das Datum des 1. Januars für das Jahr Y. |

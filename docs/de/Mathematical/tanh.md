@@ -11,11 +11,11 @@
 ## TANH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |
-| **TANH Berechnet den TangensHyperbolicus nach folgender Formel** |  |
+| **TANH Berechnet den TangensHyperbolicus nach folgender Formel** | |
 
 ![tanh](tanh.gif)
 

@@ -11,7 +11,7 @@
 ## KMH_TO_MS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	 Function** | REAL |
 | **Input	KMH** | REAL (speed in m/s) |
 | **Output** | TIME (speed in km/h) |

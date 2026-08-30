@@ -11,7 +11,7 @@
 ## OFFSET2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktion |
 | **Input	X** | REAL (Eingangssignal) |
 | **O1** | REAL (Enable Offset 1) |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	F** | REAL (Ausgangsfrequenz) |
 | **PW** | TIME (Impulsdauer High) |
 | **Output	Q** | BOOL (Ausgangssignal) |

@@ -11,7 +11,7 @@
 ## BUFFER_SEARCH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | INT |
 | **Input	PT** | POINTER (address of the Buffer) |
 | **SIZE** | UINT (size of the buffer) |

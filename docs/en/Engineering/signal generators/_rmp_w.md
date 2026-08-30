@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DIR** | BOOL (  Direction,  TRUE means Up  ) |
 | **E** | BOOL (  Enable Input) |
 | **TR** | TIME (time to run a full ramp) |

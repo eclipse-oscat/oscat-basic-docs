@@ -11,11 +11,11 @@
 ## Type	Function: BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (  Characters to be converted  ) |
 | **Output** | BYTE (converted characters) |
 | | To_lower converts individual characters to lowercase. During conversion, the Global Setup EXTENDED_ASCII constant is considered. If EXTENDED_ASCII = TRUE, all characters of the extended ASCII character set to be considered in accordance with ISO 8859-1. |
-| **The following  Table  discusses the conversion code** |  |
+| **The following  Table  discusses the conversion code** | |
 
 ![to_lower](to_lower.gif)
 

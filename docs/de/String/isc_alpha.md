@@ -11,11 +11,11 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (Zeichen) |
 | **Output** | BOOL (TRUE IN ein Zeichen a..z, A..Z oder Umlaut ist) |
 | | ISC_ALPHA testet ob das Zeichen IN ein alphabetisches Zeichen ist, Ist IN ein Zeichen A..Z, a..z oder ein beliebiger Umlaut gibt die Funktion TRUE zurück, wenn nicht gibt die Funktion FALSE zurück. Bei der Prüfung wird die Globale Setup Konstante EXTENDED_ASCII berücksichtigt. Wenn EXTENDED_ASCII = TRUE ist werden Zeichen des erweiterten ASCII Zeichensatzes nach ISO 8859-1 ausgewertet. Umlaute wie Ä,Ö,Ü werden nur dann berücksichtigt wenn die Globale Konstante  EXTENDED_ASCII = TRUE ist. |
-| **Die folgende Tabelle Erläutert die Codes** |  |
+| **Die folgende Tabelle Erläutert die Codes** | |
 
 ![is_alpha](is_alpha.gif)
 

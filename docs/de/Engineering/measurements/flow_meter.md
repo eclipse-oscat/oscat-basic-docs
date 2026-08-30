@@ -11,7 +11,7 @@
 ## FLOW_METER
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	VX** | REAL (Volumenstrom je Stunde) |
 | **E** | BOOL (Enable Eingang) |

@@ -11,12 +11,12 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RES** | REAL (gemessener Widerstandswert in Ohm) |
 | **R0** | REAL (Widerstand bei 0 °C) |
 | **Output** | REAL (gemessene Temperatur) |
 | | TEMP_PT berechnet die Temperatur eines PT-Widerstandsfühlers aus den Eingangswerten RES (gemessener Widerstandswert) und R0 (Widerstand bei 0°C). Wenn die Eingänge eine Temperatur außerhalb des Wertebereichs von -200 .. + 850°C ergeben wird am Ausgang die Temperatur +10000.0 °C ausgegeben. |
-| **Die Berechnung erfolgt nach der Formel** |  |
+| **Die Berechnung erfolgt nach der Formel** | |
 | | für Temperaturen > 0 °C |
 | | RES_PT = R0 * (1 + A*T + B*T²) |
 | | und für Temperaturen < 0°C |

@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RX** | REAL (Radius ) |
 | **Output** | REAL (Volumen der Kugel) |
 | | SPHERE_V berechnet das Volumen einer Kugel mit dem Radius RX. |

@@ -11,7 +11,7 @@
 ## HOLIDAY
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	DATE_IN** | DATE (Eingangsdatum) |
 | **LANGU** | INT (gewünschte Sprache) |

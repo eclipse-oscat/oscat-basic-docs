@@ -11,7 +11,7 @@
 ## SCHEDULER
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	E0..3** | BOOL (Freigabesignale für Q0..3) |
 | **Output	Q0..3** | BOOL (Ausgangssignale) |

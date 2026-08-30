@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Input) |
 | **T1** | TIME (ON Delay) |
 | **T2** | TIME (OFF Delay) |

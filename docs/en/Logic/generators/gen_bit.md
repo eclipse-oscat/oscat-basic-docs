@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN0** | DWORD (bit sequence for Q0) |
 | **IN1** | DWORD (bit sequence for Q1) |
 | **IN2** | DWORD (bit sequence for Q1) |

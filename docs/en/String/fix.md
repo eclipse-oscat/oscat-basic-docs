@@ -11,7 +11,7 @@
 ## Type	Function: STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (String input) |
 | **L** | INT (fixed-length od output string) |
 | **C** | BYTE (padding character when padding) |

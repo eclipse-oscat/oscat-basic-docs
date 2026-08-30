@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | [VECTOR_3](../../Data Types/vector_3.md) (Vektor mit den Koordinaten X, Y, Z) |
 | **Output** | REAL (Winkel zur Z-Achse) |
 | | V3_ZANG berechnet den Winkel zwischen Der Z-Achse des Koordinatensystems und einem dreidimensionalen Vektor A in Bogenmaß |

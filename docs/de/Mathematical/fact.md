@@ -11,7 +11,7 @@
 ## Type	Funktion : DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | INT (Eingangswert) |
 | **Output** | DINT (Fakultät von X) |
 | | Die Funktion FACT berechnet die Fakultät von X. |

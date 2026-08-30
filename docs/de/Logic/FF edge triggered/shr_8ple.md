@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DIN** | BOOL (Shift Data Input) |
 | **DLOAD** | Byte (Datenwort zum Parallel Load) |
 | **CLK** | BOOL (Takteingang) |

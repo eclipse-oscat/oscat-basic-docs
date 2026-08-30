@@ -11,12 +11,12 @@
 ## CHK_REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BYTE |
 | **Input	X** | REAL (value to be tested) |
 | **Output** | BYTE (return value) |
 | | CHK_REAL reviewes X for valid values. |
-| **The return values are** |  |
+| **The return values are** | |
 | **#00** | valid floating-point |
 | **#20** | + Infinity |
 | **#40** | - Infinity |

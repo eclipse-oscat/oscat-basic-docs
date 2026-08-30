@@ -11,7 +11,7 @@
 ## RDMDW
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | DWORD |
 | **Input	LAST** | DWORD (last calculated value) |
 | **Output** | DWORD (Random Pattern) |

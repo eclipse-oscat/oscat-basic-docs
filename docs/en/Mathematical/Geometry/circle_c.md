@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RX** | REAL (circle radius) |
 | **RX** | REAL (circle radius) |
 | **Output** | REAL (arc length or circumference) |

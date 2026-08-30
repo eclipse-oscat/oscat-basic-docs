@@ -11,7 +11,7 @@
 ## Type	Funktion : TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Anzahl Tage mit Nachkommastellen) |
 | **Output** | TIME (TIME) |
 | | Die Funktion DAY_TO_TIME berechnet einen Zeitwert (TIME) aus dem Eingangswert in Tagen als REAL. |

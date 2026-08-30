@@ -11,7 +11,7 @@
 ## FILTER_I
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | INT |
 | **Input	X** | INT (input) |
 | **T** | TIME (time constant of the filter) |

@@ -11,7 +11,7 @@
 ## SRAMP
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	X** | REAL (Eingangssignal) |
 | **A_UP** | REAL (Maximale Beschleunigung Aufwärts) |

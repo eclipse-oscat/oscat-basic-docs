@@ -11,7 +11,7 @@
 ## MUX_2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	D0** | BOOL (Bit 0) |
 | **D1** | BOOL (Bit 1) |

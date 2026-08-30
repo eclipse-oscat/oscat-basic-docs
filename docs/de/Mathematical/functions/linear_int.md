@@ -11,7 +11,7 @@
 ## LINEAR_INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktion |
 | **Input	X** | REAL (Eingangssignal) |
 | **XY** | ARRAY[1..20,0..1] (Aufsteigend sortierte Wertepaare) |
@@ -28,6 +28,7 @@ VAR BEISPIEL : ARRAY[1..20,0..1] := -10,-0.53, 10,0.53, 100,88.3, 200,122.2; END
 ```
 
 für obige Definition ergeben sich folgende Ergebnisse:
+
 ```iecst
 LINEAR_INT(0, Beispiel, 4) = 0; LINEAR_INT(30.0, Beispiel, 4) = 20.0344; LINEAR_INT(66.41, Beispiel, 4) = 55.54229; LINEAR_INT(800.0, Beispiel, 4) = 325.6;
 ```

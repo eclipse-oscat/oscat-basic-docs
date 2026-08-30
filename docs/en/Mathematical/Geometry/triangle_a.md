@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	S1** | REAL (side 1) |
 | **A** | REAL (angles between page 1 and page 2) |
 | **S2** | REAL (side length 2) |

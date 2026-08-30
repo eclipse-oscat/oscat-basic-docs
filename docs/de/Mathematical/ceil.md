@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | INT (Ausgangswert) |
 | | Die Funktion CEIL gibt den kleinsten ganzzahligen Wert größer gleich X zurück. |

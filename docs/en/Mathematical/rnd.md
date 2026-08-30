@@ -11,7 +11,7 @@
 ## RND
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **N** | integer (number of digits) |

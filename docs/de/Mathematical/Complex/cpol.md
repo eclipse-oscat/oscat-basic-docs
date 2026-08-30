@@ -11,7 +11,7 @@
 ## Type	Funktion : [COMPLEX](../../Data Types/complex.md)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	L** | REAL (Länge oder Raduis) |
 | **A** | REAL (Winkelwert) |
 | **Output** | [COMPLEX](../../Data Types/complex.md) (Ergebnis) |

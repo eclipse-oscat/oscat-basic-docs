@@ -11,7 +11,7 @@
 ## PARSET2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	X** | REAL (input) |
 | **Output	P1** | REAL (parameter 1 out) |

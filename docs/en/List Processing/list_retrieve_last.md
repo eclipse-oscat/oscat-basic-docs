@@ -11,7 +11,7 @@
 ## LIST_RETRIEVE_LAST
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | STRING(LIST_LENGTH) |
 | **Input	SEP** | BYTE (separation sign the list) |
 | **I / O	LIST** | STRING(LIST_LENGTH) (input list) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (Eingangsdatum) |
 | **Output** | INT (Monat im Jahr des Eingangsdatums) |
 | | Die Funktion DAY_OF_WEEK berechnet den Wochentag aus dem Eingangsdatum IDATE. |
