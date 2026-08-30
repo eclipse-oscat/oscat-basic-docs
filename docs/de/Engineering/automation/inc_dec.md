@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	CHA** | BOOL (Kanal A des Gebers) |
 | **CHB** | BOOL (Kanal B des Gebers) |
 | **RST** | BOOL (Reset) |

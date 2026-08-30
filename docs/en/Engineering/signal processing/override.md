@@ -11,7 +11,7 @@
 ## OVERRIDE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function |
 | **Input	X1** | REAL (input signal 1) |
 | **X2** | REAL  (Input signal 2) |

@@ -11,7 +11,7 @@
 ## Type	Function: BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	UTC** | DATE_TIME (Universal Time) |
 | **Output** | BOOL (TRUE if daylight saving time) |
 | | The DST function checks whether daylight saving time is right now or not. It can be used to an existing non-DST enabled clock to switch to summer and winter in exact seconds. |

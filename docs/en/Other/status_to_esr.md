@@ -11,7 +11,7 @@
 ## STATUS_TO_ESR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | [ESR_DATA](../Data Types/esr_data.md) |
 | **Input	 STATUS** | BYTE (status byte) |
 | **ADRESS** | Byte (address, bytes) |
@@ -21,7 +21,7 @@
 | **Output** | [ESR_DATA](../Data Types/esr_data.md) (ESR data block) |
 | | STATUS_TO_ESR  generates a record from the input values. |
 | | A STATUS in the range between 1.. 99 is an error message and will be marked as Type 1.  Status 100 .. 199 is characterized as type 2 and 200 .. 255 is marked as Type 3 (  Debug I  nformation). |
-| **The ESR data at the output consist of the following items** |  |
+| **The ESR data at the output consist of the following items** | |
 | **.TYPE** | 1 = error, 2 = State, 3 = Debug |
 | **.ADRESS** | Byte address of ISR data recording |
 | **.LINE** | Line number (input) of the ESR data recording |

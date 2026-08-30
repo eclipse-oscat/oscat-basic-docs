@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ENQ** | BOOL (  Enable  Input) |
 | **TH1** | TIME (set time HIGH when TS =  LOW) |
 | **TL1** | TIME (set time LOW when TS  = LOW) |

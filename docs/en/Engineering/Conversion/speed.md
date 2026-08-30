@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	MS** | REAL (meters / second) |
 | **KMH** | REAL (kilometers / hour) |
 | **CN** | REAL (knots = miles / hour) |

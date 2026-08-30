@@ -11,7 +11,7 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	B3** | Byte (Eingangs Byte 3) |
 | **B2** | Byte (Eingangs Byte 2) |
 | **B1** | Byte (Eingangs Byte 1) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Anzahl Stunden mit Nachkommastellen) |
 | **Output** | TIME (TIME) |
 | | Die Funktion HOUR_TO_TIME berechnet einen Zeitwert (TIME) aus dem Eingangswert in Stunden als REAL. |

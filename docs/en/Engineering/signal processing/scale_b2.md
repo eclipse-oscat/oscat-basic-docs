@@ -11,7 +11,7 @@
 ## SCALE_B2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	IN1** | Byte (input value 1) |
 | **IN2** | Byte (input value 2) |

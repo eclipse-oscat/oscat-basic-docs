@@ -11,11 +11,11 @@
 ## Type	Function: BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (characters) |
 | **Output** | Type |
 | | ISC_LOWER tests whether a sign IN is a lowercase letter, If IN is a lower case the function returns TRUE, else the function returns FALSE. In examining the Global Setup EXTENDED_ASCII constant is considered. If EXTENDED_ASCII = TRUE the extended ASCII character-set to be considered in accordance with ISO 8859-1. |
-| **The following  Table  discusses the character codes** |  |
+| **The following  Table  discusses the character codes** | |
 
 ![isc_lower](isc_lower.gif)
 

@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	R1** | REAL (Radius 1) |
 | **R2** | REAL (Radius 2) |
 | **Output** | REAL (Fläche der Ellipse) |

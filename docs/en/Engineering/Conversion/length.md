@@ -11,7 +11,7 @@
 ## LENGTH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	M** | REAL (Meter) |
 | **P** | REAL (Typographic point) |

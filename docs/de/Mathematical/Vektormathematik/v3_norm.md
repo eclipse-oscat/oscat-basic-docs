@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | [VECTOR_3](../../Data Types/vector_3.md) (Vektor mit den Koordinaten X, Y, Z) |
 | **Output** | [VECTOR_3](../../Data Types/vector_3.md) (Vektor mit den Koordinaten X, Y, Z) |
 | | V3_NORM erzeugt aus einen beliebigen dreidimensionalen Vektor einen auf die Länge 1 Normierten Vektor mit gleicher Richtung. Ein Vektor mit der Länge 1 wird Einheitsvektor genannt |

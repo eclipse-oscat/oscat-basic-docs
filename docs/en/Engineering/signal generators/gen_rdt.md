@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ENABLE** | BOOL (enable input) |
 | **MIN_TIME_MS** | TIME (Minimum cycle time) |
 | **MAX_TIME_MS** | TIME (maximum cycle time) |

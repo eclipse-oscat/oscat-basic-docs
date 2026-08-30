@@ -11,7 +11,7 @@
 ## Type	Funktion : DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	N** | INT (Eingangswert) |
 | **K** | INT (Eingangswert) |
 | **Output** | DINT (Ausgangswert) |

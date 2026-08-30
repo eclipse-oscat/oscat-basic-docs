@@ -11,7 +11,7 @@
 ## TREND
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	X** | REAL (Eingangssignal) |
 | **Output	Q** | BOOL (X steigend = TRUE) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | DWORD (Eingang) |
 | **Output** | REAL (Ausgangswert) |
 | | DW_TO_REAL kopiert das Bitmuster eines DWORD (IN) in einen REAL. Es werden dabei die einzelnen Bits kopiert ohne auf deren Bedeutung zu achten. Die Funktion REAL_TO_DW ist die Umkehrfunktion so das die Konvertierung von REAL_TO_DW und anschließend DW_TO_REAL wiederum den Ausgangswert ergeben. Die IEC Standardfunktion DWORD_TO_REAL wandelt den Wert des DWORDS in einen REAL Wert. |

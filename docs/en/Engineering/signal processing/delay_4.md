@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input value) |
 | **Output	OUT1** | REAL (by 1 cycle delayed output value) |
 | **OUT2** | REAL (by 2 cycles delayed output value) |

@@ -11,7 +11,7 @@
 ## REAL_TO_STRF
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | STRING(20) |
 | **Input	IN** | REAL (input value) |
 | **N** | INT (number of decimal places) |

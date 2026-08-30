@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	CI** | REAL (Eingang vom Controller) |
 | **OFFSET** | REAL (Ausgangsoffset) |
 | **MAN_IN** | REAL (Manueller Eingangswert) |
@@ -21,7 +21,7 @@
 | **Output	Y** | REAL (Steuersignal) |
 | **LIM** | BOOL (TRUE wenn Steuersignal ein Limit erreicht) |
 | | CTRL_OUT addiert zum Eingang CI den Wert von OFFSET und gibt das Ergebnis auf Y aus wenn MANUAL = FALSE. Wenn MANUAL = TRUE wird am Ausgang Y Der Eingangswert von MAN_IN + OFFSET ausgegeben. Y wird jederzeit auf die durch LIM_L und LIM_H definierten Grenzen begrenzt. Erreicht Y eine der Grenzen, so wird der Ausgang LIM TRUE. CTRL_OUT kann benutzt werden um eigene Regelbausteine Aufzubauen. |
-| **Blockschaltbild von CTRL_OUT** |  |
+| **Blockschaltbild von CTRL_OUT** | |
 
 ![ctrl_out](ctrl_out.gif)
 

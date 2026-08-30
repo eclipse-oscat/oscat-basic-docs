@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangssignal) |
 | **RES** | REAL (Auflösung für Eingangsveränderung) |
 | **Output	Q** | BOOL (Ausgangssignal) |

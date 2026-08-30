@@ -11,7 +11,7 @@
 ## Type	Funktion : TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Anzahl Stunden mit Nachkommastellen) |
 | **Output** | TIME (Tageszeit) |
 | | Die Funktion HOUR_TO_TOD berechnet eine Tageszeit (TIMEOFDAY) aus dem Eingangswert in Stunden als REAL. |

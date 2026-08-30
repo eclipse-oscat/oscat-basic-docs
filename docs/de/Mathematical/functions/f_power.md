@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | REAL |
 | **X** | REAL |
 | **N** | REAL |

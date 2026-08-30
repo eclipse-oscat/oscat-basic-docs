@@ -11,7 +11,7 @@
 ## Type	Function: BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	LOW** | REAL (lower limit) |
 | **IN** | REAL (input value) |
 | **HIGH** | REAL (upper limit) |

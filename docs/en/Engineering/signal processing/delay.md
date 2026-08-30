@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input value) |
 | **N** | INT (number of  delay  cycles) |
 | **RST** | BOOL (asynchronous reset) |

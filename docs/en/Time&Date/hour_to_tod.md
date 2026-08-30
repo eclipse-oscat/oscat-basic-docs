@@ -11,7 +11,7 @@
 ## Type	Function: TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (number of hours with decimals) |
 | **Output** | TIME (days) |
 | | The function HOUR_TO_TOD calculate a time of day (TIMEOFDAY) from the input value in hours as REAL. |

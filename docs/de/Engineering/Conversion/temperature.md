@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	K** | REAL (Temperatur nach Kelvin Skala) |
 | **C** | REAL (Temperatur nach Celsius Skala) |
 | **F** | REAL (Temperatur nach Fahrenheit Skala) |

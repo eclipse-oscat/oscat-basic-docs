@@ -11,7 +11,7 @@
 ## RDM2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | INT |
 | **Input	LAST** | INT (last calculated value) |
 | **LOW** | INT (lowest generated value) |

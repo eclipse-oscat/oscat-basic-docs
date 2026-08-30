@@ -11,7 +11,7 @@
 ## CHECK_PARITY
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	IN** | BYTE (input byte) |
 | **P** | BOOL ( Parity-Bit) |

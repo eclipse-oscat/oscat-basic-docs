@@ -11,7 +11,7 @@
 ## REAL_TO_DW
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | DWORD |
 | **Input	IN** | REAL (Eingang) |
 | **Output** | DWORD (Ausgangswert) |

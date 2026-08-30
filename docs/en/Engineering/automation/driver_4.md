@@ -11,7 +11,7 @@
 ## DRIVER_4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	SET** | BOOL (asynchronous set input) |
 | **IN0...IN3** | BOOL (switching inputs) |

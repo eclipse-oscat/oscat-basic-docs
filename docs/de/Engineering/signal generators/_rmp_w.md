@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DIR** | BOOL (Richtung, TRUE bedeutet Aufwärts) |
 | **E** | BOOL (Enable Eingang) |
 | **TR** | TIME (Zeit zum Durchlauf einer vollen Rampe) |

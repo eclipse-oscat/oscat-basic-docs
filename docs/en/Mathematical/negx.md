@@ -11,7 +11,7 @@
 ## NEGX
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **Output** | REAL (-X) |

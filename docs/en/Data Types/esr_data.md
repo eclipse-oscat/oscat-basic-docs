@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## The structure ESR_DATA is used for  Error  and Status  Reporting  modules.
+## The structure ESR_DATA is used for  Error  and Status  Reporting  modules
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.TYP** | BYTE | Data Type |
 | ***.ADRESS** | STRING(10) | Adress designation |
 | ***.DS** | DT | Date / time stamp |

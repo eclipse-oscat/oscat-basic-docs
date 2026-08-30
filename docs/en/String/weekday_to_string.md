@@ -11,7 +11,7 @@
 ## Type	Function: STRING (10)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	WDAY** | INT (weekday 1..7) |
 | **LANG** | INT (Language 0 = Default  ) |
 | **LX** | INT (length of string) |

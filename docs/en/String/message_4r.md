@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	M0** | . M3 STRING(string_length) (Information) |
 | **MM** | INT (message appears maximum) |
 | **ENQ** | BOOL (enable input) |

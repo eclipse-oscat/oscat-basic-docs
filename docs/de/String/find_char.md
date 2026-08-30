@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabe STRING) |
 | **POS** | INT (Startposition) |
 | **Output** | INT (Position des ersten Zeichens das kein Steuerzeichen ist) |

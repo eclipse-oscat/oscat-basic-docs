@@ -11,7 +11,7 @@
 ## Type	Function: BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (input) |
 | **VAL** | BOOL (value of bits to be loaded) |
 | **POS** | INT (position of the bits to be loaded) |

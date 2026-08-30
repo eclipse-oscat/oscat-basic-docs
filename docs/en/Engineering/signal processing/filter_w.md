@@ -11,7 +11,7 @@
 ## Type	Function: WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | WORD (input) |
 | **T** | TIME (time constant of the filter) |
 | **Output	Y** | WORD (filtered value) |

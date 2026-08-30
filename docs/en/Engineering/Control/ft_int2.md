@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input signal) |
 | **K** | REAL (multiplier) |
 | **RUN** | BOOL (enable input) |

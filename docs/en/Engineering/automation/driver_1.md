@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	SET** | BOOL (asynchronous set input) |
 | **IN** | BOOL (switch input) |
 | **RST** | BOOL (asynchronous reset input) |

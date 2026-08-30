@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Eingangssignal) |
 | **PT1** | TIME (Impulsdauer) |
 | **PTD** | TIME (Delay bis neuer Impuls erzeugt werden kann) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | DWORD (Eingangswert) |
 | **W** | ARRAY[0..15] of REAL (Gewichtungsfaktoren) |
 | **RST** | BOOL (asynchroner Reset Eingang) |

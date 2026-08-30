@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	E** | BOOL (Enable Eingang) |
 | **T0 .. T3** | TIME (Laufzeit der einzelnen States) |
 | **S0** | BOOL (kontinuierlicher Zyklus Enable) |

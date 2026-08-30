@@ -11,7 +11,7 @@
 ## IS_ALNUM
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | BOOL (TRUE wenn STR nur Buchstaben oder Zahlen enthält) |

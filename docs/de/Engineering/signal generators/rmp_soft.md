@@ -11,7 +11,7 @@
 ## RMP_SOFT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	IN** | BOOL (Freigabeeingang) |
 | **VAL** | Byte (Maximaler Ausgangswert) |

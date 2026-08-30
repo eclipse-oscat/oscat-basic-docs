@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	START** | DT (Anfangs DATETIME) |
 | **SPEED** | REAL (Geschwindigkeit für den Ausgang DTS) |
 | **Output	DTS** | DT (Simulierte DATETIME) |

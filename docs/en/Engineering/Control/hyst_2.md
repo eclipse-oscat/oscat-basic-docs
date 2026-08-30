@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input value) |
 | **VAL** | REAL (mean of the hysteresis) |
 | **HYS** | REAL (width of hysteresis) |

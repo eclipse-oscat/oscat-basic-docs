@@ -11,7 +11,7 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (wenn TRUE liefert der Baustein das Release Datum) |
 | **Output** | (Version der Bibliothek) |
 | | OSCAT_VERSION gibt wenn IN = FALSE die aktuelle Versionsnummer als DWORD zurück. Wird IN auf TRUE gesetzt so wird das Release Datum der aktuellen Version als DWORD zurückgegeben. |

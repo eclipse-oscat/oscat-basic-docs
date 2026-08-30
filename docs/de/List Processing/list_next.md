@@ -11,7 +11,7 @@
 ## LIST_NEXT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | STRING |
 | **Input	SEP** | BYTE (Separationszeichen der Liste) |
 | **RST** | BOOL (Asynchroner Reset) |
@@ -25,6 +25,7 @@
 **Beispiel:**
 
 Beispiel für die Anwendung:
+
 ```iecst
 FUNCTION_BLOCK testll VAR_INPUT s1 : STRING(255); END_VAR VAR element : ARRAY[0..20] OF STRING(LIST_LENGTH); list_n : LIST_NEXT; pos : INT; END_VAR pos := 0; list_n(LIST := s1, SEP := 44); WHILE NOT list_n.NUL and pos <= 20 DO element[pos] := list_n.LEL; list_n(list := s1); pos := pos + 1; END_WHILE;
 ```

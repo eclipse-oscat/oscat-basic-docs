@@ -11,11 +11,11 @@
 ## ASINH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **Output** | REAL (output value) |
-| **ASINH calculate the arc hyperbolic sine by the formula** |  |
+| **ASINH calculate the arc hyperbolic sine by the formula** | |
 
 ![asinh](asinh.gif)
 

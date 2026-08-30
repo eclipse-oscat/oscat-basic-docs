@@ -11,7 +11,7 @@
 ## Type	Function: BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	BIN** | STRING (12) (Octal string) |
 | **Output** | BYTE (output value) |
 | | The function BIN_TO_BYTE converts a binary encoded string in a BYTE value. There, this method only binary characters are '0 'and '1' is interpreted, others in BIN occurring characters are ignored. |

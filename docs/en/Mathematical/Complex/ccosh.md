@@ -11,7 +11,7 @@
 ## Type	Function: [COMPLEX](../../Data Types/complex.md)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md)  (Input) |
 | **Output** | [COMPLEX](../../Data Types/complex.md) (result) |
 | | CCOSH calculates the hyperbolic cosine of a complex number |

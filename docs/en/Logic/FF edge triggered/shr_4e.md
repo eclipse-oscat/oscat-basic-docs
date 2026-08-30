@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	SET** | BOOL (Asynchronous Set) |
 | **D0** | BOOL (Data Input) |
 | **CLK** | BOOL (clock input) |

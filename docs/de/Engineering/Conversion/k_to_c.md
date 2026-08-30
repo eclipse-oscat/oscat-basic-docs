@@ -11,7 +11,7 @@
 ## K_TO_C
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	KELVIN** | REAL (Temperaturwert in Kelvin) |
 | **Output** | REAL (Temperaturwert in °C) |

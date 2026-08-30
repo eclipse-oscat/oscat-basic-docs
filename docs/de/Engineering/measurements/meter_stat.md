@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangssignal) |
 | **DI** | DATE (Datumseingang) |
 | **RST** | BOOL (Reset Eingang) |
@@ -24,7 +24,7 @@
 | **LAST_YEAR** | REAL (Verbrauchswert des vergangenen Jahres) |
 | **CURRENT_YEAR** | REAL (Verbrauchswert des aktuellen Jahres) |
 | | METER_STAT errechnet den Verbrauch des aktuellen Tages, Woche, Monat und Jahr und zeigt den Wert des letzten Vergleichszeitraumes. Der aufaddierte Verbrauchswert liegt am Eingang IN, während am Eingang DI das aktuelle Datum anliegt. Mit dem Eingang RST kann der Zähler jederzeit zurückgesetzt werden. Zur einfacheren Speicherung im Persistent- und Remanent-speicher sind die Ausgänge als I/O definiert. |
-| **Das folgende Beispiel zeigt die Anwendung von METER_STAT mit dem Baustein METER** |  |
+| **Das folgende Beispiel zeigt die Anwendung von METER_STAT mit dem Baustein METER** | |
 
 ![meter_stat](meter_stat.gif)
 

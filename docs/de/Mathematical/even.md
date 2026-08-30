@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	in** | DINT (Eingangswert) |
 | **Output** | BOOL (TRUE, wenn in gerade) |
 | | Die Funktion EVEN wird TRUE, wenn der Eingang IN gerade ist und FALSE für ungerade IN. |

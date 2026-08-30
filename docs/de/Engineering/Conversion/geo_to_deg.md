@@ -11,7 +11,7 @@
 ## Type 	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	D** | INT (Winkel in Grad) |
 | **M** | INT (Winkelminuten) |
 | **SEC** | REAL (Winkelsekunden) |

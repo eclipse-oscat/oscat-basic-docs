@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ergebnis) |
 | | Die Funktion ERFC berechnet die inverse Fehlerfunktion von X. |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	CLK** | BOOL (Eingangssignal) |
 | **Output	Q** | BOOL (Ausgangssignal) |
 | | Der Funktionsbaustein B_TRIG erzeugt nach einem Flankenwechsel am Eingang CLK einen Ausgangsimpuls für exakt einen SPS-Zyklus. Im Gegensatz zu den beiden Standardfunktionsbausteinen R_TRIG und F_TRIG, die jeweils nur bei fallender oder steigender Flanke einen Puls erzeugen, erzeugt B_TRIG bei fallender und steigender Flanke einen Ausgangspuls. |

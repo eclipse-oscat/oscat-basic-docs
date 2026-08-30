@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	WEEK** | STRING(60) (Eingabestring) |
 | **LANG** | INT (Sprachauswahl) |
 | **Output** | BYTE (Bitpattern der Wochentage) |

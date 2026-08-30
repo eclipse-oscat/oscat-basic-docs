@@ -11,7 +11,7 @@
 ## MAX3
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	IN1** | REAL (Eingang 1) |
 | **IN2** | REAL (Eingang 2) |

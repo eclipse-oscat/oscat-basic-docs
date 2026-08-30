@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN0 .. 3** | BOOL (enable signal for Q0..3) |
 | **START** | BOOL (starting edge for the sequencer) |
 | **RST** | BOOL (asynchronous reset input) |

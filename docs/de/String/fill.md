@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	C** | BYTE (Character Code) |
 | **L** | INT (Länge der Zeichenkette) |
 | **Output** | STRING (Ergebnis STRING) |

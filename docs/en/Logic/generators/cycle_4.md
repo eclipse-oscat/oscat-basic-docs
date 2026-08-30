@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	E** | BOOL (  Enable Input) |
 | **T0 _ T3** | TIME (run time of each  States  ) |
 | **S0** | BOOL (continuous cycle  Enable  ) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | WORD (Eingangs Daten) |
 | **POS** | INT (Position) |
 | **Output** | WORD (Ausgangsbyte) |

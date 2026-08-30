@@ -11,7 +11,7 @@
 ## Type	Funktion : TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	T** | TIME (Eingangszeit) |
 | **M** | REAL (Multiplikator) |
 | **Output** | TIME (Ergebnis Eingangszeit Multipliziert mit M) |

@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	K** | REAL (  Kelvin temperature scale for  ) |
 | **C** | REAL (  Temperature scale to Celsius  ) |
 | **F** | REAL (Fahrenheit temperature scale) |

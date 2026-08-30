@@ -11,7 +11,7 @@
 ## CALENDAR_CALC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	SPE** | BOOL (TRUE calculates the current sun position) |
 | **I / O	XCAL** | [CALENDAR](../Data Types/calendar.md) (external variables) |

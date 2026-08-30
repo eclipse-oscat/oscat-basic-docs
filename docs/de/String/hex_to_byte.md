@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	HEX** | STRING(5) (Hexadezimale Zeichenkette) |
 | **Output** | BYTE (Ausgangswert) |
 | | Die Funktion HEX_TO_BYTE konvertiert eine hexadezimale Zeichenkette in einen BYTE Wert. Es werden dabei nur die hexadizimalen Zeichen sind '0'..'9', 'a..f' und 'A' .. 'F' interpretiert, alle anderen in HEX vorkommenden Zeichen werden ignoriert. |

@@ -11,7 +11,7 @@
 ## PIN_CODE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	CB** | BYTE (Eingang) |
 | **E** | BOOL (Enable Eingang) |

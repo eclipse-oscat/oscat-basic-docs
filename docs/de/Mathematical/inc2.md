@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | INT (Eingangswert) |
 | **D** | INT (Wert, der zum Eingangswert addiert wird) |
 | **L** | INT (unterer Grenzwert) |

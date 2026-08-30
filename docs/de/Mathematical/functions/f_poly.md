@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingang) |
 | **C** | ARRAY[0..7] of REAL (Polynomkoeffizienten) |
 | **Output** | REAL (Ergebnis der Polynomgleichung) |

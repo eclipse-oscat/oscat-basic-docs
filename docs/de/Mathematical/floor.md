@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | INT (Ausgangswert) |
 | | Die Funktion FLOOR gibt den größten ganzzahligen Wert kleiner gleich X zurück. |

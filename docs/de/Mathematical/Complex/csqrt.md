@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md) (Eingangswert) |
 | **Output** | REAL (Ergebnis) |
 | | CSQRT berechnet die Quadratwurzel aus einer Komplexen Zahl. |

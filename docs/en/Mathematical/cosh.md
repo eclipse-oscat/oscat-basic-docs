@@ -11,11 +11,11 @@
 ## COSH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **Output** | REAL (output value) |
-| **COSH calculates the hyperbolic cosine using the formula** |  |
+| **COSH calculates the hyperbolic cosine using the formula** | |
 
 ![cosh](cosh.gif)
 

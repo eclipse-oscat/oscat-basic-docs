@@ -11,7 +11,7 @@
 ## DEC_TO_DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | DWORD |
 | **Input	DEC** | STRING(20) (dezimale kodierte Zeichenkette) |
 | **Output** | DWORD (Ausgangswert) |

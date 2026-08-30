@@ -11,7 +11,7 @@
 ## MANUAL_4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	I0..I3** | BOOL (inputs) |
 | **MAN** | BOOL (manual override) |

@@ -11,13 +11,13 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	SET_POINT** | REAL (Vorgabewert) |
 | **ACTUAL** | REAL (Prozesswert) |
 | **NOISE** | REAL (Ansprechschwelle) |
 | **Output** | REAL (Prozessabweichung) |
 | | CTRL_IN berechnet die Prozessabweichung (SET_POINT _ ACTUAL) und gibt diese am Ausgang aus. Ist die Abweichung kleiner als der Wert am Eingang NOISE bleibt der Ausgang auf 0. CTRL_IN kann benutzt werden um eigene Regelbausteine Aufzubauen. |
-| **Blockschaltbild von CTRL_IN** |  |
+| **Blockschaltbild von CTRL_IN** | |
 
 ![ctrl_in](ctrl_in.gif)
 

@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input value) |
 | **HIGH** | REAL (upper threshold) |
 | **LOW** | REAL (lower threshold) |

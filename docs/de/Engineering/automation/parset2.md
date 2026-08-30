@@ -11,7 +11,7 @@
 ## PARSET2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	X** | REAL (Signaleingang) |
 | **Output	P1** | REAL (Parameter 1 Ausgang) |

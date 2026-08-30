@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input signal) |
 | **RST** | BOOL (Reset input) |
 | **Output	MX** | REAL (maximum value of the input signal) |

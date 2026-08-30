@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (BCD codierter Eingang) |
 | **Output** | INT (Ausgangswert) |
 | | BCDC_TO_INT konvertiert ein BCD codiertes Eingangs BYTE in einen Integer Wert. |

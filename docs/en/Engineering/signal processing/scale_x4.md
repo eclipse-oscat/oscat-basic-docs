@@ -11,7 +11,7 @@
 ## SCALE_X4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	IN1 .. 4** | BOOL (input values) |
 | **K** | REAL (multiplier) |

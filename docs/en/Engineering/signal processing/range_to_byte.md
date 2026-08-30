@@ -11,7 +11,7 @@
 ## RANGE_TO_BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function |
 | **Input	X** | REAL (input) |
 | **LOW** | REAL  (Lower  Range limit  ) |

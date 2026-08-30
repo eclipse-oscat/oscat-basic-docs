@@ -11,7 +11,7 @@
 ## SCHEDULER
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	E0..3** | BOOL (release signal for Q0..3) |
 | **Output	Q0..3** | BOOL (output signals) |

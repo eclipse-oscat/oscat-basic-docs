@@ -11,7 +11,7 @@
 ## HOLIDAY_DATA
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.NAME** | STRING(30) | Name des Feiertages |
 | ***.DAY** | SINT | Tag des Feiertages |
 | ***.MONTH** | SINT | Monat des Feiertages |

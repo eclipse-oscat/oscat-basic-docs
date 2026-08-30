@@ -11,7 +11,7 @@
 ## LEAP_OF_DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	IDATE** | DATE (Eingangsdatum) |
 | **Output** | BOOL (TRUE, wenn IDATE in einem Schaltjahr liegt) |

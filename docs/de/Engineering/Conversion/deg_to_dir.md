@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING(3)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DEG** | INT (Himmelsrichtung in Grad) |
 | **N** | INT (Maximale Länge der Zeichenkette) |
 | **L** | INT (Spracheinstellung: siehe Sprachdefnitionen) |

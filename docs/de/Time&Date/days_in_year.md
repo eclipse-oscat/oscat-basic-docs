@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (aktuelles Datum) |
 | **Output** | INT (Anzahl der Tage des aktuellen Jahres) |
 | | Die Funktion DAYS_IN_YEAR berechnet die Anzahl der Tage des aktuellen Jahres. |

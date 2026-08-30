@@ -11,7 +11,7 @@
 ## SCALE_B4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	IN1.. IN4** | Byte (Eingangswerte) |
 | **K** | REAL (Multiplikator) |

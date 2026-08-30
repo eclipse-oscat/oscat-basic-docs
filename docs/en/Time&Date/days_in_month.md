@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (current date) |
 | **Output** | INT (number of days of current month) |
 | | The days_in_month function calculates the number of days in the current month. |

@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ergebnis) |
 | | Die Funktion ERF berechnet die Fehlerfunktion von X. Die Fehlerfunktion wird mittels einer Näherungsformel berechnet, der maximale relative Fehler ist dabei kleiner als 1,3 * 10-4. |

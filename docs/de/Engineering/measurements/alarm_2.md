@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **RST** | BOOL (Reset Eingang für Alarm Ausgang) |
 | **Output	LOW** | BOOL (TRUE, wenn X < TRIGGER_LOW) |

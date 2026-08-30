@@ -11,7 +11,7 @@
 ## FRACTION
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.NUMERATOR** | INT | Numerator of the fraction (numerator) |
 | ***.DENOMINATOR** | INT | Denominator of the fraction (Denumerator) |
 

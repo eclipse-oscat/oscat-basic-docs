@@ -11,7 +11,7 @@
 ## Type	 Function  : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | STRING (input) |
 | **CX** | STRING (All characters are not to be deleted) |
 | **Output** | STRING (result STRING) |

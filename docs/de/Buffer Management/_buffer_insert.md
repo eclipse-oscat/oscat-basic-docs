@@ -11,7 +11,7 @@
 ## _BUFFER_INSERT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | INT |
 | **Input	STR** | STRING (zu kopierender String) |
 | **POS** | INT (Position ab der der String in den Puffer kopiert wird) |

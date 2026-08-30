@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	M1** | REAL (consumption value of 1) |
 | **M2** | REAL (consumption value of 2) |
 | **I1** | BOOL (enable input 1) |

@@ -11,7 +11,7 @@
 ## OFFSET
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktion |
 | **Input	X** | REAL (Eingangssignal) |
 | **O1** | BOOL (Enable Offset 1) |
@@ -25,7 +25,7 @@
 | **Offset_4** | REAL (Offset der addiert wird, wenn O4=TRUE) |
 | **Default** | REAL (Wird anstelle von X verwendet, wenn D=TRUE) |
 | | Die Funktion Offset addiert verschiedene Offsets zu einem Eingangssignal abhängig vom Binären Wert an O1 .. O4.  Die Offsets können einzeln oder  gleichzeitig addiert werden. Mit dem Eingang D kann ein Default-Wert anstelle des Eingangs X auf den Addierer geschaltet werden. Die Offsets und der Default-Wert werden über Setup-Variablen definiert. |
-| **Das folgende Beispiel verdeutlicht die Funktionsweise von Offset** |  |
+| **Das folgende Beispiel verdeutlicht die Funktionsweise von Offset** | |
 
 ![offset](offset.gif)
 

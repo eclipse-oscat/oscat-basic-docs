@@ -11,7 +11,7 @@
 ## CONSTANTS_MATH
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.PI** | REAL:= 3.14159265358 | Circle number PI |
 | ***.PI2** | REAL:= 6.28318530717 | Circle number PI * 2 |
 | ***.PI4** | REAL:=  12.566370614359 | Circle number PI * 4 |

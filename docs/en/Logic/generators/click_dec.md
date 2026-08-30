@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Input) |
 | **TC** | TIME (time in which the clicks must take place) |
 | **Output	Q0** | BOOL (output signal rising edge |

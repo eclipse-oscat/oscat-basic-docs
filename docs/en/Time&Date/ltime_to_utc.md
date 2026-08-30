@@ -11,7 +11,7 @@
 ## LTIME_TO_UTC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | DATE_TIME |
 | **Input	LTIME** | DATE_TIME (local time) |
 | **DST** | BOOL (TRUE if daylight saving time is true) |

@@ -11,7 +11,7 @@
 ## SDT_TO_TOD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | TOD |
 | **Input	DTI** | [SDT](../Data Types/sdt.md) (Eingangswert als strukturierter Datums / Zeitwert) |
 | **Output** | TOD (Tageszeit) |

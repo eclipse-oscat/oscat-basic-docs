@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | TIME (Zykluszeit) |
 | **N** | INT (Anzahl der zu erzeugenden Impulse) |
 | **RST** | BOOL (Reset) |

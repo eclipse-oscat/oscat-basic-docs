@@ -11,7 +11,7 @@
 ## Type	Function: BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	WEEK** | STRING(60) (String input) |
 | **LANG** | INT (language) |
 | **Output** | BYTE (Bitpattern of week days) |

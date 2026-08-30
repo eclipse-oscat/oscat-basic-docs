@@ -11,7 +11,7 @@
 ## HOLIDAY
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	Date_in** | DATE (input date) |
 | **Langue** | INT (desired language) |

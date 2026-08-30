@@ -11,7 +11,7 @@
 ## LEAP_DAY
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	IDATE** | DATE (Eingangsdatum) |
 | **Output** | BOOL (TRUE, wenn der aktuelle Tag ein 29. Februar ist) |

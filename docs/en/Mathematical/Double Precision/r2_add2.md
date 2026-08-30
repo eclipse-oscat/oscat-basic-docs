@@ -11,7 +11,7 @@
 ## R2_ADD2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | [REAL2](../../Data Types/real2.md) |
 | **Input	X** | [REAL2](../../Data Types/real2.md)  (Input) |
 | **Y** | [REAL2](../../Data Types/real2.md) (value to be added) |

@@ -11,12 +11,12 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	T** | REAL (temperature in °C) |
 | **R0** | REAL (resistance at 0° C) |
 | **Output** | REAL (resistance) |
 | | RES_PT calculates the resistance of a PT resistance sensor from the input values T (temperature in °C) and R0 (resistance at 0°C). |
-| **The calculation is done using the formula** |  |
+| **The calculation is done using the formula** | |
 | | for temperatures > 0 °C |
 | | RES_PT = R0 * (1 + A*T + B*T²) |
 | | and for temperatures below 0 ° C |

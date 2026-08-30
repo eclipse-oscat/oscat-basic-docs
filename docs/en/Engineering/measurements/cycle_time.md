@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RES** | BOOL (Reset) |
 | **Output	CT_MIN** | TIME (minimum measured cycle time) |
 | **CT_MAX** | TIME (maximum measured cycle time) |

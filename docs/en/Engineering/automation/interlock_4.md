@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	I0** | BOOL (Input 0) |
 | **I1** | BOOL (input signal 1) |
 | **I2** | BOOL (input signal 2) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Exponentialfaktor zur Basis 10) |
 | | Die Funktion EXP10 liefert den Exponentialwert zur Basis 10. |

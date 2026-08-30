@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangswert) |
 | **VAL** | REAL (Mittelwert der Hysterese) |
 | **HYS** | REAL (Breite der Hysterese) |

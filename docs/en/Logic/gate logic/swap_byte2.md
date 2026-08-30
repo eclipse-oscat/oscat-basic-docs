@@ -11,7 +11,7 @@
 ## Type	Function: DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (input data) |
 | **Output** | DWORD (Result) |
 | | SWAP_BYTE2 reverses the order of bytes in a DWORD. |

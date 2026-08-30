@@ -11,7 +11,7 @@
 ## WINDOW
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	LOW** | REAL (unterer Grenzwert) |
 | **IN** | REAL (Eingangswert) |

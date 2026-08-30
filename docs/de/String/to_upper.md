@@ -11,11 +11,11 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (Zeichen das konvertiert werden soll) |
 | **Output** | BYTE (konvertiertes Zeichen) |
 | | TO_UPPER wandelt einzelne Zeichen in Großbuchstaben um. Bei der Konvertierung wird die Globale Setup Konstante EXTENDED_ASCII berücksichtigt. Wenn EXTENDED_ASCII = TRUE werden Zeichen des erweiterten ASCII Zeichensatzes nach ISO 8859-1 berücksichtigt. |
-| **Die folgende Tabelle Erläutert die Codewandlung** |  |
+| **Die folgende Tabelle Erläutert die Codewandlung** | |
 
 ![to_upper](to_upper.gif)
 

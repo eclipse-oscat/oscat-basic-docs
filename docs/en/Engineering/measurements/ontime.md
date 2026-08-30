@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Input) |
 | **RST** | BOOL (Reset input) |
 | **Output	SECONDS** | UDINT (operating time in seconds) |
@@ -23,7 +23,7 @@
 | **Betriebszeit_in_Sekunden** | UDINT; |
 | **Cycles** | UDINT; |
 | | END_VAR |
-| **The following table explains, RETAIN and PERSISTENT** |  |
+| **The following table explains, RETAIN and PERSISTENT** | |
 | | Type variables  Retain and Persistent  retain their value during download, online change  and reset. In a cold reset or reset source, lose these variables the values. The user can save, but the values in the file system or network, and to restore itself, eg after changing the CPU. |
 
 ![ontime](ontime.gif)

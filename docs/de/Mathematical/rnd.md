@@ -11,7 +11,7 @@
 ## RND
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **N** | Integer (Anzahl der Stellen) |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | DWORD (Eingangssignal) |
 | **Output	Q** | BOOL (X steigend = TRUE) |
 | **TU** | BOOL (TRUE wenn sich Eingang X erhöht) |

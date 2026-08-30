@@ -11,7 +11,7 @@
 ## BUFFER_COMP
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | INT |
 | **Input	PT1** | POINTER (Adresse des ersten Puffers) |
 | **SIZE1** | INT (Größe des ersten Puffers) |

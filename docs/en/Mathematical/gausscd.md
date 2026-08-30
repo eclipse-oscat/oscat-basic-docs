@@ -11,13 +11,13 @@
 ## GAUSSCD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **U** | REAL (locality of the function) |
 | **SI** | REAL (Sigma, spreading the function) |
 | **Output** | REAL (Gaussian distribution function) |
-| **The function GAUSSCD calculated the distribution function for normal distribution using the following formula** |  |
+| **The function GAUSSCD calculated the distribution function for normal distribution using the following formula** | |
 | | The normal distribution is the density function normally distributed random variables. With the parameters U = 0 and SI = 1, it follows the standard normal distribution. The distribution function ( Cumulative Distribution Function ). |
 
 ![gausscd](gausscd.gif)

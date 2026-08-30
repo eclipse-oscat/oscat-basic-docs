@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input value) |
 | **Output** | DWORD (output word to the A/D converter) |
 | **Setup	BIT_0** | INT (position of the lowest significant bit of data word) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DEC** | STRING(10) (dezimale kodierte Zeichenkette) |
 | **Output** | INT (Ausgangswert) |
 | | Die Funktion DEC_TO_INT konvertiert eine dezimal kodierte Zeichenkette in einen BYTE Wert. Es werden dabei nur die dezimalen Zeichen sind '0'..'9' und '-' interpretiert, alle anderen in DEC vorkommenden Zeichen werden ignoriert. |

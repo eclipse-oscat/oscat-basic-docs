@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input signal) |
 | **E** | BOOL (enable input) |
 | **N** | INT (number of values over which the average is calculated) |

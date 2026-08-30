@@ -11,7 +11,7 @@
 ## PARITY
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	IN** | BYTE (BYTE input) |
 | **Output** | BOOL (output is TRUE if parity is even) |

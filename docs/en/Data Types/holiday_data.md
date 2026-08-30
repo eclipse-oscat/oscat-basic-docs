@@ -11,7 +11,7 @@
 ## HOLIDAY_DATA
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.NAME** | STRING(30) | Name of the holiday |
 | ***.DAY** | SINT | Day of public holiday |
 | ***.MONTH** | SINT | Month of the holy day |

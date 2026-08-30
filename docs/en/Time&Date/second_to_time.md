@@ -11,7 +11,7 @@
 ## Type	Function: TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (number of seconds with decimals) |
 | **Output** | TIME (TIME) |
 | | The function SECOND_TO_TIME calculates a value (TIME) from the input value in seconds as a REAL. |

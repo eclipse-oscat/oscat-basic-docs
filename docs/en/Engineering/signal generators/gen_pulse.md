@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ENQ** | BOOL (  Enable  Input) |
 | **PTH** | TIME (pulse duration HIGH) |
 | **PTL** | TIME (pulse duration LOW) |

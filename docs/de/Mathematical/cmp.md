@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X, Y** | REAL (Eingangswerte) |
 | **N** | INT (Anzahl der Stellen die verglichen werden sollen) |
 | **Output** | BOOL (Ergebnis) |

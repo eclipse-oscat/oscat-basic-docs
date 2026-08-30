@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN0..7** | BOOL (Freigabesignal für Q0..7) |
 | **START** | BOOL (Startflanke für den Sequenzer) |
 | **RST** | BOOL (Asynchroner Reset Eingang) |

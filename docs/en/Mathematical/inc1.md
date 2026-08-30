@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | INT(number of values X can be) |
 | | N  INT(the variable that is incremented) |
 | **Output** | INT (  Return Value  ) |

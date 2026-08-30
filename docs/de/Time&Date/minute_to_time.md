@@ -11,7 +11,7 @@
 ## Type	Funktion : TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Anzahl Minuten mit Nachkommastellen) |
 | **Output** | TIME (TIME) |
 | | Die Funktion MINUTE_TO_TIME berechnet einen Zeitwert (TIME) aus dem Eingangswert in Minuten als REAL. |

@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | REAL (Eingangswert 1) |
 | **B** | REAL (Eingangswert 2) |
 | **M** | REAL (Mischungsverhältnis) |

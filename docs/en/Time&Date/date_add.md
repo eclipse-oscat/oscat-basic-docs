@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (date) |
 | **D** | INT (days to be added) |
 | **W** | INT (weeks to be added) |

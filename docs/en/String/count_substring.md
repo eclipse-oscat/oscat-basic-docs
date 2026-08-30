@@ -11,7 +11,7 @@
 ## COUNT_SUBSTRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | INT |
 | **Input	SEARCH** | STRING (string to be examined) |
 | **STR** | STRING (search string) |

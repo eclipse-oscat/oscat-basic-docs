@@ -11,7 +11,7 @@
 ## Type	Funktion : BYTE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING(10) (Eingangsstring) |
 | **Output** | BYTE (Zeichencode) |
 | | CHARCODE liefert den Byte Code eines NamedCharacters. EineListeder Codes mitNamenbefindet sich unter der Funktion CHARNAME. Falls für den Namen in STR keine Zeichenname bekannt ist wird 0 zurückgegeben. Besteht STR nur aus einem Zeichen, so wird der Code dieses Zeichens  zurückgegeben. CHARCODE benutzt die globalen Variablen SETUP.CHARNAMES die die Liste der Namen mit Codes enthalten. |

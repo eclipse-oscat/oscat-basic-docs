@@ -11,7 +11,7 @@
 ## SUN_TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	LATITUDE** | REAL (Breitengrad des Bezugsortes) |
 | **LONGITUDE** | REAL (Längengrad des Bezugsortes) |

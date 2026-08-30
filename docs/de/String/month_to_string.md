@@ -11,7 +11,7 @@
 ## MONTH_TO_STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | STRING(10) |
 | **Input	MTH** | INT (Monat 1..12) |
 | **LANG** | INT (Sprachauswahl 0 = Default) |

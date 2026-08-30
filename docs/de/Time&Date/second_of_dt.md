@@ -11,7 +11,7 @@
 ## SECOND_OF_DT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | INT |
 | **Input	XDT** | DATETIME (Eingangswert) |
 | **Output** | INT (aktuelle Sekunde) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : [SDT](../Data Types/sdt.md)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DTI** | DT (Datum Zeit Wert) |
 | **Output** | [SDT](../Data Types/sdt.md) (Strukturierter Datums Zeit Wert vom Typ [SDT](../Data Types/sdt.md)) |
 | | DT_TO_SDT wandelt ein Datum Zeitwert um in eine strukturierte Datum Tageszeit vom Typ [SDT](../Data Types/sdt.md). |

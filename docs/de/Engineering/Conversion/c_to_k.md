@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	CELSIUS** | REAL (Temperaturwert in °C) |
 | **Output** | REAL (Temperaturwert in Kelvin) |
 | | C_TO_K rechnet einen Temperaturwert von Celsius in Kelvin um. |

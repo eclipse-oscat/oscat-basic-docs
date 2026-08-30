@@ -11,7 +11,7 @@
 ## FLOW_METER
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	VX** | REAL (volume per hour) |
 | **E** | BOOL (Enable Input) |

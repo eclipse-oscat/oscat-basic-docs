@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DIR** | STRING(3) (Himmelsrichtung in Kompassangaben) |
 | **L** | INT (Sprachauswahl) |
 | **Output** | INT (Himmelsrichtung in Grad) |

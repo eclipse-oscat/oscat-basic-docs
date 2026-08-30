@@ -11,7 +11,7 @@
 ## Type	Function: DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	HEX** | STRING(20) (hex string) |
 | **Output** | DWORD (output value) |
 | | The function HEX_TO_DWORD converts a hexadecimal string in a DWORD value. Here only hexadecimal characters  '0'..'9', 'a..f' and 'A'.. 'F' are interpreted, others occurring in HEX characters are ignored. |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	LATITUDE** | REAL (Breitengrad des Bezugsortes) |
 | **LONGITUDE** | REAL (Längengrad des Bezugsortes) |
 | **UTC** | DATE_TIME (Weltzeit) |

@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input signal) |
 | **RES** | REAL (input change) |
 | **Output	Q** | BOOL (output) |

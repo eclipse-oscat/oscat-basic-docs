@@ -11,7 +11,7 @@
 ## MONTH_BEGIN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | DATE |
 | **Input	IDATE** | DATE (aktuelles Datum) |
 | **Output** | DATE (Datum des 1. Tages des aktuellen Monats) |

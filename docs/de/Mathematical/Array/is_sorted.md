@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | Pointer (Zeiger auf das Array) |
 | **SIZE** | UINT (Größe des Arrays) |
 | **Output** | BOOL (TRUE) |

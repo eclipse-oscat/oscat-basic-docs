@@ -11,7 +11,7 @@
 ## LIST_RETRIEVE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | STRING |
 | **Input	SEP** | BYTE (Separationszeichen der Liste) |
 | **POS** | INT (Position des Listenelements) |

@@ -11,7 +11,7 @@
 ## Type	Funktion : DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | DINT (Ausgangswert) |
 | | Die Funktion CEIL2 gibt den kleinsten ganzzahligen Wert größer gleich X zurück. |

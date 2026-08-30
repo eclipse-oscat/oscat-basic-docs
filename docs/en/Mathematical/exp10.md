@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **Output** | REAL (exponential base 10) |
 | | The function  Exp10 returns the exponential base 10 |

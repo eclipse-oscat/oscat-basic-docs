@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	C** | Byte (Eingangswert) |
 | **Output** | STRING (Ergebnis STRING) |
 | | CHR_TO_STRING formt ein ASCII Zeichen aus einem Byte und liefert es als einen ein Zeichen langen STRING. |

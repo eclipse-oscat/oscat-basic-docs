@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	M** | REAL (Entfernung in Meter) |
 | **AE** | REAL (Entfernung in Astronomischen Einheiten) |
 | **PC** | REAL (Entfernung in Parsec) |

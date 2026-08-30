@@ -11,7 +11,7 @@
 ## Type	Function: STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (input value) |
 | **N** | Int (length of the result string) |
 | **Output** | STRING (result STRING) |
@@ -24,6 +24,7 @@
 ```iecst
 DWORD_TO_STRF(5123, 6) = '005123'
 ```
+
 ```iecst
 DWORD_TO_STRF(5123, 3) = '123'
 ```

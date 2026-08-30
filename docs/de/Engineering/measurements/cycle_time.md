@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RES** | BOOL (Reset) |
 | **Output	CT_MIN** | TIME (minimale gemessene Zykluszeit) |
 | **CT_MAX** | TIME (maximale gemessene Zykluszeit) |

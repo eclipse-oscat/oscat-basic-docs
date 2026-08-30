@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	START** | BOOL (input) |
 | **STOP** | BOOL (input) |
 | **TMAX** | TIME (Timeout für ET) |

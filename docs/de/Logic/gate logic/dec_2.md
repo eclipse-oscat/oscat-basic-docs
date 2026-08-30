@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	D** | BOOL (Eingangs Bit) |
 | **A** | BOOL (Adresse) |
 | **Output	Q0** | BOOL (TRUE bei A=0) |

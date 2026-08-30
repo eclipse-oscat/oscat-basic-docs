@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL |
 | **A, B, C** | REAL |
 | **Output** | REAL (F_QUAD = A * X² + B * X + C) |

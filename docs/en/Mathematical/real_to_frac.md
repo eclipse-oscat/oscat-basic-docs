@@ -11,13 +11,13 @@
 ## REAL_TO_FRAC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | [FRACTION](../Data Types/fraction.md) |
 | **Input	X** | REAL (input) |
 | **N** | INT (maximum value of the denominator) |
 | **Output** | [FRACTION](../Data Types/fraction.md) (output value) |
 | | REAL_TO_FRAC converts a floating point number (REAL) in a fraction. The function returns the data type is a [FRACTION](../Data Types/fraction.md) of the structure with 2 values. With the input X, the maximum size of the counter can be specified. |
-| **Data type [FRACTION](../Data Types/fraction.md)** |  |
+| **Data type [FRACTION](../Data Types/fraction.md)** | |
 | ***.NUMERATOR** | INT	(Numerator of the fraction) |
 | ***.DENOMINATOR** | INT	(Denominator of the fraction) |
 

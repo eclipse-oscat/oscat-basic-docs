@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	D** | BOOL (input bit) |
 | **A** | BOOL (address) |
 | **Output	Q0** | BOOL (TRUE if A=0) |

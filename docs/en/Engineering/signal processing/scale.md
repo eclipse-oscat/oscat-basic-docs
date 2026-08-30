@@ -11,7 +11,7 @@
 ## SCALE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | Byte (input) |
 | **K** | Byte (multiplier) |

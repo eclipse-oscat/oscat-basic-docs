@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | INT (input) |
 | **D** | INT (value to be added to the input value) |
 | **L** | INT (lower limit) |

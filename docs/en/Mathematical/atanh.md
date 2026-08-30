@@ -11,11 +11,11 @@
 ## ATANH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	X** | REAL (input) |
 | **Output** | REAL (output value) |
-| **ATANH calculates the Arcus Hyperbolic tangent as follows** |  |
+| **ATANH calculates the Arcus Hyperbolic tangent as follows** | |
 
 ![atanh](atanh.gif)
 

@@ -11,7 +11,7 @@
 ## EVENTS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	Date_in** | DATE (input date) |
 | **ENA** | BOOL (Enable Input) |

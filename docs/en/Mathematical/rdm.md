@@ -11,7 +11,7 @@
 ## RDM
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	LAST** | REAL (last calculated value) |
 | **Output** | REAL (random number between 0 and 1) |

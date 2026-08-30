@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	UTC** | DATE_TIME (Weltzeit) |
 | **Output** | BOOL (TRUE, wenn Sommerzeit) |
 | | Die Funktion DST überprüft, ob im Augenblick Sommerzeit herrscht, oder nicht. Sie kann dazu benutzt werden eine vorhandene nicht-Sommerzeit fähige Uhr sekundengenau auf Sommer- und Winterzeit umzustellen. |

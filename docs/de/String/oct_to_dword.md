@@ -11,7 +11,7 @@
 ## OCT_TO_DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | DWORD |
 | **Input	OCT** | STRING(20) (Oktale Zeichenkette) |
 | **Output** | DWORD (Ausgangswert) |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | TIME (Periodendauer) |
 | **AM** | REAL (Signal Amplitude) |
 | **OS** | REAL (Signal Offset) |

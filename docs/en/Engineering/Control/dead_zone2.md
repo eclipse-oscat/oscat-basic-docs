@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **L** | REAL (  Lockout  Value) |
 | **Output	Y** | REAL (output value) |

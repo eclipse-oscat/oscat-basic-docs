@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING(10)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	WDAY** | INT (Wochentag 1..7) |
 | **LANG** | INT (Sprachauswahl 0 = Default) |
 | **LX** | INT (Länge der Zeichenkette) |

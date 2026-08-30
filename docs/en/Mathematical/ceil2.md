@@ -11,7 +11,7 @@
 ## Type	Function: DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **Output** | DINT (output value) |
 | | The function returns the smallest integer value CEIL2 greater or equal to X. |

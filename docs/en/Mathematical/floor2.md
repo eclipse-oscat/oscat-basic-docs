@@ -11,7 +11,7 @@
 ## Type	Function: DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **Output** | DINT (output value) |
 | | The function floor2 returns the largest integer value less or equal than X back. |

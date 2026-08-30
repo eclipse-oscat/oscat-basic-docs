@@ -11,13 +11,13 @@
 ## REAL_TO_FRAC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | [FRACTION](../Data Types/fraction.md) |
 | **Input	X** | REAL (Eingangswert) |
 | **N** | INT (maximalwert des Nenners) |
 | **Output** | [FRACTION](../Data Types/fraction.md) (Ausgangswert) |
 | | REAL_TO_FRAC konvertiert eine Gleitpunktzahl (REAL) in einen Bruch. Die Funktion liefert den Datentyp [FRACTION](../Data Types/fraction.md) der aus einer Struktur mit 2 Werten besteht. Mit dem Eingang X kann die maximale Größe des Zählers vorgegeben werden. |
-| **Datentyp [FRACTION](../Data Types/fraction.md)** |  |
+| **Datentyp [FRACTION](../Data Types/fraction.md)** | |
 | ***.NUMERATOR** | INT	(Zähler des Bruches) |
 | ***.DENOMINATOR** | INT	(Nenner des Bruches) |
 

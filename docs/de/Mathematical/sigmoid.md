@@ -11,13 +11,13 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ergebnis der Sigmoidfunktion) |
-| **Die Sigmoidfunktion wird auch Schwanenhals- Funktion genannt und wird durch die folgende Gleichung beschrieben** |  |
+| **Die Sigmoidfunktion wird auch Schwanenhals- Funktion genannt und wird durch die folgende Gleichung beschrieben** | |
 | | SIGMOID = 1 / (1 + EXP(-X)) |
 | | Die Sigmoidfunktion wird häufig als Aktivierungsfunktion verwendet. Durch seinen Verlauf eignet sich die Sigmoidfunktion für weiche Schaltübergänge. |
-| **Die folgende Grafik veranschaulicht den Verlauf der Sigmoidfunktion** |  |
+| **Die folgende Grafik veranschaulicht den Verlauf der Sigmoidfunktion** | |
 
 ![sigmoid](sigmoid.gif)
 

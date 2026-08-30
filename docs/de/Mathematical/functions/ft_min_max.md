@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangssignal) |
 | **RST** | BOOL (Reset Eingang) |
 | **Output	MX** | REAL (Maximalwert des Eingangssignal) |

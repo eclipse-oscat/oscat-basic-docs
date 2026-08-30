@@ -11,7 +11,7 @@
 ## EVENTS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	DATE_IN** | DATE (Eingangsdatum) |
 | **ENA** | BOOL (Enable Eingang) |

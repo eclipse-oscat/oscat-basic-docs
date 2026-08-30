@@ -11,7 +11,7 @@
 ## PERIOD2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	DP** | ARRAY[0..3,0..1] of DATE (Perioden) |
 | **DX** | DATE (zu testendes Datum) |

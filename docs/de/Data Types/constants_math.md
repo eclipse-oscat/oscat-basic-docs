@@ -11,7 +11,7 @@
 ## CONSTANTS_MATH
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.PI** | REAL := 3.14159265358 | Kreiszahl PI |
 | ***.PI2** | REAL := 6.28318530717 | Kreiszahl PI * 2 |
 | ***.PI4** | REAL :=  12.566370614359 | Kreiszahl PI * 4 |

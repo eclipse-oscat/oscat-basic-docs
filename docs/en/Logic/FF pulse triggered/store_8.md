@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	SET** | BOOL (Asynchronous Set) |
 | **D0..D7** | BOOL (Data  Input  Bit 0..7) |
 | **CLR** | BOOL (gradual reset input) |

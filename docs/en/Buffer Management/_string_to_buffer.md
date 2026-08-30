@@ -11,7 +11,7 @@
 ## _STRING_TO_BUFFER
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | INT |
 | **Input	STR** | STRING ( string to be copied) |
 | **POS** | INT (position from which the string is copied into the buffer) |

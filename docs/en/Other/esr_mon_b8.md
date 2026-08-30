@@ -11,7 +11,7 @@
 ## ESR_MON_B8
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	S0..7** | BOOL (signal input) |
 | **DT_IN** | DATE_TIME (time-date-input stamp for time-stamp) |
@@ -19,7 +19,7 @@
 | **IN/OUT	ESR_OUT** | ESR_Data (ESR_data ouput) |
 | **Setup	A0..7** | STRING(10) (designation of the inputs) |
 | | ESR_MON_B8 monitors up to 8 binary signals to change, and provides them with a  timestamp  and a name. The collected messages are buffered and passed to a protocol module on ESR_OUT. The output ESR_FLAG is set to TRUE when messages are present. |
-| **The ESR data at the output consist of the following items** |  |
+| **The ESR data at the output consist of the following items** | |
 | **.TYPE** | 11  rising  edge , 10  falling  edge |
 | **.ADRESS** | Byte address of ISR data recording |
 | **.LINE** | Line number (input) of the ESR data recording |

@@ -11,7 +11,7 @@
 ## Type	Funktion : [SDT](../Data Types/sdt.md)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DI** | DATE (Datum) |
 | **TI** | TOD (Tageszeit) |
 | **Output** | [SDT](../Data Types/sdt.md) (Strukturierter Datums Zeit Wert vom Typ [SDT](../Data Types/sdt.md)) |

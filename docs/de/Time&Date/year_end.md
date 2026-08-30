@@ -11,7 +11,7 @@
 ## Type	Funktion : DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	Y** | INT (Jahreszahl) |
 | **Output** | DATE (Datum des 31. Dezembers für die Jahreszahl) |
 | | YEAR_END berechnet das Datum des 31. Dezembers für das Jahr Y. |

@@ -11,7 +11,7 @@
 ## LIST_GET
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | STRING(LIST_LENGTH) |
 | **Input	SEP** | BYTE (Separationszeichen der Liste) |
 | **POS** | INT (Position des Listenelements) |

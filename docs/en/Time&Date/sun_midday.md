@@ -11,7 +11,7 @@
 ## SUN_MIDDAY
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function |
 | **Input	 LON** | REAL (longitude of the reference location) |
 | **UTC** | DATE (Universal Time) |

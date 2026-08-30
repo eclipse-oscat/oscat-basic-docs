@@ -11,7 +11,7 @@
 ## CATAN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | [COMPLEX](../../Data Types/complex.md) |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md) (Eingangswert) |
 | **Output** | [COMPLEX](../../Data Types/complex.md) (Ergebnis) |

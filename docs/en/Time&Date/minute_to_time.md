@@ -11,7 +11,7 @@
 ## Type	Function: TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (number of minutes with decimals) |
 | **Output** | TIME (TIME) |
 | | The function MINUTE_TO_TIME  calculates a time value (TIME) from the input in minutes as REAL. |

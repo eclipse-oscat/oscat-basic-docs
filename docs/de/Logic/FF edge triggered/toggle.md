@@ -11,7 +11,7 @@
 ## TOGGLE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	CLK** | BOOL (Takteingang) |
 | **RST** | BOOL (asynchroner Reset) |

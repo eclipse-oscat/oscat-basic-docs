@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **Output** | INT (output value) |
 | | The FLOOR function returns the greatest integer value less or equal to X. |

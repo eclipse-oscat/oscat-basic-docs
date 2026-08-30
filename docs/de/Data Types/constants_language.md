@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## Diese Struktur definiert verschiedene Sprachen als String Konstanten. Die Variable  LANGUAGE der Globalen Variablenliste stellt diese in der Bibliothek zur Verfügung.
+## Diese Struktur definiert verschiedene Sprachen als String Konstanten. Die Variable  LANGUAGE der Globalen Variablenliste stellt diese in der Bibliothek zur Verfügung
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.DEFAULT** | INT := 1 definiert die default Sprache | |
 | ***.LMAX** | INT := 3 | gibt an wie viele Sprachen zur Verfügung stehen |
 | ***.WEEKDAYS** | ARRAY[1..3, 1..7] OF STRING(10) := 'Monday','Tuesday', | |

@@ -11,7 +11,7 @@
 ## DT_TO_STRF
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	 Function** | STRING |
 | **Input	DTI** | DT (Date and time input value) |
 | **MS** | INT (ms input) |
@@ -19,7 +19,7 @@
 | **LANG** | INT (default language) |
 | **Output** | STRING (result  string  ) |
 | | DT_TO_STRF converts a DATETIME value into a  formated  string. At the input DTI the convertible DATETIME value appears and with the string FMT the appropriate output format is determined. The input LANG determines the language to be used (0 = LANGUAGE_DEFAULT, 1 = English and 2 = German). The language settings are made in the relevant paragraph of the global constants and can be adapted or modified. In addition to the date and time at the input of MS also milliseconds can be processed. |
-| **The generated string matches the string FMT where in the string all  characters '#' followed by a capital letter are replaced with the corresponding value. The following table defines the format characters** |  |
+| **The generated string matches the string FMT where in the string all  characters '#' followed by a capital letter are replaced with the corresponding value. The following table defines the format characters** | |
 
 ![dt_to_strf](dt_to_strf.gif)
 

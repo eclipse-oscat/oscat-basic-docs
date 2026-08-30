@@ -11,7 +11,7 @@
 ## Type	Funktion : DT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DTI** | [SDT](../Data Types/sdt.md) (Eingangswert als strukturierter Datums / Zeitwert) |
 | **Output** | DT (Datums- Zeit-wert) |
 | | SDT_TO_DT erzeugt einen Datums- Zeit-wert aus einem strukturierten Datums- Zeit-Wert |

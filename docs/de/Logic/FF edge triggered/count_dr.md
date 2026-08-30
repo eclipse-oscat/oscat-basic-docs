@@ -11,7 +11,7 @@
 ## COUNT_DR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	SET** | BOOL (asynchroner Set) |
 | **IN** | DWORD (Vorgabewert für Set) |
@@ -22,13 +22,13 @@
 | **RST** | BOOL (asynchroner Reset) |
 | **Output	CNT** | DWORD (Ausgang) |
 | | COUNT_DR ist ein DWORD (32-Bit) Zähler der von 0 bis MX zählt und dann wieder bei 0 beginnt. Der Zähler kann mittels 2 flankengetriggerten Eingängen UP und DN sowohl vorwärts als auch Rückwärts Zählen. beim erreichen eines Endwerts 0 oder MX wird wieder bei 0 beziehungsweise MX weiter gezählt. Der Eingang STEP legt die Schrittweite des Zählers fest. Mit einem TRUE am Eingang SET wird der Zähler auf den an IN anliegenden Wert gesetzt. Ein Reset Eingang RST setzt den Zähler jederzeit auf 0. |
-| **Falls die unabhängigen Eingänge UP und DN mit CLK und einen Steuereingang UP/DN ersetzt werden sollen kann dies mittels zwei AND Gattern vor den Eingängen erfolgen** |  |
+| **Falls die unabhängigen Eingänge UP und DN mit CLK und einen Steuereingang UP/DN ersetzt werden sollen kann dies mittels zwei AND Gattern vor den Eingängen erfolgen** | |
 
 ![count_dr](count_dr.gif)
 
 ![count_dr_sample](count_dr_sample.gif)
 
-|  | SET | IN | UP | DN | STEP | RST | CNT |
+| | SET | IN | UP | DN | STEP | RST | CNT |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Reset | - | - | - | - | - | 1 | 0 |
 | Set | 1 | N | - | - | - | 0 | N |

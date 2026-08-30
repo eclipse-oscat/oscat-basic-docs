@@ -11,7 +11,7 @@
 ## Type	Funktion : TOD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	HOUR** | INT (Stunde) |
 | **MINUTE** | INT (Minute) |
 | **SECOND** | REAL (Sekunden und Millisekunden) |

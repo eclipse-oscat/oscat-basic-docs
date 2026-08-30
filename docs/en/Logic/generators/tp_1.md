@@ -11,13 +11,13 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Input) |
 | **PT** | TIME (pulse duration) |
 | **RST** | BOOL (asynchronous reset) |
 | **Output	Q** | BOOL (output pulse) |
 | | TP_1 is an edge-triggered pulse generator which generates a rising edge at IN an output pulse at Q with the duration of PT. During the output pulse an another rising edge to IN is created, the output pulse will be extended so that after the last rising edge of output for the duration of PT remains TRUE. The module can be reset at any time with a TRUE at the RST input. |
-| **Timing of TP_1** |  |
+| **Timing of TP_1** | |
 
 ![tp_1](tp_1.gif)
 

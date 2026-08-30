@@ -11,7 +11,7 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (Eingangsdaten) |
 | **N** | INT (Anzahl der zu schiebenden Bits) |
 | **Output** | DWORD (Ergebnis) |

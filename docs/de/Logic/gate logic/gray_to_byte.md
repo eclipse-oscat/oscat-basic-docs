@@ -11,7 +11,7 @@
 ## Type	Funktion
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (Gray codierter Wert) |
 | **Output** | Byte (Binärer Wert) |
 | | GRAY_TO_BYTE wandelt einen Gray codierten Wert (IN) in ein Byte. |

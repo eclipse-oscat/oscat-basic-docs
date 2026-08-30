@@ -11,7 +11,7 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	HEX** | STRING(20) (Hexadezimale Zeichenkette) |
 | **Output** | DWORD (Ausgangswert) |
 | | Die Funktion HEX_TO_DWORD konvertiert eine hexadezimale Zeichenkette in einen DWORD Wert. Es werden dabei nur die hexadizimalen Zeichen sind '0'..'9', 'a..f' und 'A' .. 'F' interpretiert, alle anderen in HEX vorkommenden Zeichen werden ignoriert. |

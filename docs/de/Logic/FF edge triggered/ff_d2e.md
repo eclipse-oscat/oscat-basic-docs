@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	D0** | BOOL (Data 0 in) |
 | **D1** | BOOL (Data 1 in) |
 | **CLK** | BOOL (Takteingang) |

@@ -11,7 +11,7 @@
 ## Type	Function: STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (String input) |
 | **Output** | STRING (STR without spaces) |
 | | The TRIM function removes all spaces from STR. |

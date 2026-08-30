@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingangsstring) |
 | **Output** | STRING (Eingangsstring Rückwärts gelesen) |
 | | MIRROR liest die Zeichenkette an STR Rückwärts und gibt die Zeichen in umgekehrter Reihenfolge wieder aus. |

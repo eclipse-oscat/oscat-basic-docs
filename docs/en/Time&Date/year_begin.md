@@ -11,7 +11,7 @@
 ## Type	Function: DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	Y** | INT (year) |
 | **Output** | DATE (date of 1 January of the year) |
 | | YEAR_BEGIN calculate the date of the first January for the year Y. |

@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | INT ( Anzahl der Werte die X einnehmen kann) |
 | **N** | INT (Variable die Hochgezählt wird) |
 | **Output** | INT (Rückgabewert) |

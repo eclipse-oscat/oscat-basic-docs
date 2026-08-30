@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL |
 | **X1, Y1** | REAL (first coordinate) |
 | **X2, Y2** | REAL (second coordinate) |

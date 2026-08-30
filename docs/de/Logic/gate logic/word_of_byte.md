@@ -11,7 +11,7 @@
 ## Type	Funktion : WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	B1** | Byte (Eingangs Byte 1) |
 | **B0** | Byte (Eingangs Byte 0) |
 | **Output** | Word (Ergebnis Word) |

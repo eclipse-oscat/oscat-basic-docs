@@ -11,7 +11,7 @@
 ## Type	Funktion : DT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	[SDT](../Data Types/sdt.md)** | STRING(60) (Eingabestring) |
 | **FMT** | STRING(60) (Formatierung) |
 | **Output** | DT (ermitteltes Datum und Uhrzeit) |

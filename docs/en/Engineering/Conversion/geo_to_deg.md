@@ -11,7 +11,7 @@
 ## Type 	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	D** | INT (angle in degrees) |
 | **M** | INT (arc minutes) |
 | **SEC** | REAL (arc seconds) |

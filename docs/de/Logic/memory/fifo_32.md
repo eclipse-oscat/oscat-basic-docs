@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DIN** | DWORD (Daten Eingang) |
 | **E** | BOOL (Freigabe Eingang) |
 | **RD** | BOOL (Lese Kommando) |

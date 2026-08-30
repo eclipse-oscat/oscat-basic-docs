@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ENQ** | BOOL (Enable Eingang) |
 | **TH1** | TIME (Vorgabezeit HIGH wenn TS = LOW) |
 | **TL1** | TIME (Vorgabezeit LOW wenn TS = LOW) |

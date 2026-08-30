@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | BOOL (TRUE wenn STR nur Kontrollzeichen enthält) |
 | | IS_CTRL testet ob in der Zeichenkette STR nur Kontrollzeichen enthalten sind. Wird ein anderes Zeichen gefunden gibt die Funktion FALSE zurück. Sind in STR nur Kontrollzeichen enthalten gibt die Funktion TRUE zurück. Kontrollzeichen sind die Zeichen mit dem Dezimalcode 0..31 und 127. |

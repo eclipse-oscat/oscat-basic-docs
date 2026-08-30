@@ -11,7 +11,7 @@
 ## PERIOD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	D1** | DATE (Perioden Beginn) |
 | **DX** | DATE (zu testendes Datum) |

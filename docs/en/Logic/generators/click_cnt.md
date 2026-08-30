@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Input) |
 | **N** | INT (number ofclicks ) to decode |
 | **TC** | TIME (time in which the clicks must take place) |

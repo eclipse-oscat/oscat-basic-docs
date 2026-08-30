@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	WDAY** | STRING(20) (Eingabestring) |
 | **LANG** | INT (Sprachauswahl) |
 | **Output** | INT (Wochentag) |

@@ -11,14 +11,14 @@
 ## IS_NCC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	STR** | STRING (Eingabestring) |
 | **CMP** | STRING (Vergleichszeichen) |
 | **Output** | BOOL (TRUE wenn STR keine der im STRING CMP aufgelisteten |
 | | Zeichen enthält) |
 | | IS_NCC testet ob in der Zeichenkette STR keine der in STR aufgelisteten Zeichen enthalten sind. Wird ein Zeichen aus CMP in STR gefunden gibt die Funktion FALSE zurück. |
-| **Beipiele** |  |
+| **Beipiele** | |
 | | IS_NCC('3.14', ',-+()') = TRUE |
 | | IS_NCC('-3.14', ',-+()') = FALSE |
 

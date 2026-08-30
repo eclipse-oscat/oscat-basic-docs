@@ -11,10 +11,10 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | STRING(40) (Eingabestring) |
 | **Output** | DWORD (32bit Wert) |
-| **FSTRING_TO_DWORD konvertiert eine formatierten Zeichenkette in einen 32bit  Wert. Es werden folgende Eingabeformate unterstützt** |  |
+| **FSTRING_TO_DWORD konvertiert eine formatierten Zeichenkette in einen 32bit  Wert. Es werden folgende Eingabeformate unterstützt** | |
 | | 2#0101 (binär), 8#345 (oktal), 16#2a33 (hexadezimal) und 234 (dezimal). |
 
 ![fstring_to_dword](fstring_to_dword.gif)

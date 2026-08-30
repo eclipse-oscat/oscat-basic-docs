@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (control input) |
 | **REQ** | BOOL (  Request  for automatic mode) |
 | **ENQ** | BOOL (  Enable  for output Q) |
@@ -23,7 +23,7 @@
 | **Status = 101** | Valve on by a TRUE at IN |
 | **Status = 102** | Valve on by a TRUE at REQ |
 | **Status = 103** | Reset is executed |
-| **The diagram illustrates the structure of inferential FLOW_CONTROL** |  |
+| **The diagram illustrates the structure of inferential FLOW_CONTROL** | |
 | **Setup	T_AUTO** | TIME (valve switch time in automatic mode) |
 | **T_DELAY** | TIME(valve disable Time in automatic mode) |
 

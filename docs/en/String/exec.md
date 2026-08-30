@@ -11,7 +11,7 @@
 ## Type	Function: STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (input STRING) |
 | **Output** | STRING (result STRING) |
 | | The function EXEC calculates mathematic expressions and results a string. The expression can only be a simple expression with an operator and without brackets. For errors, such as a divide by zero EXEC provides the return string 'ERROR'. |

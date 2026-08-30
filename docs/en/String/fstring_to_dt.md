@@ -11,7 +11,7 @@
 ## Type	Position: DT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	[SDT](../Data Types/sdt.md)** | STRING(60) (String input) |
 | **FMT** | STRING(60) (formatting) |
 | **Output** | DT (identified date and time) |

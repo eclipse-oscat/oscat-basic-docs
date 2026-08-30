@@ -8,9 +8,9 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## The COMPLEX structure can present complex numbers.
+## The COMPLEX structure can present complex numbers
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | ***.RE** | (  Real part  of a complex number) |
 | ***.IM** | Imaginary part of a complex number) |

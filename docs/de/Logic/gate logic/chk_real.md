@@ -11,12 +11,12 @@
 ## CHK_REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BYTE |
 | **Input	X** | REAL (Zu testender Wert) |
 | **Output** | BYTE (Rückgabewert) |
 | | CHK_REAL prüft X auf gültigen Wertebereich. |
-| **Die Rückgabewerte sind** |  |
+| **Die Rückgabewerte sind** | |
 | **#00** | gültige Gleitpunktzahl |
 | **#20** | + unendlich |
 | **#40** | - unendlich |

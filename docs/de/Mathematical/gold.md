@@ -11,12 +11,12 @@
 ## GOLD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ergebnis der Goldenen Funktion) |
 | | GOLD berechnet das Ergebnis der goldenen Funktion. GOLD(1) ergibt den Goldenen Schnitt, und GOLD(0) ergibt 1. GOLD(X) * GOLD(-X) ergibt immer 1. GOLD(X) ist das positive Ergebnis der Quadratischen Gleichung und -GOLD(-X) ist das negative Ergebnis der Quadratischen Gleichung. |
-| **Die Berechnung erfolgt nach der Formel** |  |
+| **Die Berechnung erfolgt nach der Formel** | |
 
 ![gold](gold.gif)
 

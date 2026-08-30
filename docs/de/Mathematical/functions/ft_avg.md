@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangssignal) |
 | **E** | BOOL (Freigabe Eingang) |
 | **N** | INT (Anzahl der Werte über die der Mittelwert gebildet wird) |

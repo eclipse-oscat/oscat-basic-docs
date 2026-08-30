@@ -11,11 +11,11 @@
 ## TANC
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Ausgangswert) |
-| **TANC Berechnet die TANC Funktion nach folgender Formel** |  |
+| **TANC Berechnet die TANC Funktion nach folgender Formel** | |
 | | mit TANC(0) = 1. |
 
 ![tanc](tanc.gif)

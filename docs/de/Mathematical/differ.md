@@ -11,7 +11,7 @@
 ## DIFFER
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	IN1** | REAL (Wert 1) |
 | **IN2** | REAL (Wert 2) |

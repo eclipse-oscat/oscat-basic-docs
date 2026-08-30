@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | STRING (STR ohne Leerzeichen) |
 | | Die Funktion TRIM entfernt alle Leerzeichen aus STR. |

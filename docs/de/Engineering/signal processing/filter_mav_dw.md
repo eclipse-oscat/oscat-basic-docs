@@ -11,7 +11,7 @@
 ## Type	Funktion : DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | DWORD (Eingangswert) |
 | **N** | UINT (Anzahl der ermittelten Werte) |
 | **RST** | BOOL (asynchroner Reset Eingang) |

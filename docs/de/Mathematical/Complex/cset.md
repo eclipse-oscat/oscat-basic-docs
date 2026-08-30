@@ -11,7 +11,7 @@
 ## Type	Funktion : [COMPLEX](../../Data Types/complex.md)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RE** | [COMPLEX](../../Data Types/complex.md) (Realer Eingangswert) |
 | **IM** | REAL (Imaginärer Eingangswert) |
 | **Output** | [COMPLEX](../../Data Types/complex.md) (Ergebnis) |

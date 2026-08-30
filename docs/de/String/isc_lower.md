@@ -11,11 +11,11 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BYTE (Zeichen) |
 | **Output** | BOOL (TRUE IN ein Zeichen 0..9 ist) |
 | | ISC_LOWER testet ob ein Zeichen IN ein Kleinbuchstabe ist, Ist IN ein Kleinbuchstabe gibt die Funktion TRUE zurück, wenn nicht gibt die Funktion FALSE zurück. Bei der Prüfung wird die Globale Setup Konstante EXTENDED_ASCII berücksichtigt. Wenn EXTENDED_ASCII = TRUE ist werden Zeichen des erweiterten ASCII Zeichensatzes nach ISO 8859-1 ausgewertet. |
-| **Die folgende Tabelle Erläutert die Zeichencodes** |  |
+| **Die folgende Tabelle Erläutert die Zeichencodes** | |
 
 ![isc_lower](isc_lower.gif)
 

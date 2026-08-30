@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	M** | REAL (distance in meter) |
 | **AE** | REAL (distance in astronomical units) |
 | **PC** | REAL (distance in parsecs) |

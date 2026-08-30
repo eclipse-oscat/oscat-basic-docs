@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## The structure  for SDT defines a structured time-date format.
+## The structure  for SDT defines a structured time-date format
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.YEAR** | INT | Year |
 | ***.MONTH** | INT | Month |
 | ***. DAY** | IN  T | Day |

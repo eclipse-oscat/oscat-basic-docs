@@ -11,10 +11,10 @@
 ## Global constants
 
 | | |
-|:---|:---|
-| **SETUP** |  |
+| :--- | :--- |
+| **SETUP** | |
 | | SETUP defines general basic settings. The settings are defined in the TYPE definition [CONSTANTS_SETUP](Data Types/constants_setup.md). |
-| **LOCATION** |  |
+| **LOCATION** | |
 | | LOCATION defines location settings, including but also definitions holiday. The settings are defined in the TYPE definition [CONSTANTS_LOCATION](Data Types/constants_location.md). |
 | **String_Length** | INT: = 250 |
 | | String_Length is by default  250 characters, and is used by STRING function to avoid a range overflow when processing STRINGS. STRING_LENGTH shall also determine within the OSCAT LIB the maximum length, which can lead to high memory consumption when heavily used. If in a Application short STRINGS must be processed, the length may be reduced accordingly on these SETUP constant STRING. We recommend to define STRINGS within the application with the aid of this  constant. STRINGS, if longer than 80 characters, may need to increase this constant at a value to 255. |

@@ -11,7 +11,7 @@
 ## Type	Function: DINT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DATE_1** | DATE (Date1) |
 | **DATE_2** | DATE (date2) |
 | **Output** | DINT (difference of the two input dates in days) |

@@ -11,7 +11,7 @@
 ## ISC_CTRL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	IN** | BYTE (characters) |
 | **Output** | BOOL (TRUE IN a sign is 0..9) |

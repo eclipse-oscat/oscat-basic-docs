@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	E** | BOOL (  Enable  Input,  Default  = TRUE) |
 | **X** | REAL (input) |
 | **K** | REAL (Integration value in 1/s) |

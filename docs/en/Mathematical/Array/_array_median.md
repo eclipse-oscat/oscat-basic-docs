@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | Pointer (pointer to the array) |
 | **SIZE** | UINT (size of the array) |
 | **Output** | REAL (median of the array) |
@@ -26,5 +26,6 @@
 ```iecst
 _ARRAY_MEDIAN(ADR(bigarray), SIZEOF(bigarray)) Median Value:
 ```
+
 The median is the middle value to a sorted set of values. 
  Median  of (12, 0, 4, 7, 1) is 4 After running the function the array remains sorted in memory (0, 1, 4, 7, 12). If the array contains an even number of elements the median is the average of the two middle values of the array.

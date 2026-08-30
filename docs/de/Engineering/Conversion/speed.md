@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	MS** | REAL (Meter / Sekunde) |
 | **KMH** | REAL (Kilometer / Stunde) |
 | **KN** | REAL (Knoten = Seemeilen / Stunde) |

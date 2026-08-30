@@ -11,7 +11,7 @@
 ## REFRACTION
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	ELEV** | REAL (Elevation in Grad über Horizont) |
 | **Output** | REAL (Refraktion in Grad) |

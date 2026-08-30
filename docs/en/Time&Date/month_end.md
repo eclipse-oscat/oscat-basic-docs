@@ -11,7 +11,7 @@
 ## MONTH_END
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | DATE |
 | **Input	IDATE** | DATE (current date) |
 | **Output** | DATE (date of the last day of the current month) |

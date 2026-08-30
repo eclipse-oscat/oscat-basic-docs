@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | INT (Position des letzten Zeichens, das eine Zahl oder Punkt ist) |
 | | Die Funktion FINDB_NUM durchsucht STR von Rechts nach links und liefert die letzte Stelle die eine Nummer ist. |

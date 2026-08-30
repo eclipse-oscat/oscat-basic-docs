@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	N** | INT (length of the display  Strings  ) |
 | **PT** | TIME (slide delay,  Default  = T#1s) |
 | **I / O	TEXT** | STRING (String input) |

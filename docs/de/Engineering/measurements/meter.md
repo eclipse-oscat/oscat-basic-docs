@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	M1** | REAL (Verbrauchswert 1) |
 | **M2** | REAL (Verbrauchswert 2) |
 | **I1** | BOOL (Freigabeeingang 1) |

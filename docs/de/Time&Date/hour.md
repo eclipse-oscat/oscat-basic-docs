@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	ITOD** | TIMEOFDAY (Tageszeit) |
 | **Output** | INT (aktuelle Stunde) |
 | | Die Funktion HOUR extrahiert die aktuelle Stunde aus der Tageszeit. |

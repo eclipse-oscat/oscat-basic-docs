@@ -11,7 +11,7 @@
 ## Type	Function: DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | DWORD (input) |
 | **T** | TIME (time constant of the filter) |
 | **Output	Y** | DWORD (filtered value) |

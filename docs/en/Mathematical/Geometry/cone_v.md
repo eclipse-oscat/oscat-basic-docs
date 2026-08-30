@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	RX** | REAL (radius of base) |
 | **HX** | REAL (height of cone) |
 | **Output** | REAL (volume of the cone) |

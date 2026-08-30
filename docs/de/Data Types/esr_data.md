@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## Die Struktur ESR_DATA wir für Error- und Status- Reporting Bausteine verwendet.
+## Die Struktur ESR_DATA wir für Error- und Status- Reporting Bausteine verwendet
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.TYP** | BYTE | Datentyp |
 | ***.ADRESS** | STRING(10) | Adressbezeichnung |
 | ***.DS** | DT | Datums- Zeit- Stempel |

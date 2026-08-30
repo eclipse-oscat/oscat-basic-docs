@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | POINTER TO BYTE (Adresse des Puffers) |
 | **SIZE** | UINT (Größe des Puffers) |
 | **START** | UINT (Position ab der der String aus dem Puffer |

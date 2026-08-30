@@ -11,7 +11,7 @@
 ## ROUND
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	IN** | REAL (Eingangswert) |
 | **N** | Integer (Anzahl der Nachkommastellen) |

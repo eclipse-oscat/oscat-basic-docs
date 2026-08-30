@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IDATE** | DATE (Eingangsdatum) |
 | **Output** | INT (Jahr des Eingangsdatums) |
 | | Die Funktion YEAR_OF_DATE berechnet das entsprechende Jahr aus dem Eingangsdatum IDATE. |

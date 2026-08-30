@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | [VECTOR_3](../../Data Types/vector_3.md) (vector with the coordinates X, Y, Z) |
 | **M** | REAL (scalar multiplier) |
 | **Output** | [VECTOR_3](../../Data Types/vector_3.md) (vector with the coordinates X, Y, Z) |

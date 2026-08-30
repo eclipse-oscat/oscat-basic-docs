@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	CS** | BOOL (edge-sensitive Set) |
 | **CR** | BOOL (edge-sensitive reset) |
 | **RST** | BOOL (asynchronous reset) |

@@ -11,7 +11,7 @@
 ## Type	Function
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (input value) |
 | **Output** | DWORD (output word to the A/D converter) |
 | **Setup	BITS** | Bytes (number of bits, 16 for a complete word) |

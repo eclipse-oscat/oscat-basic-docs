@@ -11,7 +11,7 @@
 ## Type	Function: BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X, Y** | REAL (input) |
 | **N** | INT (number of digits to be compared) |
 | **Output** | BOOL (result) |

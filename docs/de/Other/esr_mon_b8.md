@@ -11,7 +11,7 @@
 ## ESR_MON_B8
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	S0..7** | BOOL (Signaleingänge) |
 | **DT_IN** | DATE_TIME (Zeit- Datum-Eingang für Zeitstempel) |
@@ -19,7 +19,7 @@
 | **IN/OUT	ESR_OUT** | ESR_Data (ESR_Datenausgang) |
 | **Setup	A0..7** | STRING(10) (Bezeichnung der Eingänge) |
 | | ESR_MON_B8 überwacht bis zu 8 Binäre Signale auf Änderungen, und versieht sie mit einem Zeitstempel und einer Bezeichnung. Die gesammelten Meldungen werden gepuffert und an einen Protokollbaustein über ESR_OUT weitergereicht. Der Ausgang ESR_FLAG wird auf TRUE gesetzt, wenn Meldungen vorhanden sind. |
-| **Die ESR-Daten am Ausgang setzen sich wie folgt zusammen** |  |
+| **Die ESR-Daten am Ausgang setzen sich wie folgt zusammen** | |
 | **.TYP** | 11 steigendeFlanke, 10 fallendeFlanke |
 | **.ADRESS** | Adresse Byte der ESR-Datenaufzeichnung |
 | **.LINE** | Liniennummer (Eingang) der ESR-Datenaufzeichnung |

@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	N** | INT (Länge des Display Strings) |
 | **PT** | TIME (Schiebedelay, Default = T#1s) |
 | **I/O	TEXT** | STRING (Eingangsstring) |

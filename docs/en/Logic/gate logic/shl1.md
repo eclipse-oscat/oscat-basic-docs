@@ -11,7 +11,7 @@
 ## Type	Function: DWORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (input data) |
 | **N** | INT (number of bits to be shifted) |
 | **Output** | DWORD (Result) |

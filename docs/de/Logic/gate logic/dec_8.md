@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	D** | BOOL (Eingangs Bit) |
 | **A0** | BOOL (Adresse Bit0) |
 | **A1** | BOOL (Adresse Bit1) |
@@ -25,8 +25,8 @@
 | **Q6** | BOOL (TRUE bei A0=0 und A1=1 und A2=1) |
 | **Q7** | BOOL (TRUE bei A0=1 und A1=1 und A2=1) |
 | **DEC_8 ist ein 8-Bit Dekodierbaustein. Ist A0=0 und A1=0 und A2=0 wird der Eingang D auf Ausgang Q0 geschaltet, wenn A0=1 und A1=1 und A2=1 wird D auf Q3 geschaltet. Mit anderen Worten** | Q0=1 wenn D=1 und A0=0 und A1=0 und A2=0. |
-| **Das folgende Schaubild verdeutlicht die Logik des Bausteins** |  |
-| **Logische Verknüpfung** |  |
+| **Das folgende Schaubild verdeutlicht die Logik des Bausteins** | |
+| **Logische Verknüpfung** | |
 | **Q0 = D & /A0 & /A1 & /A2** | Q1 = D & A0 & /A1 & /A2 |
 | **Q2 = D & /A0 & A1 & /A2** | Q3 = D & A0 & A1 & /A |
 | **Q4 = D & /A0 & /A1 & A2** | Q5 = D & A0 & /A1 & A2 |

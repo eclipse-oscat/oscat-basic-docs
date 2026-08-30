@@ -11,7 +11,7 @@
 ## SUN_TIME
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	LATITUDE** | REAL (latitude of the reference location) |
 | **LONGITUDE** | REAL (longitude of the reference location) |

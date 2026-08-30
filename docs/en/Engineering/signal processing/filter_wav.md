@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | DWORD (input) |
 | **W** | array [0...15] of real (weighting factors) |
 | **RST** | BOOL (asynchronous reset input) |

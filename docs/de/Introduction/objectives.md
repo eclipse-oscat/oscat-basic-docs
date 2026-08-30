@@ -8,6 +8,6 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## OSCAT stehtfür "Open Source Community for Automation Technology".
+## OSCAT stehtfür "Open Source Community for Automation Technology"
 
 OSCAT erstellt eine OpenSource Bibliothek nach dem IEC61131-3 Standard, welche auf herstellerspezifische Funktionen verzichtet und deshalb auf alle IEC61131-3 kompatiblen Speicherprogrammierbaren Steuerungen portiert werden kann. Auch wenn Entwicklungen für SPS unter dem Einsatz von herstellerspezifischen Bibliotheken meist effizient zu lösen sind und diese Bibliotheken auch teilweise kostenfrei zur Verfügung gestellt werden, ergeben sich doch große Nachteile durch ihren Einsatz:

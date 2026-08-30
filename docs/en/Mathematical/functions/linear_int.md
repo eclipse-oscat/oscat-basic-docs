@@ -11,7 +11,7 @@
 ## LINEAR_INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function |
 | **Input	X** | REAL (input) |
 | **XY** | ARRAY [1..20,0..1] (Ascending sorted values pairs) |

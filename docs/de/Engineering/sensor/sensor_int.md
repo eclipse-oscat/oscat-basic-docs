@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	VOLTAGE** | REAL (gemessen Spannung in Volt) |
 | **CURRENT** | REAL (gemessener Strom in Ampere) |
 | **RP** | REAL (paralleler parasitärer Widerstand in Ohm) |

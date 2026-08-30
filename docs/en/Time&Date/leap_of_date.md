@@ -11,7 +11,7 @@
 ## LEAP_OF_DATE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **Input	IDATE** | DATE (date) |
 | **Output** | BOOL (TRUE if IDATE is a leap year) |

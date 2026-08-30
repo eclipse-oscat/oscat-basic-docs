@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	MTH** | STRING(20) (Eingabestring) |
 | **LANG** | INT (Sprachauswahl) |
 | **Output** | INT (Monatszahl 1..12) |

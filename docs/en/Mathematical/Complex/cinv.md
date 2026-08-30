@@ -11,7 +11,7 @@
 ## Type	Function: [COMPLEX](../../Data Types/complex.md)
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | [COMPLEX](../../Data Types/complex.md)  (Input) |
 | **Output** | [COMPLEX](../../Data Types/complex.md) (result) |
 | | CINV calculated the reciprocal of a complex number, CINV = 1/X |

@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	J** | REAL (Joule) |
 | **C** | REAL (calorie) |
 | **WH** | REAL (Watt hours) |

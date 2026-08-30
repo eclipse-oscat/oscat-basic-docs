@@ -11,7 +11,7 @@
 ## MULTI_IN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | REAL |
 | **Input	IN_1** | REAL (Eingang 1) |
 | **IN_2** | REAL (Eingang 2) |

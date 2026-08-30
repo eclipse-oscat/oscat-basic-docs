@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | REAL (Eingangswert) |
 | **Output	OUT1** | REAL (um 1 Zyklus verzögerter Ausgangswert) |
 | **OUT2** | REAL (um 2 Zyklen verzögerter Ausgangswert) |

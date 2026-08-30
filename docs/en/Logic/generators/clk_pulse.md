@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | TIME (cycle time) |
 | **N** | INT (number of pulses to be generated) |
 | **RST** | BOOL (Reset) |

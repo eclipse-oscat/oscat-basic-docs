@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	I1** | BOOL (Eingang 1) |
 | **I2** | BOOL (Eingang 2) |
 | **TL** | TIME (Totzeit) |

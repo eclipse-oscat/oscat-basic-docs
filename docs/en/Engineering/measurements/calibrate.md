@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **CO** | BOOL (pulse for storing the offset) |
 | **CS** | BOOL (pulse for storing the gain factor) |

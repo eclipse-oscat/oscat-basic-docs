@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	A** | REAL (input value of 1) |
 | **B** | REAL (input value 2) |
 | **M** | REAL (ratio) |

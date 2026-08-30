@@ -11,7 +11,7 @@
 ## BUFFER_SEARCH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | INT |
 | **Input	PT** | POINTER (Adresse des Puffers) |
 | **SIZE** | UINT (Größe des Puffers) |

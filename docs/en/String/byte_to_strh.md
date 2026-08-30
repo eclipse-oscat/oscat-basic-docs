@@ -11,7 +11,7 @@
 ## BYTE_TO_STRH
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	 Function** | STRING |
 | **Input	IN** | BYTE (input) |
 | **Output** | STRING(2) (result STRING) |

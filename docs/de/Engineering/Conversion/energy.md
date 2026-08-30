@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	J** | REAL (Joule) |
 | **C** | REAL (Kalorie) |
 | **WH** | REAL (Wattstunden) |

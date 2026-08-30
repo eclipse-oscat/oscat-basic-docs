@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (input) |
 | **L** | REAL (  Lockout  Value) |
 | **Output** | REAL (output value) |

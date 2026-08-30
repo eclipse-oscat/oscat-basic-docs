@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	PT** | TIME (period time) |
 | **Output	Q** | BOOL (output) |
 | | Gen_SQ is a generator with programmable period time and a fixed duty cycle of 50%. The input PT defines the period time and the output Q passes the output signal. |

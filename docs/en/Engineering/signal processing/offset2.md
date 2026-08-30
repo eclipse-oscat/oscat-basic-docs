@@ -11,7 +11,7 @@
 ## OFFSET2
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function |
 | **Input	X** | REAL (input) |
 | **O1** | REAL (Enable Offset 1) |

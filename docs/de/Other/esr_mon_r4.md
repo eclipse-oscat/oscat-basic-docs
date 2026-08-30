@@ -11,7 +11,7 @@
 ## ESR_MON_R4
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	R0..3** | REAL (Signaleingänge) |
 | **DT_IN** | DATE_TIME (Zeit- Datum-Eingang für Zeitstempel) |

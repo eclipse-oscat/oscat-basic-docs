@@ -11,7 +11,7 @@
 ## Type	Function module
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	DIN** | BOOL (Shift Data  Input  ) |
 | **Dload** | Byte (data word for parallel  Load  ) |
 | **CLK** | BOOL (clock input) |

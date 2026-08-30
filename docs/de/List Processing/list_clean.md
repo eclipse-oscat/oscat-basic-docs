@@ -11,7 +11,7 @@
 ## LIST_CLEAN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **Input	SEP** | BYTE (Separationszeichen der Liste) |
 | **I/O	LIST** | STRING(LIST_LENGTH) (Eingangsliste) |

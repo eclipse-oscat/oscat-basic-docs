@@ -8,10 +8,10 @@
   SPDX-License-Identifier: EPL-2.0
 -->
 
-## This structure defines physical constants. The structure PHYS of the global variable list places it in the library.
+## This structure defines physical constants. The structure PHYS of the global variable list places it in the library
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.C** | REAL:= 299792458 | Speed of light in m/s |
 | ***.E** | REAL:= 1.60217653E-19 | Elementary charge in coulombs = A * s |
 | ***.G to REAL** | = 9.80665 | Gravitational acceleration in m / s ² |

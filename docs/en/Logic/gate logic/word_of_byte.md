@@ -11,7 +11,7 @@
 ## Type	Function: WORD
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	B1** | Byte (input byte 1) |
 | **B0** | Byte (input byte 0) |
 | **Output** | Word (Word Score) |

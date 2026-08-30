@@ -11,7 +11,7 @@
 ## CALENDAR
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.UTC** | DT | Universelle Weltzeit |
 | ***.LDT** | DT | Lokalzeit |
 | ***.LDATE** | DATE | Lokales Datum |

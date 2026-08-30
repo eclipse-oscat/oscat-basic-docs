@@ -11,7 +11,7 @@
 ## Type	Function: INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR1** | STRING (String input) |
 | **STR1** | STRING (String input) |
 | **Output** | INT (position of last occurrence of STR2 in STR1) |

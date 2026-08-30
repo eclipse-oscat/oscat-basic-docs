@@ -11,7 +11,7 @@
 ## R2_ABS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | [REAL2](../../Data Types/real2.md) |
 | **Input	X** | [REAL2](../../Data Types/real2.md) (Eingangswert) |
 | **Output** | [REAL2](../../Data Types/real2.md) (Ergebnis mit Doppelter Genauigkeit) |

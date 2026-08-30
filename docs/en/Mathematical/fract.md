@@ -11,7 +11,7 @@
 ## Type	Function: REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	 X** | REAL (input) |
 | **Output** | REAL (fractional part of X) |
 | | The function  Fract returns the fractional part of X  . |

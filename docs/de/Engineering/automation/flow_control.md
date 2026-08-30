@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | BOOL (Steuereingang) |
 | **REQ** | BOOL (Request für Automatikmodus) |
 | **ENQ** | BOOL (Enable für Ausgang Q) |
@@ -23,7 +23,7 @@
 | **Status = 101** | Ventil ein durch TRUE an IN |
 | **Status = 102** | Ventil ein durch TRUE an REQ |
 | **Status = 103** | Reset wurde ausgeführt |
-| **Das folgernde Schema verdeutlicht den Aufbau von FLOW_CONTROL** |  |
+| **Das folgernde Schema verdeutlicht den Aufbau von FLOW_CONTROL** | |
 | **Setup	T_AUTO** | TIME (Ventil Einschaltzeit im Automatikmodus) |
 | **T_DELAY** | TIME(Ventil Disable Zeit im Automatikmodus) |
 

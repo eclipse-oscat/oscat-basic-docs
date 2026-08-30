@@ -11,7 +11,7 @@
 ## Type	Funktion : INT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN** | DWORD (Eingang) |
 | **Output** | INT (Anzahl der Bits, welche in IN den Wert TRUE (1) besitzen) |
 | | BIT_COUNT ermittelt die Anzahl der Bits in IN, welche den Wert TRUE (1) besitzen. Der Eingang IN ist DWORD und Kann auch die Typen Byte und Word verarbeiten. |

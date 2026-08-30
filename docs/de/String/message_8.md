@@ -11,7 +11,7 @@
 ## MESSAGE_8
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	IN1..IN8** | BOOL (Auswahleingänge) |
 | **Output	M** | STRING (Ausgangsstring) |

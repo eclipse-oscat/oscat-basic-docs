@@ -11,7 +11,7 @@
 ## ROUND
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | REAL |
 | **Input	IN** | REAL (input value) |
 | **N** | integer (number of decimal places) |

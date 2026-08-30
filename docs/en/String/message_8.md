@@ -11,7 +11,7 @@
 ## MESSAGE_8
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	IN1..IN8** | BOOL (select inputs) |
 | **Output	M** | STRING (String output) |

@@ -11,7 +11,7 @@
 ## CONSTANTS_LOCATION
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | ***.DEFAULT** | INT:= 1 | |
 | ***.LMAX** | INT:= 3 | indicates how many places are defined. |
 | ***.LANGUAGE** | ARRAY[1..5] of INT := 2,2,3,2,2; | |

@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | STRING (Ausgabestring) |
 | | Die Funktion TRIME entfernt Leerzeichen am Anfang und Am Ende von STR. Leerzeichen innerhalb des Strings werden ignoriert, auch wenn Sie mehrfach vorkommen. |

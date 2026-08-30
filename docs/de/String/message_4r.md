@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	M0** | . M3 STRING(STRING_LENGTH) (Meldungen) |
 | **MM** | INT (Meldung die maximal angezeigt wird) |
 | **ENQ** | BOOL (Freigabe Eingang) |

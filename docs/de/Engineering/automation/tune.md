@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	SET** | BOOL (Asynchroner Set Eingang) |
 | **SU, SD** | BOOL (Eingänge für Auf und Ab) |
 | **RST** | BOOL (Asynchroner Reset Eingang) |

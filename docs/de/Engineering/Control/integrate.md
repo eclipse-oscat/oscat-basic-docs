@@ -11,7 +11,7 @@
 ## Type	Funktionsbaustein
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	E** | BOOL (Enable Eingang, Default = TRUE) |
 | **X** | REAL (Eingangswert) |
 | **K** | REAL (Integrationsbeiwert in 1/s) |

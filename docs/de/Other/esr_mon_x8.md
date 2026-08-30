@@ -11,7 +11,7 @@
 ## ESR_MON_X8
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	S0..7** | Byte (Status Eingänge) |
 | **DT_IN** | DATE_TIME (Zeit-Datum-Eingang für Zeitstempel) |

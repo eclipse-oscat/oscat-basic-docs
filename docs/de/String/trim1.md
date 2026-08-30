@@ -11,7 +11,7 @@
 ## Type	Funktion : STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	STR** | STRING (Eingabestring) |
 | **Output** | STRING (STR ohne doppelte Leerzeichen) |
 | | Die Funktion TRIM1 ersetzt mehrfache Leerzeichen mit nur einem Leerzeichen. Leerzeichen am Anfang und Am Ende von STR werden dabei komplett gelöscht. |

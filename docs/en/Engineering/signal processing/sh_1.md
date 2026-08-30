@@ -11,14 +11,14 @@
 ## SH_1
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **Input	IN** | REAL (input signal) |
 | **PT** | TIME (sampling time) |
 | **Output	OUT_MAX** | REAL (upper output limit) |
 | **TRIG** | BOOL ( Trigger Output) |
 | | SH_1 is a Sample and Hold module with adjustable sampling time. It stores all the PT, the input signal IN at the output OUT. After each update of OUT, TRIG remains TRUE for one cycle. |
-| **The following Example illustrates how SH_1 works** |  |
+| **The following Example illustrates how SH_1 works** | |
 
 ![sh_1](sh_1.gif)
 

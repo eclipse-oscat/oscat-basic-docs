@@ -11,7 +11,7 @@
 ## BUFFER_TO_STRING
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	 Function** | STRING |
 | **Input	PT** | POINTER TO BYTE (address of the Buffer ) |
 | **SIZE** | UINT (size of the buffer) |

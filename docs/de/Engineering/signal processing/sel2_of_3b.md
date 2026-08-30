@@ -11,7 +11,7 @@
 ## Type	Funktion : BOOL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	IN1** | BOOL (Eingang 1) |
 | **IN2** | BOOL (Eingang 2) |
 | **IN3** | BOOL (Eingang 3) |

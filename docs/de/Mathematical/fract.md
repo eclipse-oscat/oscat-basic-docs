@@ -11,7 +11,7 @@
 ## Type	Funktion : REAL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Input	X** | REAL (Eingangswert) |
 | **Output** | REAL (Nachkommateil von X) |
 | | Die Funktion FRACT liefert den Nachkommateil von X. |

@@ -11,7 +11,7 @@
 ## PARSET
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **Input	A0** | BOOL (Auswahl Eingang 0) |
 | **A1** | BOOL (Auswahl Eingang 1) |
